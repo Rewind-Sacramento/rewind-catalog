@@ -57,7 +57,13 @@
       "recording_speed": "SP",
       "digitized": "2026-03-29",
       "ia_identifier": "rewind-sacramento-edgar-cayce-spiritual-centers-1990-c0001",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-edgar-cayce-spiritual-centers-1990-c0001.mp4",
+          "seconds": 3998.13
+        }
+      ]
     },
     {
       "id": "c0002",
@@ -79,7 +85,13 @@
       "recording_speed": "SP",
       "digitized": "2026-04-14",
       "ia_identifier": "rewind-sacramento-mavericks-twenty-feet-under-1998-c0002",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-mavericks-twenty-feet-under-1998-c0002.mp4",
+          "seconds": 2647.98
+        }
+      ]
     },
     {
       "id": "c0003",
@@ -101,7 +113,13 @@
       "recording_speed": "SP",
       "digitized": "2026-04-15",
       "ia_identifier": "rewind-sacramento-wonders-yellowstone-grandtetons-1990-c0003",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-wonders-yellowstone-grandtetons-1990-c0003.mp4",
+          "seconds": 2496.46
+        }
+      ]
     },
     {
       "id": "c0004",
@@ -123,7 +141,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-02",
       "ia_identifier": "rewind-sacramento-johntracyclinic-tape1-1992-c0004",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-johntracyclinic-tape1-1992-c0004.mp4",
+          "seconds": 1990.09
+        }
+      ]
     },
     {
       "id": "c0005",
@@ -145,7 +169,13 @@
       "recording_speed": "SP",
       "digitized": "2026-03-28",
       "ia_identifier": "rewind-sacramento-swami-muktananda-wherever-you-are-1996-c0005",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-swami-muktananda-wherever-you-are-1996-c0005.mp4",
+          "seconds": 1478.27
+        }
+      ]
     },
     {
       "id": "c0006",
@@ -167,7 +197,13 @@
       "recording_speed": "unknown",
       "digitized": "",
       "ia_identifier": "rewind-sacramento-eths-divine-1998-c0006",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-eths-divine-1998-c0006.mp4",
+          "seconds": 8266.73
+        }
+      ]
     },
     {
       "id": "c0007",
@@ -189,7 +225,13 @@
       "recording_speed": "unknown",
       "digitized": "",
       "ia_identifier": "rewind-sacramento-changer-record-of-times-1991-c0007",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-changer-record-of-times-1991-c0007.mp4",
+          "seconds": 4057.02
+        }
+      ]
     },
     {
       "id": "c0008",
@@ -211,7 +253,13 @@
       "recording_speed": "unknown",
       "digitized": "",
       "ia_identifier": "rewind-sacramento-edgar-cayce-remedies-1988-c0008",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-edgar-cayce-remedies-1988-c0008.mp4",
+          "seconds": 3628.51
+        }
+      ]
     },
     {
       "id": "c0009",
@@ -233,7 +281,13 @@
       "recording_speed": "SP",
       "digitized": "2026-04-28",
       "ia_identifier": "rewind-sacramento-secret-nasa-transmissions-2000-c0009",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-secret-nasa-transmissions-2000-c0009.mp4",
+          "seconds": 6084.58
+        }
+      ]
     },
     {
       "id": "c0010",
@@ -255,7 +309,13 @@
       "recording_speed": "unknown",
       "digitized": "",
       "ia_identifier": "rewind-sacramento-u-tile-it-yourself-2000-c0010",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-u-tile-it-yourself-2000-c0010.mp4",
+          "seconds": 1592.01
+        }
+      ]
     },
     {
       "id": "c0011",
@@ -277,7 +337,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-02",
       "ia_identifier": "rewind-sacramento-breadman-tr800-instructional-1998-c0011",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-breadman-tr800-instructional-1998-c0011.mp4",
+          "seconds": 977.04
+        }
+      ]
     },
     {
       "id": "c0012",
@@ -299,7 +365,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-02",
       "ia_identifier": "rewind-sacramento-banjorama-sacramento-1995-c0012",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-banjorama-sacramento-1995-c0012.mp4",
+          "seconds": 6303.04
+        }
+      ]
     },
     {
       "id": "c0013",
@@ -321,7 +393,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-05",
       "ia_identifier": "rewind-sacramento-sacramento-banjo-band-1996-c0013",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-sacramento-banjo-band-1996-c0013.mp4",
+          "seconds": 6786.05
+        }
+      ]
     },
     {
       "id": "c0014",
@@ -343,7 +421,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-05",
       "ia_identifier": "rewind-sacramento-banjorama97-1997-c0014",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-banjorama97-1997-c0014.mp4",
+          "seconds": 5489.72
+        }
+      ]
     },
     {
       "id": "c0015",
@@ -365,7 +449,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-05",
       "ia_identifier": "rewind-sacramento-banjorama2000-2000-c0015",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-banjorama2000-2000-c0015.mp4",
+          "seconds": 6055.99
+        }
+      ]
     },
     {
       "id": "c0016",
@@ -387,7 +477,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-05",
       "ia_identifier": "rewind-sacramento-sacramento-banjorama-2004-c0016",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-sacramento-banjorama-2004-c0016.mp4",
+          "seconds": 5124.76
+        }
+      ]
     },
     {
       "id": "c0017",
@@ -409,7 +505,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-06",
       "ia_identifier": "rewind-sacramento-rivercats-2002-c0017",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-rivercats-2002-c0017.mp4",
+          "seconds": 491.63
+        }
+      ]
     },
     {
       "id": "c0019",
@@ -431,7 +533,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-06",
       "ia_identifier": "rewind-sacramento-broadwayseries-sacramento-2004-c0019",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-broadwayseries-sacramento-2004-c0019.mp4",
+          "seconds": 992.26
+        }
+      ]
     },
     {
       "id": "c0020",
@@ -453,7 +561,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-06",
       "ia_identifier": "rewind-sacramento-att-definity-tradein-1991-c0020",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-att-definity-tradein-1991-c0020.mp4",
+          "seconds": 529.46
+        }
+      ]
     },
     {
       "id": "c0024",
@@ -475,7 +589,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-01",
       "ia_identifier": "rewind-sacramento-castle-ghosts-of-england-1995-c0024",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-castle-ghosts-of-england-1995-c0024.mp4",
+          "seconds": 3306.71
+        }
+      ]
     },
     {
       "id": "c0025",
@@ -497,7 +617,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-06",
       "ia_identifier": "rewind-sacramento-spiritofexploration-early1990s-c0025",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-spiritofexploration-early1990s-c0025.mp4",
+          "seconds": 3076.81
+        }
+      ]
     },
     {
       "id": "c0026",
@@ -519,7 +645,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-01",
       "ia_identifier": "rewind-sacramento-trevor-1998-c0026",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-trevor-1998-c0026.mp4",
+          "seconds": 1480.48
+        }
+      ]
     },
     {
       "id": "c0027",
@@ -541,7 +673,13 @@
       "recording_speed": "unknown",
       "digitized": "2026-05-02",
       "ia_identifier": "rewind-sacramento-a-dream-called-walt-disney-world-1981-c0027",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-a-dream-called-walt-disney-world-1981-c0027.mp4",
+          "seconds": 1917.59
+        }
+      ]
     },
     {
       "id": "c0028",
@@ -563,7 +701,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-06",
       "ia_identifier": "rewind-sacramento-the-real-bruce-lee-1977-c0028",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-the-real-bruce-lee-1977-c0028.mp4",
+          "seconds": 6063.06
+        }
+      ]
     },
     {
       "id": "c0029",
@@ -585,7 +729,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-19",
       "ia_identifier": "rewind-sacramento-naturesnewborn-1995-c0029",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-naturesnewborn-1995-c0029.mp4",
+          "seconds": 18647.08
+        }
+      ]
     },
     {
       "id": "c0030",
@@ -607,7 +757,13 @@
       "recording_speed": "LP",
       "digitized": "2026-05-20",
       "ia_identifier": "rewind-sacramento-learn-to-read-with-phonics-1994-c0030",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-learn-to-read-with-phonics-1994-c0030.mp4",
+          "seconds": 4600.77
+        }
+      ]
     },
     {
       "id": "c0031",
@@ -629,7 +785,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-20",
       "ia_identifier": "rewind-sacramento-mother-nature-babes-in-the-woods-1992-c0031",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-mother-nature-babes-in-the-woods-1992-c0031.mp4",
+          "seconds": 1627.63
+        }
+      ]
     },
     {
       "id": "c0032",
@@ -651,7 +813,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-21",
       "ia_identifier": "rewind-sacramento-mormon-tabernacle-choir-christmas-classics-1987-c0032",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-mormon-tabernacle-choir-christmas-classics-1987-c0032.mp4",
+          "seconds": 2810.31
+        }
+      ]
     },
     {
       "id": "c0033",
@@ -673,7 +841,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-22",
       "ia_identifier": "rewind-sacramento-wild-animals-of-africa-1994-c0033",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-wild-animals-of-africa-1994-c0033.mp4",
+          "seconds": 5015.42
+        }
+      ]
     },
     {
       "id": "c0034",
@@ -695,7 +869,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-25",
       "ia_identifier": "rewind-sacramento-riverdance-the-show-1995-c0034",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-riverdance-the-show-1995-c0034.mp4",
+          "seconds": 4436.37
+        }
+      ]
     },
     {
       "id": "c0035",
@@ -717,7 +897,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-26",
       "ia_identifier": "rewind-sacramento-sissi-1955-c0035",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-sissi-1955-c0035.mp4",
+          "seconds": 6113.55
+        }
+      ]
     },
     {
       "id": "c0036",
@@ -739,7 +925,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-27",
       "ia_identifier": "rewind-sacramento-ultraflex-stent-launch-program-1995-c0036",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-ultraflex-stent-launch-program-1995-c0036.mp4",
+          "seconds": 1199.83
+        }
+      ]
     },
     {
       "id": "c0037",
@@ -761,7 +953,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-27",
       "ia_identifier": "rewind-sacramento-three-gorges-biggest-dam-1998-c0037",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-three-gorges-biggest-dam-1998-c0037.mp4",
+          "seconds": 3248.55
+        }
+      ]
     },
     {
       "id": "c0038",
@@ -783,7 +981,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-27",
       "ia_identifier": "rewind-sacramento-liquid-off-throne-shiva-1999-c0038",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-liquid-off-throne-shiva-1999-c0038.mp4",
+          "seconds": 2890.42
+        }
+      ]
     },
     {
       "id": "c0039",
@@ -805,7 +1009,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-27",
       "ia_identifier": "rewind-sacramento-worlds-greatest-parks-alaska-1997-c0039",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-worlds-greatest-parks-alaska-1997-c0039.mp4",
+          "seconds": 3837.17
+        }
+      ]
     },
     {
       "id": "c0040",
@@ -827,7 +1037,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-28",
       "ia_identifier": "rewind-sacramento-cartoons-r-fun-superman-1990-c0040",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-cartoons-r-fun-superman-1990-c0040.mp4",
+          "seconds": 1923.82
+        }
+      ]
     },
     {
       "id": "c0042",
@@ -849,7 +1065,13 @@
       "recording_speed": "unknown",
       "digitized": "2026-05-28",
       "ia_identifier": "rewind-sacramento-rsvp-cartoon-greats-superman-c0042",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-rsvp-cartoon-greats-superman-c0042.mp4",
+          "seconds": 1929.03
+        }
+      ]
     },
     {
       "id": "c0043",
@@ -871,7 +1093,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-28",
       "ia_identifier": "rewind-sacramento-petra-fashions-you-can-have-it-all-1996-c0043",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-petra-fashions-you-can-have-it-all-1996-c0043.mp4",
+          "seconds": 2235.7
+        }
+      ]
     },
     {
       "id": "c0044",
@@ -893,7 +1121,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-28",
       "ia_identifier": "rewind-sacramento-flikbaks-your-wonderful-year-1950-c0044",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-flikbaks-your-wonderful-year-1950-c0044.mp4",
+          "seconds": 2540.21
+        }
+      ]
     },
     {
       "id": "c0045",
@@ -915,7 +1149,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-28",
       "ia_identifier": "rewind-sacramento-wallstent-tracheobronchial-endoprosthesis-1995-c0045",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-wallstent-tracheobronchial-endoprosthesis-1995-c0045.mp4",
+          "seconds": 927.26
+        }
+      ]
     },
     {
       "id": "c0046",
@@ -937,7 +1177,13 @@
       "recording_speed": "SP",
       "digitized": "2026-05-28",
       "ia_identifier": "rewind-sacramento-richard-scarry-abc-1989-c0046",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-richard-scarry-abc-1989-c0046.mp4",
+          "seconds": 1617.42
+        }
+      ]
     },
     {
       "id": "c0047",
@@ -959,7 +1205,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-04",
       "ia_identifier": "rewind-sacramento-100years-dodgers-1990-c0047",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-100years-dodgers-1990-c0047.mp4",
+          "seconds": 4657.76
+        }
+      ]
     },
     {
       "id": "c0048",
@@ -981,7 +1233,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-08",
       "ia_identifier": "rewind-sacramento-alaskas-inside-passage-1989-c0048",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-alaskas-inside-passage-1989-c0048.mp4",
+          "seconds": 2841.88
+        }
+      ]
     },
     {
       "id": "c0050",
@@ -1003,7 +1261,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-11",
       "ia_identifier": "rewind-sacramento-travel-world-train-europe1-1999-c0050",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-travel-world-train-europe1-1999-c0050.mp4",
+          "seconds": 3624.26
+        }
+      ]
     },
     {
       "id": "c0051",
@@ -1025,7 +1289,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-14",
       "ia_identifier": "rewind-sacramento-super-duper-baseball-bloopers-1989-c0051",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-super-duper-baseball-bloopers-1989-c0051.mp4",
+          "seconds": 2732.8
+        }
+      ]
     },
     {
       "id": "c0052",
@@ -1047,7 +1317,17 @@
       "recording_speed": "EP",
       "digitized": "2026-06-16",
       "ia_identifier": "rewind-sacramento-alaska-1995-c0052.1",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-alaska-1995-c0052.1.mp4",
+          "seconds": 2253.19
+        },
+        {
+          "file": "rewind-sacramento-alaska-1995-c0052.2.mp4",
+          "seconds": 1485.52
+        }
+      ]
     },
     {
       "id": "c0053",
@@ -1069,7 +1349,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-17",
       "ia_identifier": "rewind-sacramento-gerson-therapy-food-preparation-1996-c0053",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-gerson-therapy-food-preparation-1996-c0053.mp4",
+          "seconds": 6482.12
+        }
+      ]
     },
     {
       "id": "c0054",
@@ -1091,7 +1377,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-18",
       "ia_identifier": "rewind-sacramento-yosemite-gift-of-creation-1988-c0054",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-yosemite-gift-of-creation-1988-c0054.mp4",
+          "seconds": 3640.98
+        }
+      ]
     },
     {
       "id": "c0055",
@@ -1113,7 +1405,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-24",
       "ia_identifier": "rewind-sacramento-denise-austin-mat-workout-pilates-2000-c0055",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-denise-austin-mat-workout-pilates-2000-c0055.mp4",
+          "seconds": 3332.67
+        }
+      ]
     },
     {
       "id": "c0056",
@@ -1135,7 +1433,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-25",
       "ia_identifier": "rewind-sacramento-john-denver-let-this-be-a-voice-1998-c0056",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-john-denver-let-this-be-a-voice-1998-c0056.mp4",
+          "seconds": 3514.45
+        }
+      ]
     },
     {
       "id": "c0058",
@@ -1157,7 +1461,13 @@
       "recording_speed": "EP",
       "digitized": "2026-06-26",
       "ia_identifier": "rewind-sacramento-homeright-how-to-paint-1997-c0058",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-homeright-how-to-paint-1997-c0058.mp4",
+          "seconds": 2136.44
+        }
+      ]
     },
     {
       "id": "c0059",
@@ -1179,7 +1489,13 @@
       "recording_speed": "SP",
       "digitized": "2026-06-29",
       "ia_identifier": "rewind-sacramento-challenge-the-rockies-1988-c0059",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-challenge-the-rockies-1988-c0059.mp4",
+          "seconds": 3243.38
+        }
+      ]
     },
     {
       "id": "c0060",
@@ -1201,7 +1517,13 @@
       "recording_speed": "SP",
       "digitized": "2026-07-01",
       "ia_identifier": "rewind-sacramento-grand-canyon-suite-1998-c0060",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-grand-canyon-suite-1998-c0060.mp4",
+          "seconds": 2102.8
+        }
+      ]
     },
     {
       "id": "c0061",
@@ -1223,7 +1545,13 @@
       "recording_speed": "SP",
       "digitized": "2026-07-06",
       "ia_identifier": "rewind-sacramento-welcome-to-polynesia-1992-c0061",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-welcome-to-polynesia-1992-c0061.mp4",
+          "seconds": 3350.15
+        }
+      ]
     },
     {
       "id": "t0001",
@@ -1256,6 +1584,12 @@
           "url": "https://youtu.be/nEZnF22BASk",
           "label": "Edited clips"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-kvie-sacramento-2004-06-t0001.mp4",
+          "seconds": 7431.03
+        }
       ]
     },
     {
@@ -1281,7 +1615,13 @@
       "recording_speed": "EP",
       "digitized": "2026-04-03",
       "ia_identifier": "rewind-sacramento-showtime-hbo-national-1992-05-t0002",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-showtime-hbo-national-1992-05-t0002.mp4",
+          "seconds": 22390.66
+        }
+      ]
     },
     {
       "id": "t0003",
@@ -1305,7 +1645,13 @@
       "recording_speed": "EP",
       "digitized": "2026-04-03",
       "ia_identifier": "rewind-sacramento-multi-sacramento-national-2002-t0003",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-national-2002-t0003.mp4",
+          "seconds": 12796.06
+        }
+      ]
     },
     {
       "id": "t0004",
@@ -1336,6 +1682,12 @@
           "url": "https://youtu.be/x7A3y2Pwbu0",
           "label": "Full tape"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-national-2002-t0004.mp4",
+          "seconds": 12702.37
+        }
       ]
     },
     {
@@ -1364,6 +1716,12 @@
         {
           "url": "https://youtu.be/l9I9GPsdzKg",
           "label": "Full tape"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-will-urbana-1988-12-t0006.mp4",
+          "seconds": 14502.97
         }
       ]
     },
@@ -1399,6 +1757,12 @@
         {
           "url": "https://youtu.be/nYWCbsRvYLQ",
           "label": "Edited clips"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-detroit-1997-2005-t0007.mp4",
+          "seconds": 11366.47
         }
       ]
     },
@@ -1454,6 +1818,12 @@
           "url": "https://youtu.be/2pEN40N4Bds",
           "label": "Commercial: RadioShack"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-toledo-2002-t0008.mp4",
+          "seconds": 19263.73
+        }
       ]
     },
     {
@@ -1481,7 +1851,13 @@
       "recording_speed": "EP",
       "digitized": "2026-04-27",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2003-11-t0009",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-11-t0009.mp4",
+          "seconds": 22179.98
+        }
+      ]
     },
     {
       "id": "t0010",
@@ -1503,7 +1879,13 @@
       "recording_speed": "EP",
       "digitized": "2026-04-29",
       "ia_identifier": "rewind-sacramento-unknown-unknown-1990s-t0010",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-unknown-unknown-1990s-t0010.mp4",
+          "seconds": 11903.07
+        }
+      ]
     },
     {
       "id": "t0011",
@@ -1533,6 +1915,12 @@
         {
           "url": "https://youtu.be/hPR5KrXGBZQ",
           "label": "Edited clips"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-1994-1995-t0011.mp4",
+          "seconds": 20424.33
         }
       ]
     },
@@ -1569,6 +1957,12 @@
           "url": "https://youtu.be/mrSJuY9cpAg",
           "label": "Edited clips"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-toledo-2001-2002-t0012.mp4",
+          "seconds": 22520.02
+        }
       ]
     },
     {
@@ -1602,6 +1996,12 @@
         {
           "url": "https://youtu.be/_ocnZO0pvfE",
           "label": "Edited clips"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-wxyz-detroit-1998-t0013.mp4",
+          "seconds": 16271.41
         }
       ]
     },
@@ -1646,6 +2046,12 @@
           "url": "https://youtu.be/LOI-86q113g",
           "label": "Commercial: XM Satellite Radio"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-t0014.mp4",
+          "seconds": 19988.82
+        }
       ]
     },
     {
@@ -1675,6 +2081,12 @@
         {
           "url": "https://youtu.be/qwh9EJU1R1E",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-t0015.mp4",
+          "seconds": 21694.6
         }
       ]
     },
@@ -1708,6 +2120,12 @@
         {
           "url": "https://youtu.be/PTgv_el0T6o",
           "label": "Full tape"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-kcra-sacramento-2003-03-t0016.mp4",
+          "seconds": 12822.09
         }
       ]
     },
@@ -1743,6 +2161,12 @@
           "url": "https://youtu.be/x3qN-qIHpc4",
           "label": "Edited clips"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-national-sacramento-2002-2003-t0017.mp4",
+          "seconds": 17116.35
+        }
       ]
     },
     {
@@ -1773,6 +2197,12 @@
         {
           "url": "https://youtu.be/IjHmL7RK-fQ",
           "label": "Full tape"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-toledo-2001-t0018.mp4",
+          "seconds": 12480.08
         }
       ]
     },
@@ -1810,6 +2240,12 @@
           "url": "https://youtu.be/48iU79IU2IM",
           "label": "Edited clips"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2011-t0019.mp4",
+          "seconds": 22414.75
+        }
       ]
     },
     {
@@ -1832,7 +2268,13 @@
       "recording_speed": "LP",
       "digitized": "2026-05-19",
       "ia_identifier": "rewind-sacramento-truth-lies-of-911-2002-t0021",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-truth-lies-of-911-2002-t0021.mp4",
+          "seconds": 11542.94
+        }
+      ]
     },
     {
       "id": "t0022",
@@ -1867,6 +2309,12 @@
           "url": "https://youtu.be/bpNUKP2fnEA",
           "label": "Edited clips"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2009-2011-t0022.mp4",
+          "seconds": 19033.1
+        }
       ]
     },
     {
@@ -1897,6 +2345,12 @@
           "url": "https://youtu.be/ljQwSxp6g2I",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-t0023.mp4",
+          "seconds": 21145.91
+        }
       ]
     },
     {
@@ -1904,7 +2358,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — April–September 2003 — KCRA 3 (NBC) / KVIE (PBS) / KMAX 31 (The WB) / KQCA 58 — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nMultiple Sacramento-area stations recorded during various sessions from April through September 2003. Primary stations: KCRA 3 (NBC affiliate, Sacramento, CA) and KVIE (PBS affiliate, Sacramento, CA). Additional content from the Sacramento WB affiliate (identified as KMAX 31 based on WB logo bug; specific call sign not confirmed on-screen) and KQCA 58 (Sacramento local station; network affiliation in 2003 not confirmed). Date range established by multiple on-screen references: Law & Order: SVU episode \"Perfect\" (original airdate April 7, 2003); U.S. Open Championship promo for Final Round (June 15, 2003); Orchard Supply Hardware offer valid through June 22, 2003; Aquafina sweepstakes offer ending September 30, 2003.\n\nRecording lengths across the lot vary widely, from roughly 2–3 hours to 6+ hours. This tape's original cassette label is heavily worn and largely illegible, and the SP/LP/EP speed indicator was not checked by the original recorder.\n\nTape contents: This tape was recorded over in multiple sessions and contains a diverse mix of Sacramento-market programming. KCRA 3 (NBC) content includes a broadcast of the Maxim Hot 100 television special (June 2003) featuring celebrity interviews, and the conclusion of a Law & Order: Special Victims Unit episode (\"Perfect,\" April 7, 2003). Both segments are accompanied by network and local commercial breaks, including spots for Jeep, Bud Light, Orchard Supply Hardware, Off! Mosquito Lantern, Yoplait, and Mitsubishi, as well as NBC promos for Meet My Folks, Crime & Punishment, the 2003 fall lineup, and a theatrical promo for 28 Days Later (June 2003 release). KVIE (PBS) content includes segments of a historical documentary on the American West and the Donner Party, featuring historian Donald Buck and forensic anthropologist Ann Bunch conducting archaeological fieldwork at Chimney Rock, Nebraska. WB affiliate content (KMAX 31) includes promos for Gilmore Girls and Boarding House: North Shore alongside national commercial spots. KQCA 58 content includes segments of a local Sacramento news broadcast from September 2003.\n\nCapture notes: Playback exhibited intermittent tracking and audio issues throughout. The tape stopped itself twice mid-capture and the VCR powered off on one occasion; playback was manually resumed each time without stopping the recording session, so brief interruptions may be present in the resulting file. The final approximately 30 minutes of the tape played without issue. Following the completed capture, the tape detached from its spool during rewind and has been left unrepaired; this recording represents the only existing digitization of this tape.\n\nSource format: VHS (T-120; recording speed unknown — speed indicator on tape label unchecked)\nCapture equipment: Sony SLV-775HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nMultiple Sacramento-area stations recorded during various sessions from April through September 2003. Primary stations: KCRA 3 (NBC affiliate, Sacramento, CA) and KVIE (PBS affiliate, Sacramento, CA). Additional content from the Sacramento WB affiliate (identified as KMAX 31 based on WB logo bug; specific call sign not confirmed on-screen) and KQCA 58 (Sacramento local station; network affiliation in 2003 not confirmed). Date range established by multiple on-screen references: Law & Order: SVU episode \"Perfect\" (original airdate April 7, 2003); U.S. Open Championship promo for Final Round (June 15, 2003); Orchard Supply Hardware offer valid through June 22, 2003; Aquafina sweepstakes offer ending September 30, 2003.\n\nThis tape's original cassette label is heavily worn and largely illegible, and the SP/LP/EP speed indicator was not checked by the original recorder.\n\nTape contents: This tape was recorded over in multiple sessions and contains a diverse mix of Sacramento-market programming. KCRA 3 (NBC) content includes a broadcast of the Maxim Hot 100 television special (June 2003) featuring celebrity interviews, and the conclusion of a Law & Order: Special Victims Unit episode (\"Perfect,\" April 7, 2003). Both segments are accompanied by network and local commercial breaks, including spots for Jeep, Bud Light, Orchard Supply Hardware, Off! Mosquito Lantern, Yoplait, and Mitsubishi, as well as NBC promos for Meet My Folks, Crime & Punishment, the 2003 fall lineup, and a theatrical promo for 28 Days Later (June 2003 release). KVIE (PBS) content includes segments of a historical documentary on the American West and the Donner Party, featuring historian Donald Buck and forensic anthropologist Ann Bunch conducting archaeological fieldwork at Chimney Rock, Nebraska. WB affiliate content (KMAX 31) includes promos for Gilmore Girls and Boarding House: North Shore alongside national commercial spots. KQCA 58 content includes segments of a local Sacramento news broadcast from September 2003.\n\nCapture notes: Playback exhibited intermittent tracking and audio issues throughout. The tape stopped itself twice mid-capture and the VCR powered off on one occasion; playback was manually resumed each time without stopping the recording session, so brief interruptions may be present in the resulting file. The final approximately 30 minutes of the tape played without issue. Following the completed capture, the tape detached from its spool during rewind and has been left unrepaired; this recording represents the only existing digitization of this tape.\n\nSource format: VHS (T-120; recording speed unknown — speed indicator on tape label unchecked)\nCapture equipment: Sony SLV-775HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KCRA",
         "KVIE",
@@ -1924,7 +2378,13 @@
       "recording_speed": "EP",
       "digitized": "2026-05-26",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2003-t0024",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-t0024.mp4",
+          "seconds": 20659.86
+        }
+      ]
     },
     {
       "id": "t0025",
@@ -1953,6 +2413,12 @@
         {
           "url": "https://youtu.be/nX-Dq3nB1S8",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2004-05-t0025.mp4",
+          "seconds": 11376.34
         }
       ]
     },
@@ -1985,6 +2451,12 @@
           "url": "https://youtu.be/1bdS2OK0O9E",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-sanfrancisco-2004-t0026.mp4",
+          "seconds": 22612.95
+        }
       ]
     },
     {
@@ -2016,6 +2488,12 @@
           "url": "https://youtu.be/24hLVF56rVc",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-national-2003-t0027.mp4",
+          "seconds": 21482.72
+        }
       ]
     },
     {
@@ -2042,7 +2520,13 @@
       "recording_speed": "EP",
       "digitized": "2026-06-08",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2012-2015-t0029",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2012-2015-t0029.mp4",
+          "seconds": 22447.05
+        }
+      ]
     },
     {
       "id": "t0030",
@@ -2067,7 +2551,13 @@
       "recording_speed": "EP",
       "digitized": "2026-06-11",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2014-t0030",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2014-t0030.mp4",
+          "seconds": 22402.04
+        }
+      ]
     },
     {
       "id": "t0031",
@@ -2096,6 +2586,12 @@
         {
           "url": "https://youtu.be/gyOK21fXjk4",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-kxtv-kvie-sacramento-2014-08-t0031.mp4",
+          "seconds": 21277.08
         }
       ]
     },
@@ -2127,6 +2623,12 @@
           "url": "https://youtu.be/awwCWYnZyV8",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2009-2012-t0032.mp4",
+          "seconds": 21995.16
+        }
       ]
     },
     {
@@ -2155,6 +2657,12 @@
         {
           "url": "https://youtu.be/e3PafoNRDew",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-kvie-nbc-sacramento-2005-2006-t0033.mp4",
+          "seconds": 22242.41
         }
       ]
     },
@@ -2186,6 +2694,12 @@
           "url": "https://youtu.be/JjVJZKVu_vY",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-newengland-national-1990s-2005-t0034.mp4",
+          "seconds": 22146.71
+        }
       ]
     },
     {
@@ -2211,7 +2725,13 @@
       "recording_speed": "EP",
       "digitized": "2026-06-26",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2010-2014-t0035",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2010-2014-t0035.mp4",
+          "seconds": 22348.22
+        }
+      ]
     },
     {
       "id": "t0036",
@@ -2245,6 +2765,12 @@
           "url": "https://youtu.be/_D_Moz68Faw",
           "label": "Commercial: Sprint MiFi 2200"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2009-08-t0036.mp4",
+          "seconds": 21149.28
+        }
       ]
     },
     {
@@ -2270,7 +2796,13 @@
       "recording_speed": "EP",
       "digitized": "2026-06-30",
       "ia_identifier": "rewind-sacramento-multi-detroit-toledo-2002-09-t0038",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-toledo-2002-09-t0038.mp4",
+          "seconds": 18513.58
+        }
+      ]
     },
     {
       "id": "t0039",
@@ -2295,7 +2827,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-03",
       "ia_identifier": "rewind-sacramento-multi-brownsville-sacramento-1990s-2009-t0039",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-brownsville-sacramento-1990s-2009-t0039.mp4",
+          "seconds": 22293.29
+        }
+      ]
     },
     {
       "id": "t0040",
@@ -2322,7 +2860,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-08",
       "ia_identifier": "rewind-sacramento-multi-sacramento-detroit-2011-t0040",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-detroit-2011-t0040.mp4",
+          "seconds": 22542.78
+        }
+      ]
     },
     {
       "id": "t0041",
@@ -2353,6 +2897,12 @@
           "url": "https://youtu.be/8rFCoWBg-Ps",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2009-t0041.mp4",
+          "seconds": 21151.02
+        }
       ]
     },
     {
@@ -2360,7 +2910,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — September–October 2009 — KVIE (PBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE Channel 6, PBS member station, Sacramento–Stockton–Modesto, California. Content recorded across multiple sessions in September–October 2009. The NewsHour with Jim Lehrer segment is firmly dated September 1, 2009 via on-screen graphics and corroborating news events. Ken Burns' The National Parks: America's Best Idea premiered on KVIE beginning September 27, 2009, placing the documentary segments in the September 27–October 2 premiere window.\n\nTape contents: The bulk of the tape consists of multiple episodes from Ken Burns' PBS documentary series The National Parks: America's Best Idea, covering topics from Yellowstone's establishment and the Buffalo Soldiers through the Hetch Hetchy controversy and John Muir's death in 1914. Documentary segments include interviews with historians and commentators including Dayton Duncan, Shelton Johnson, William Cronon, Terry Tempest Williams, Clay Jenkinson, Alfred Runte, and Gretel Ehrlich, with narration by Peter Coyote. Interspersed are KVIE local underwriting breaks featuring Five Star Bank, InterWest Insurance Services, and Allied Insurance, as well as PBS promotional spots including a ViewFinder: Rob on the Road segment on national parks and promos for KVIE programming blocks (elgourmet.com, Vme Spanish-language programming).\n\nThe tape also includes a complete episode of the PBS children's program Between the Lions (featuring \"The Golden Meaty Awards\" and phonics segments), a BBC World News broadcast covering carbon emissions research at the Royal Botanic Gardens at Kew, the Sam Wanamaker security file story, and the 70th anniversary of the start of World War II, followed by a full broadcast of The NewsHour with Jim Lehrer dated September 1, 2009. NewsHour coverage includes the Station Fire in the Angeles National Forest, auto industry sales figures, Iran's nuclear proposal, Hurricane Jimena, the WWII 70th anniversary commemorations in Gdańsk (featuring Polish President Lech Kaczyński, Russian Prime Minister Vladimir Putin, and German Chancellor Angela Merkel), Libya marking 40 years under Muammar al-Gaddafi, the ArmorGroup embassy security scandal in Kabul, the proposed closure of Standish Maximum Security Prison in Michigan, and a healthcare reform discussion on the public option with Yale professor Jacob Hacker. The tape concludes with a brief segment on the 1984 Brighton hotel bombing targeting Prime Minister Margaret Thatcher.\n\nThis tape is a Fuji T-120 cassette found in a mismatched Maxell HGX-Gold T-120 box, with a handwritten index card documenting multiple rounds of tape reuse. The card is headed \"NEW FUJI\" and contains dense, heavily crossed-out entries referencing prior recordings (including Scrubs, NASCAR, 49ers, WWII, SNL, 20/20, and Jeopardy), with uncrossed entries for \"Nat Parks II\" and \"Brighton Bomb\" corroborating the current content.\n\nSource format: VHS (EP mode, Fuji T-120)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nDigitized and uploaded by Rewind Sacramento.\n\nInstead of discarding them, he took them home and recorded over the original contents with off-air television, which explains why some tapes have labels that do not match their actual recorded content. Content reviewed across the lot originates from the Sacramento and Detroit television markets, spanning the 1990s through 2000s.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE Channel 6, PBS member station, Sacramento–Stockton–Modesto, California. Content recorded across multiple sessions in September–October 2009. The NewsHour with Jim Lehrer segment is firmly dated September 1, 2009 via on-screen graphics and corroborating news events. Ken Burns' The National Parks: America's Best Idea premiered on KVIE beginning September 27, 2009, placing the documentary segments in the September 27–October 2 premiere window.\n\nTape contents: The bulk of the tape consists of multiple episodes from Ken Burns' PBS documentary series The National Parks: America's Best Idea, covering topics from Yellowstone's establishment and the Buffalo Soldiers through the Hetch Hetchy controversy and John Muir's death in 1914. Documentary segments include interviews with historians and commentators including Dayton Duncan, Shelton Johnson, William Cronon, Terry Tempest Williams, Clay Jenkinson, Alfred Runte, and Gretel Ehrlich, with narration by Peter Coyote. Interspersed are KVIE local underwriting breaks featuring Five Star Bank, InterWest Insurance Services, and Allied Insurance, as well as PBS promotional spots including a ViewFinder: Rob on the Road segment on national parks and promos for KVIE programming blocks (elgourmet.com, Vme Spanish-language programming).\n\nThe tape also includes a complete episode of the PBS children's program Between the Lions (featuring \"The Golden Meaty Awards\" and phonics segments), a BBC World News broadcast covering carbon emissions research at the Royal Botanic Gardens at Kew, the Sam Wanamaker security file story, and the 70th anniversary of the start of World War II, followed by a full broadcast of The NewsHour with Jim Lehrer dated September 1, 2009. NewsHour coverage includes the Station Fire in the Angeles National Forest, auto industry sales figures, Iran's nuclear proposal, Hurricane Jimena, the WWII 70th anniversary commemorations in Gdańsk (featuring Polish President Lech Kaczyński, Russian Prime Minister Vladimir Putin, and German Chancellor Angela Merkel), Libya marking 40 years under Muammar al-Gaddafi, the ArmorGroup embassy security scandal in Kabul, the proposed closure of Standish Maximum Security Prison in Michigan, and a healthcare reform discussion on the public option with Yale professor Jacob Hacker. The tape concludes with a brief segment on the 1984 Brighton hotel bombing targeting Prime Minister Margaret Thatcher.\n\nThis tape is a Fuji T-120 cassette found in a mismatched Maxell HGX-Gold T-120 box, with a handwritten index card documenting multiple rounds of tape reuse. The card is headed \"NEW FUJI\" and contains dense, heavily crossed-out entries referencing prior recordings (including Scrubs, NASCAR, 49ers, WWII, SNL, 20/20, and Jeopardy), with uncrossed entries for \"Nat Parks II\" and \"Brighton Bomb\" corroborating the current content.\n\nSource format: VHS (EP mode, Fuji T-120)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KVIE"
       ],
@@ -2377,7 +2927,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-09",
       "ia_identifier": "rewind-sacramento-kvie-sacramento-2009-09-t0042",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kvie-sacramento-2009-09-t0042.mp4",
+          "seconds": 21547.25
+        }
+      ]
     },
     {
       "id": "t0043",
@@ -2421,6 +2977,12 @@
           "url": "https://youtu.be/QC9jTImljC8",
           "label": "Commercial: Windows 7, I'm a PC"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2009-t0043.mp4",
+          "seconds": 21632.5
+        }
       ]
     },
     {
@@ -2428,7 +2990,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — October 2009 — KVIE (PBS) / KCRA (NBC) / KXTV (ABC) / KOVR (CBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nMulti-station off-air recording from the Sacramento, California television market, captured in October 2009. The tape documents channel-hopping across four Sacramento broadcast stations during mid-October 2009, preserving a cross-section of prime-time and daytime programming from the era.\n\nThe recording opens with a broadcast of the NOVA/National Geographic dramatic special \"Darwin's Darkest Hour\" on KVIE Channel 6, Sacramento's PBS member station. The two-part program, starring Henry Ian Cusick as Charles Darwin and Frances O'Connor as Emma Darwin, is presented with PBS underwriting credits from ExxonMobil, Pacific Life (©2009), David H. Koch, the Howard Hughes Medical Institute, the Alfred P. Sloan Foundation, the Arthur Vining Davis Foundations, and the Corporation for Public Broadcasting. Local KVIE breaks include a community profile segment honoring Angelo Montalvo as part of the station's 4th Annual Latino Culture Celebration, an underwriting spot for Wells Fargo Bank, a promo for the musical special \"Jim Brickman: Beautiful World,\" and a station identification break featuring imagery from La Raza Galería Posada with the voiceover \"You're watching member-supported KVIE.\"\n\nThe tape transitions to NBC affiliate KCRA 3 with a segment of Law & Order: Special Victims Unit, accompanied by commercial breaks and network promos for The Jay Leno Show and Law & Order. A KCRA 3 News Night Team at 11:00 PM teaser and a Sleep Train Mattress Centers sponsorship tag are among the local inserts.\n\nThe recording then shifts to ABC affiliate KXTV Channel 10 (branded as News10 abc) with a broadcast of the prime-time drama Eastwick. National commercial breaks include spots for Macy's Columbus Day sales, Latisse featuring Brooke Shields (©2009 Allergan), Samsung DualView camera, Applebee's \"2 for $20,\" the Walt Disney Home Entertainment Diamond Edition release of Snow White and the Seven Dwarfs, and the 2010 Ford Fusion Hybrid. Local Sacramento content includes a News10 Now news brief anchored by Cristina Mendonsa covering the California budget's welfare impact and the resignation of the Roseville City Manager, a promotional spot for Thunder Valley Casino's $800,000 Pirate's Treasure Giveaway in Lincoln, CA, a retail tag for Dreyer's Dibs featuring local supermarket chains Raley's, Bel Air, and Nob Hill Foods, a USDA \"Hungry Pests\" PSA featuring a silhouette of California, and a promo for the daytime talk show Sacramento & Co. ABC network promos advertise the series premiere of V on Tuesday, November 3, and Thursday night programming including FlashForward and Grey's Anatomy.\n\nThe tape also captures programming from CBS owned-and-operated affiliate KOVR Channel 13, including PBS programming (This Old House and Ask This Old House, both ©2009 This Old House Ventures, Inc., distributed by WGBH Boston) picked up on a separate recording pass via KVIE, and prime-time episodes of The Mentalist on CBS. The KOVR segments include local \"Call Kurtis\" consumer advocacy bumpers, CBS 13 News at 10 teasers, and a notable CVS Pharmacy commercial documenting the regional conversion of Northern California's Longs Drugs stores to CVS branding. Commercial breaks feature spots for the 2010 Cadillac SRX, Apple iPhone 3GS, the 2010 Subaru Outback, and a theatrical trailer for Couples Retreat. A digital cable tuner overlay captured on screen shows the channel designation \"13-1 KOVR-DT\" with a 9:00 PM timestamp.\n\nDate estimated as October 2009 based on converging evidence: Pacific Life copyright date of ©2009, Target ad pricing valid through 10/12/09, Macy's Columbus Day sale promotions, ABC promos for the premiere of Ugly Betty on Friday October 16, the ABC series premiere of V announced for November 3, the Snow White Diamond Edition home video release (October 2009), and the theatrical release window for Couples Retreat and Law Abiding Citizen (both October 2009). Gemini's dating analysis suggests October 15, 2009 for portions of the recording based on Thursday night scheduling patterns, though the multi-session nature of the tape means content was likely recorded across several evenings in mid-October 2009.\n\nAn accompanying handwritten index card found with the tape reads: \"NEW TDK HS 4 / Darwin's Dilemma (~1:50); L&O; Eastwick; TOH(30); Mental\" — the recorder's shorthand inventory of the tape's contents, corroborating the programs identified in the digital capture.\n\nThis practice explains label and content mismatches found throughout the lot. Content reviewed from the lot spans the Sacramento and Detroit television markets from the 1990s through 2000s.\n\nSource format: VHS (EP)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nMulti-station off-air recording from the Sacramento, California television market, captured in October 2009. The tape documents channel-hopping across four Sacramento broadcast stations during mid-October 2009, preserving a cross-section of prime-time and daytime programming from the era.\n\nThe recording opens with a broadcast of the NOVA/National Geographic dramatic special \"Darwin's Darkest Hour\" on KVIE Channel 6, Sacramento's PBS member station. The two-part program, starring Henry Ian Cusick as Charles Darwin and Frances O'Connor as Emma Darwin, is presented with PBS underwriting credits from ExxonMobil, Pacific Life (©2009), David H. Koch, the Howard Hughes Medical Institute, the Alfred P. Sloan Foundation, the Arthur Vining Davis Foundations, and the Corporation for Public Broadcasting. Local KVIE breaks include a community profile segment honoring Angelo Montalvo as part of the station's 4th Annual Latino Culture Celebration, an underwriting spot for Wells Fargo Bank, a promo for the musical special \"Jim Brickman: Beautiful World,\" and a station identification break featuring imagery from La Raza Galería Posada with the voiceover \"You're watching member-supported KVIE.\"\n\nThe tape transitions to NBC affiliate KCRA 3 with a segment of Law & Order: Special Victims Unit, accompanied by commercial breaks and network promos for The Jay Leno Show and Law & Order. A KCRA 3 News Night Team at 11:00 PM teaser and a Sleep Train Mattress Centers sponsorship tag are among the local inserts.\n\nThe recording then shifts to ABC affiliate KXTV Channel 10 (branded as News10 abc) with a broadcast of the prime-time drama Eastwick. National commercial breaks include spots for Macy's Columbus Day sales, Latisse featuring Brooke Shields (©2009 Allergan), Samsung DualView camera, Applebee's \"2 for $20,\" the Walt Disney Home Entertainment Diamond Edition release of Snow White and the Seven Dwarfs, and the 2010 Ford Fusion Hybrid. Local Sacramento content includes a News10 Now news brief anchored by Cristina Mendonsa covering the California budget's welfare impact and the resignation of the Roseville City Manager, a promotional spot for Thunder Valley Casino's $800,000 Pirate's Treasure Giveaway in Lincoln, CA, a retail tag for Dreyer's Dibs featuring local supermarket chains Raley's, Bel Air, and Nob Hill Foods, a USDA \"Hungry Pests\" PSA featuring a silhouette of California, and a promo for the daytime talk show Sacramento & Co. ABC network promos advertise the series premiere of V on Tuesday, November 3, and Thursday night programming including FlashForward and Grey's Anatomy.\n\nThe tape also captures programming from CBS owned-and-operated affiliate KOVR Channel 13, including PBS programming (This Old House and Ask This Old House, both ©2009 This Old House Ventures, Inc., distributed by WGBH Boston) picked up on a separate recording pass via KVIE, and prime-time episodes of The Mentalist on CBS. The KOVR segments include local \"Call Kurtis\" consumer advocacy bumpers, CBS 13 News at 10 teasers, and a notable CVS Pharmacy commercial documenting the regional conversion of Northern California's Longs Drugs stores to CVS branding. Commercial breaks feature spots for the 2010 Cadillac SRX, Apple iPhone 3GS, the 2010 Subaru Outback, and a theatrical trailer for Couples Retreat. A digital cable tuner overlay captured on screen shows the channel designation \"13-1 KOVR-DT\" with a 9:00 PM timestamp.\n\nDate estimated as October 2009 based on converging evidence: Pacific Life copyright date of ©2009, Target ad pricing valid through 10/12/09, Macy's Columbus Day sale promotions, ABC promos for the premiere of Ugly Betty on Friday October 16, the ABC series premiere of V announced for November 3, the Snow White Diamond Edition home video release (October 2009), and the theatrical release window for Couples Retreat and Law Abiding Citizen (both October 2009). Gemini's dating analysis suggests October 15, 2009 for portions of the recording based on Thursday night scheduling patterns, though the multi-session nature of the tape means content was likely recorded across several evenings in mid-October 2009.\n\nAn accompanying handwritten index card found with the tape reads: \"NEW TDK HS 4 / Darwin's Dilemma (~1:50); L&O; Eastwick; TOH(30); Mental\" — the recorder's shorthand inventory of the tape's contents, corroborating the programs identified in the digital capture.\n\nSource format: VHS (EP)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KVIE",
         "KCRA",
@@ -2448,7 +3010,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-14",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2009-10-t0044",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2009-10-t0044.mp4",
+          "seconds": 19707.44
+        }
+      ]
     },
     {
       "id": "t0045",
@@ -2478,6 +3046,12 @@
         {
           "url": "https://youtu.be/giNqIOVL9uw",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multistation-sacramento-2005-2010-t0045.mp4",
+          "seconds": 22405.01
         }
       ]
     },
@@ -2510,6 +3084,12 @@
           "url": "https://youtu.be/EuE-Q7mn5JU",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2013-04-t0046.mp4",
+          "seconds": 29795.43
+        }
       ]
     },
     {
@@ -2541,6 +3121,12 @@
           "url": "https://youtu.be/7BDdv6A1AyA",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-kxtv-kcra-kvie-sacramento-2012-07-t0047.mp4",
+          "seconds": 22265.4
+        }
       ]
     },
     {
@@ -2571,6 +3157,12 @@
           "url": "https://youtu.be/YNf8zK0LwgM",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2012-2013-t0048.mp4",
+          "seconds": 22692.06
+        }
       ]
     },
     {
@@ -2578,7 +3170,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Detroit Television — May 1994–April 1999 — WXYZ (ABC) / WDIV (NBC) / WTVS (PBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nOff-air recordings from three Detroit, Michigan stations — WXYZ-TV Channel 7 (ABC), WDIV-TV Channel 4 (NBC), and WTVS Channel 56 (PBS) — spanning May 1994 to April 1999. The tape was recorded over repeatedly, with the most recent material at the head and progressively older surviving layers toward the tail; picture quality degrades noticeably across that span.\n\nTape contents, in the order they appear:\n\nMarch 5, 1999 — WXYZ-TV Channel 7 (ABC). ABC News Nightline with Ted Koppel, including a report on a May 1967 Vietnam War photograph taken at An Hoa and an in-studio panel with the photographer and others connected to it. Inside Edition segments on umbilical cord blood stem cell transplantation and on a computer reconstruction of the 1997 Paris crash that killed Diana, Princess of Wales. Entertainment Tonight, carrying an on-screen date graphic reading March 5, 1999. Politically Incorrect with Bill Maher. Commercial breaks carry a heavy load of Metro Detroit advertisers including Furniture Express, Gardner-White Furniture, ABC Warehouse, Clyde's Carpets, The Eyeglass Factory, New York Carpet World, Carl's Golfland and Wayne County Health Choice, alongside national spots and WXYZ station promotion for The Investigators, the 7 Forecasters weather team, and a late-night broadcast of Amityville Dollhouse.\n\nLate February–early March 1999 — WXYZ-TV Channel 7 (ABC). The Howie Mandel Show, with Eric Roberts promoting the HBO film Lansky and Peta Wilson promoting La Femme Nikita, plus a WXYZ Action News teaser and an extended Phonics Game direct-response advertisement.\n\nApril 19, 1999 — WXYZ-TV Channel 7 (ABC). ABC News Nightline, \"Crisis in Kosovo: Measuring Success and Failure,\" hosted by Forrest Sawyer with Thomas L. Friedman in studio and Dave Marash reporting from Tirana, Albania. Local breaks include Tri-County Pontiac Dealers, Greater Detroit Oldsmobile Dealers, Wallside Windows and F&M Super Drug Stores. The closing station card reads Scripps Howard Broadcasting © 1999.\n\nApril 19, 1999 — WDIV-TV Channel 4 (NBC). Local 4 News with Devin Scillian and Carmen Harlan, weather with Chuck Gaidica, sports with Don Shane previewing the Red Wings–Mighty Ducks playoff opener, and a Lila's Good Health segment with Lila Lazarus. Stories include the U.S. Senate vote awarding Rosa Parks the Congressional Gold Medal, the opening of the Beaumont Heart Center in Royal Oak, and an Anti-Defamation League awards ceremony in Southfield.\n\nAugust 11, 1995 — WXYZ-TV Channel 7 (ABC) and WTVS Channel 56 (PBS). ABC News Nightline with Ted Koppel on Norma McCorvey's move to Operation Rescue. A Channel 7 Action News update with Guy Gordon covering the Oklahoma City bombing indictments. Nightly Business Report. Wall Street Week with Louis Rukeyser, Mary Farrell guest hosting, covering the Netscape public offering and the death of Jerry Garcia. Detroit Black Journal on the O.J. Simpson trial. The McLaughlin Group. A Tonight Show with Jay Leno monologue. WTVS station material includes Channel 56 cookbook contest promotion and local underwriting slates for Comerica, NBD Bank and Masco.\n\nMay 6, 1994 — WTVS Channel 56 (PBS). Nightly Business Report with Paul Kangas, covering Digital Equipment Corporation layoffs, IBM's sales force reorganization, and Alan Blinder's Senate Banking Committee confirmation testimony. Wall Street Week with Louis Rukeyser, with guest Ed Hyman. WTVS local material includes a Prime Time Sweepstakes promotion and underwriting for NBD Bank, Masco and local Cadillac dealers. Picture quality is significantly degraded throughout this portion.\n\nOne brief Tonight Show segment within the 1995 material carries no visible station identification. NBC network programming in the Detroit market aired on WDIV Channel 4, but the affiliate is not confirmed on tape for that segment.\n\nThe cassette's original label carries handwritten titles unrelated to its recorded contents. A ruled index card accompanying the tape logs the off-air recordings in a prior owner's hand under the same \"C\" designation written on the cassette, including an entry reading \"Prob 4/19 News & Nightline\" and a reference to Serbia coverage — corroborating the April 19, 1999 Kosovo material. The same hand annotated the spine \"MANGLED ca 10 min in.\"\n\nRather than throw them out, he took them home and recorded over the original contents with off-air television — which is why tapes in this lot frequently carry labels that have nothing to do with what is actually recorded on them. Recording lengths across the lot vary from roughly two or three hours up to six hours or more, and content identified so far originates from the Detroit and Sacramento markets, spanning the 1990s through the 2000s.\n\nSource format: VHS (EP)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nCapture note: Approximately midway through the recording the picture drops from color to black-and-white and remains monochrome through the end of the tape. The original broadcasts are believed to have been in color. The cause has not been determined and may originate in the source tape, the playback deck, or the capture chain; no correction has been applied and the file is presented exactly as captured.\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nOff-air recordings from three Detroit, Michigan stations — WXYZ-TV Channel 7 (ABC), WDIV-TV Channel 4 (NBC), and WTVS Channel 56 (PBS) — spanning May 1994 to April 1999. The tape was recorded over repeatedly, with the most recent material at the head and progressively older surviving layers toward the tail; picture quality degrades noticeably across that span.\n\nTape contents, in the order they appear:\n\nMarch 5, 1999 — WXYZ-TV Channel 7 (ABC). ABC News Nightline with Ted Koppel, including a report on a May 1967 Vietnam War photograph taken at An Hoa and an in-studio panel with the photographer and others connected to it. Inside Edition segments on umbilical cord blood stem cell transplantation and on a computer reconstruction of the 1997 Paris crash that killed Diana, Princess of Wales. Entertainment Tonight, carrying an on-screen date graphic reading March 5, 1999. Politically Incorrect with Bill Maher. Commercial breaks carry a heavy load of Metro Detroit advertisers including Furniture Express, Gardner-White Furniture, ABC Warehouse, Clyde's Carpets, The Eyeglass Factory, New York Carpet World, Carl's Golfland and Wayne County Health Choice, alongside national spots and WXYZ station promotion for The Investigators, the 7 Forecasters weather team, and a late-night broadcast of Amityville Dollhouse.\n\nLate February–early March 1999 — WXYZ-TV Channel 7 (ABC). The Howie Mandel Show, with Eric Roberts promoting the HBO film Lansky and Peta Wilson promoting La Femme Nikita, plus a WXYZ Action News teaser and an extended Phonics Game direct-response advertisement.\n\nApril 19, 1999 — WXYZ-TV Channel 7 (ABC). ABC News Nightline, \"Crisis in Kosovo: Measuring Success and Failure,\" hosted by Forrest Sawyer with Thomas L. Friedman in studio and Dave Marash reporting from Tirana, Albania. Local breaks include Tri-County Pontiac Dealers, Greater Detroit Oldsmobile Dealers, Wallside Windows and F&M Super Drug Stores. The closing station card reads Scripps Howard Broadcasting © 1999.\n\nApril 19, 1999 — WDIV-TV Channel 4 (NBC). Local 4 News with Devin Scillian and Carmen Harlan, weather with Chuck Gaidica, sports with Don Shane previewing the Red Wings–Mighty Ducks playoff opener, and a Lila's Good Health segment with Lila Lazarus. Stories include the U.S. Senate vote awarding Rosa Parks the Congressional Gold Medal, the opening of the Beaumont Heart Center in Royal Oak, and an Anti-Defamation League awards ceremony in Southfield.\n\nAugust 11, 1995 — WXYZ-TV Channel 7 (ABC) and WTVS Channel 56 (PBS). ABC News Nightline with Ted Koppel on Norma McCorvey's move to Operation Rescue. A Channel 7 Action News update with Guy Gordon covering the Oklahoma City bombing indictments. Nightly Business Report. Wall Street Week with Louis Rukeyser, Mary Farrell guest hosting, covering the Netscape public offering and the death of Jerry Garcia. Detroit Black Journal on the O.J. Simpson trial. The McLaughlin Group. A Tonight Show with Jay Leno monologue. WTVS station material includes Channel 56 cookbook contest promotion and local underwriting slates for Comerica, NBD Bank and Masco.\n\nMay 6, 1994 — WTVS Channel 56 (PBS). Nightly Business Report with Paul Kangas, covering Digital Equipment Corporation layoffs, IBM's sales force reorganization, and Alan Blinder's Senate Banking Committee confirmation testimony. Wall Street Week with Louis Rukeyser, with guest Ed Hyman. WTVS local material includes a Prime Time Sweepstakes promotion and underwriting for NBD Bank, Masco and local Cadillac dealers. Picture quality is significantly degraded throughout this portion.\n\nOne brief Tonight Show segment within the 1995 material carries no visible station identification. NBC network programming in the Detroit market aired on WDIV Channel 4, but the affiliate is not confirmed on tape for that segment.\n\nThe cassette's original label carries handwritten titles unrelated to its recorded contents. A ruled index card accompanying the tape logs the off-air recordings in a prior owner's hand under the same \"C\" designation written on the cassette, including an entry reading \"Prob 4/19 News & Nightline\" and a reference to Serbia coverage — corroborating the April 19, 1999 Kosovo material. The same hand annotated the spine \"MANGLED ca 10 min in.\"\n\nSource format: VHS (EP)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nCapture note: Approximately midway through the recording the picture drops from color to black-and-white and remains monochrome through the end of the tape. The original broadcasts are believed to have been in color. The cause has not been determined and may originate in the source tape, the playback deck, or the capture chain; no correction has been applied and the file is presented exactly as captured.\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "WXYZ",
         "WDIV",
@@ -2601,6 +3193,12 @@
         {
           "url": "https://youtu.be/Kc0oa__jAFI",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-1994-1999-t0050.mp4",
+          "seconds": 14005.97
         }
       ]
     },
@@ -2631,6 +3229,12 @@
           "url": "https://youtu.be/tRrlmoMIoEk",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-detroit-wxyz-2002-t0051.mp4",
+          "seconds": 5804.47
+        }
       ]
     },
     {
@@ -2655,7 +3259,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-22",
       "ia_identifier": "rewind-sacramento-kvie-sacramento-2003-t0052",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kvie-sacramento-2003-t0052.mp4",
+          "seconds": 5933
+        }
+      ]
     },
     {
       "id": "t0053",
@@ -2664,14 +3274,17 @@
       "title": "Sacramento Television — February–May 2005 — KTXL FOX 40 (FOX) / KCRA 3 (NBC) / KOVR 13 (CBS) / KVIE 6 (PBS) — Off-Air VHS Recording",
       "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKTXL FOX 40 (FOX), KCRA 3 (NBC), KOVR 13 (CBS) and KVIE 6 (PBS), Sacramento–Stockton–Modesto, California. Recorded across five sessions between February and May 2005, in non-chronological order — the earliest session sits at the end of the tape. Session dates are established from on-screen station identification, dated commercial offers, network promos for scheduled broadcasts, and race telemetry; the KCRA session is datable to early-to-mid May 2005 but not to a specific day.\n\nTape contents: KTXL FOX 40, Wednesday May 4, 2005 — a FOX sitcom block with commercial breaks and the opening of FOX 40 News, including local spots for UC Davis Health System, Safeway and Kmart. KCRA 3, early-to-mid May 2005 — NBC primetime drama and a Dateline NBC / Court TV report titled \"Deadly Alliance,\" with KCRA 3 Reports news teasers, KCRA 3 Weather Plus promos, and local advertising for Roseville Toyota, Sleep Train Mattress Centers, Foster Farms and the Sacramento-area Infiniti dealer group. KOVR 13, Saturday May 7, 2005 — a 48 Hours Mystery episode titled \"Secrets from the Grave\" with KOVR 13 News at 11 teasers and California political advertising. KOVR 13, Sunday May 8, 2005 — a full 60 Minutes broadcast: Mike Wallace's interview with Vladimir Putin ahead of the 60th anniversary of V-E Day, Morley Safer at West Point, Steve Kroft on Ray Romano before the Everybody Loves Raymond finale, and Andy Rooney's V-E Day commentary; commercial breaks include a local John L. Sullivan Chevrolet spot from the Roseville Auto Mall. KVIE 6 — an untitled PBS documentary segment on cattle, covering Maasai pastoralism in the Ngorongoro Crater and industrial feedlot agriculture. KTXL FOX 40, Sunday February 27, 2005 — live NASCAR on FOX coverage of the Auto Club 500 from California Speedway, laps 32 through 63, including Dale Earnhardt Jr.'s left-front tire failure on lap 59, with a local Elk Grove Toyota spot and a FOX 40 News station bumper. The recording ends mid-broadcast and the remainder of the tape is unrecorded.\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: [RESOLUTION PENDING FFPROBE], 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
-        "KTXL; KCRA; KOVR; KVIE"
+        "KTXL",
+        "KCRA",
+        "KOVR",
+        "KVIE"
       ],
       "network": "FOX; NBC; CBS; PBS",
       "market": "Sacramento, CA",
       "market_city": "Sacramento",
       "market_state": "CA",
       "national": false,
-      "content_date": "February 2, 2025",
+      "content_date": "February 2005",
       "content_year": null,
       "content_month": null,
       "date_confidence": "confirmed",
@@ -2684,6 +3297,12 @@
           "url": "https://youtu.be/4gQLbjOXLMA",
           "label": ""
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2005-t0053.mp4",
+          "seconds": 22773.44
+        }
       ]
     },
     {
@@ -2693,7 +3312,10 @@
       "title": "Sacramento Television — KXTV, KOVR, KCRA and KVIE — July–August 2021",
       "description": "An off-air VHS recording from the Sacramento–Stockton–Modesto television market containing multiple recording sessions from July and August 2021. Confirmed material includes KOVR and KCRA local news, weather, wildfire, and sports coverage on July 24; KCRA coverage of the Tokyo 2020 Olympics on July 25; ABC News Nightline on KXTV and BBC World News on KVIE World on July 27; KXTV and KOVR local news on July 28; and KOVR local news on July 31. Later sessions contain the CBS Dream Team programs Mission Unstoppable, Hope in the Wild, Pet Vet Dream Team, and All In with Laila Ali, followed by CBS Sports coverage of BIG3 basketball games involving Power, Ball Hogs, Trilogy, and Triplets. Commercial breaks, station promos, channel changes, and network bumpers appear throughout. The precise dates of the later CBS Dream Team and BIG3 sessions are uncertain, but their surrounding advertising and broadcast context place them in summer 2021.\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.",
       "stations": [
-        "KXTV; KOVR; KCRA; KVIE"
+        "KXTV",
+        "KOVR",
+        "KCRA",
+        "KVIE"
       ],
       "network": "ABC; CBS; NBC; PBS",
       "market": "Sacramento, CA",
@@ -2708,7 +3330,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-23",
       "ia_identifier": "rewind-sacramento-t0054-6",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2021-t0054.mp4",
+          "seconds": 22167.5
+        }
+      ]
     },
     {
       "id": "t0055",
@@ -2717,7 +3345,8 @@
       "title": "Sacramento TV — KVIE 6 / CBS 13 — Documentaries, Drama, News & Commercials — February 2018",
       "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE Public Television (PBS) and KOVR CBS 13 (CBS), Sacramento–Stockton–Modesto, California. Recorded during multiple sessions in February 2018. Month-level precision is estimated from dated program, promo, commercial, and copyright evidence; exact local recording dates are not confirmed for every session.\n\nTape contents: KOVR/CBS 13 local news from Roseville; KVIE/PBS presentations of NOVA's \"First Face of America,\" Independent Lens' \"The Black Panthers: Vanguard of the Revolution,\" an American Experience documentary about the Palmer Raids and Wall Street bombing, and FRONTLINE's \"Bitter Rivals: Iran and Saudi Arabia\"; KOVR/CBS 13 broadcasts of Bull, Survivor: Ghost Island, SEAL Team, CBS 13 News at 10, station promos, local news and weather teases, and commercial breaks. Several PBS sections contain severe recorded signal breakup, macroblocking, audio dropouts, and \"Bad or no signal!\" overlays. The tape ends with black/static and a blue VCR screen.\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 480x320, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
-        "KVIE; KOVR"
+        "KVIE",
+        "KOVR"
       ],
       "network": "PBS; CBS",
       "market": "Sacramento, CA",
@@ -2736,6 +3365,12 @@
         {
           "url": "https://youtu.be/0T4PRVdI4ms",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "t0055.mp4",
+          "seconds": 22191.16
         }
       ]
     },
@@ -2764,7 +3399,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-25",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2015-t0056",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2015-t0056.mp4",
+          "seconds": 22293.86
+        }
+      ]
     },
     {
       "id": "t0057",
@@ -2795,6 +3436,12 @@
         {
           "url": "https://youtu.be/hv-DzW5i7Jc",
           "label": ""
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2017-2018-t0057.mp4",
+          "seconds": 24052.12
         }
       ]
     },
@@ -2833,6 +3480,12 @@
           "url": "https://youtu.be/ruABjwo9P5g",
           "label": "Edited clips"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2007-2009-t0058.mp4",
+          "seconds": 22253.59
+        }
       ]
     },
     {
@@ -2857,7 +3510,13 @@
       "recording_speed": "SP",
       "digitized": "2026-07-28",
       "ia_identifier": "rewind-sacramento-kcra-sacramento-2002-11-t0059",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kcra-sacramento-2002-11-t0059.mp4",
+          "seconds": 7128.43
+        }
+      ]
     },
     {
       "id": "t0060",
@@ -2881,7 +3540,13 @@
       "recording_speed": "SP",
       "digitized": "2026-07-28",
       "ia_identifier": "rewind-sacramento-kxtv-sacramento-2002-12-t0060",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kxtv-sacramento-2002-12-t0060.mp4",
+          "seconds": 7420.89
+        }
+      ]
     },
     {
       "id": "t0061",
@@ -2907,7 +3572,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-28",
       "ia_identifier": "rewind-sacramento-multi-sacramento-1989-2003-t0061",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-1989-2003-t0061.mp4",
+          "seconds": 22502.54
+        }
+      ]
     },
     {
       "id": "t0062",
@@ -2933,7 +3604,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-29",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2003-t0062",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-t0062.mp4",
+          "seconds": 21899.91
+        }
+      ]
     },
     {
       "id": "t0063",
@@ -2959,7 +3636,13 @@
       "recording_speed": "EP",
       "digitized": "2026-07-30",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2004-t0063",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2004-t0063.mp4",
+          "seconds": 17697.31
+        }
+      ]
     },
     {
       "id": "t0064",
@@ -2991,6 +3674,12 @@
           "url": "https://youtu.be/KIdA13u1cfc",
           "label": "Commercial: Carl's Jr. Six Dollar Burger"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-detroit-1999-2003-t0064.mp4",
+          "seconds": 11278.11
+        }
       ]
     },
     {
@@ -3016,7 +3705,13 @@
       "recording_speed": "EP",
       "digitized": "",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2002-t0065",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2002-t0065.mp4",
+          "seconds": 16450.62
+        }
+      ]
     },
     {
       "id": "t0066",
@@ -3051,6 +3746,12 @@
           "url": "https://youtu.be/5DdqpBmdL7o",
           "label": "Commercial: Kodak Perfect Touch"
         }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-sacramento-2002-t0066.mp4",
+          "seconds": 22363.36
+        }
       ]
     },
     {
@@ -3075,7 +3776,13 @@
       "recording_speed": "EP",
       "digitized": "2026-08-08",
       "ia_identifier": "rewind-sacramento-kvie-sacramento-2002-12-t0067",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kvie-sacramento-2002-12-t0067.mp4",
+          "seconds": 22229.76
+        }
+      ]
     },
     {
       "id": "t0068",
@@ -3099,7 +3806,13 @@
       "recording_speed": "SP",
       "digitized": "2026-08-10",
       "ia_identifier": "rewind-sacramento-kcra-sacramento-2002-11-t0068",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kcra-sacramento-2002-11-t0068.mp4",
+          "seconds": 7399.57
+        }
+      ]
     },
     {
       "id": "t0187",
@@ -3123,7 +3836,13 @@
       "recording_speed": "LP",
       "digitized": "2026-04-28",
       "ia_identifier": "rewind-sacramento-kcra-sacramento-1980s-t0187",
-      "youtube": []
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kcra-sacramento-1980s-t0187.mp4",
+          "seconds": 9902.27
+        }
+      ]
     },
     {
       "id": "t0188",
@@ -3156,6 +3875,12 @@
         {
           "url": "https://youtu.be/qv2fd4y31a8",
           "label": "Commercial: Ford Aerostar"
+        }
+      ],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-1985-t0188.mp4",
+          "seconds": 5995.96
         }
       ]
     }
