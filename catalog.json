@@ -9,12 +9,12 @@
       },
       "VHS": {
         "all": 447,
-        "published": 119
+        "published": 121
       }
     },
     "by_stage": {
-      "Captured": 14,
-      "Internet Archive Uploaded": 56,
+      "Captured": 12,
+      "Internet Archive Uploaded": 58,
       "Labeled": 341,
       "Metadata Identified": 3,
       "Workflow Completed": 60,
@@ -31,10 +31,10 @@
       },
       "off-air": {
         "all": 389,
-        "published": 65
+        "published": 67
       }
     },
-    "published": 119
+    "published": 121
   },
   "tapes": [
     {
@@ -3811,6 +3811,67 @@
         {
           "file": "rewind-sacramento-kcra-sacramento-2002-11-t0068.mp4",
           "seconds": 7399.57
+        }
+      ]
+    },
+    {
+      "id": "t0069",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Detroit Television — June 2000–Spring 2001 — WTVS 56 (PBS) / WXYZ 7 (ABC) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWTVS 56, Detroit Public TV (PBS), and WXYZ 7 (ABC), Detroit, Michigan. Recorded June 2000 through spring 2001. The tape was reused and holds three recording sessions, with the newest first. The WTVS session is from April or early May 2001, dated by the March 31, 2001 premiere of its New Yankee Workshop episode and a promo for Conquistadors on May 9. The second session, from WXYZ, is from late January 2001, dated by a 2001 copyright notice and an advertisement for performances from January 31 to February 2. The third session, also from WXYZ, is from about June 2000, dated by its news content and a cable television offer expiring in 2000. The recorder's handwritten index card, kept with the tape, lists \"YWS/TOH\", matching the two WTVS programs.\n\nTape contents:\nWTVS 56 (PBS), April or early May 2001: The New Yankee Workshop with Norm Abram, joined in progress, building a barrister's bookcase, followed by PBS underwriting breaks and Detroit Public TV promos, then an episode of This Old House from the West Palm Beach, Florida project. Segments cover garage repairs, removal of a concrete driveway, pool coping and a block retaining wall, drip irrigation, and Norm Abram's tour of a $13.9 million Palm Beach mansion.\n\nWXYZ 7 (ABC), late January 2001: the closing moments of Politically Incorrect with Bill Maher, followed by a rerun of Mad About You (\"Cheating on Sheila\"), which cuts off before the end. Local advertising includes Telepersonals, the Macomb Center for the Performing Arts and attorney Evan A. Zagoria, along with WXYZ promos for Oprah and 7 Action News.\n\nWXYZ 7 (ABC), about June 2000: part of an episode of Inside Edition, with a report on a celebrity stalking case and the opening of a report on Jennifer Aniston and her mother's memoir. Local advertising includes MediaOne cable, Gardner-White Furniture, Clyde's carpet, Walt Michal's RV Center in Belleville and Weather Gard Window & Door Factory, along with a WXYZ 7 Action News weather promo with Jerry Hodak. The recording ends during the Aniston report.\n\nProgram start times:\n0:00:02 Brief fragment of an ABC program\n0:00:04 The New Yankee Workshop: barrister's bookcase (joined in progress)\n0:25:38 This Old House: West Palm Beach project, garage repairs\n0:30:05 This Old House: driveway removal, pool coping and retaining wall\n0:35:40 This Old House: drip irrigation\n0:39:45 This Old House: Palm Beach mansion tour\n0:50:02 Blank tape\n0:50:24 WXYZ 7, late January 2001: joined during a commercial\n0:51:20 Politically Incorrect with Bill Maher (closing moments)\n0:52:02 Mad About You: \"Cheating on Sheila\" (partial)\n1:09:41 Blank tape\n1:10:01 WXYZ 7, about June 2000: Inside Edition (joined in progress)\n1:13:20 Inside Edition: celebrity stalking report\n1:16:54 Inside Edition: Inside Track, Jennifer Aniston trivia\n1:20:37 Inside Edition: Jennifer Aniston and her mother's memoir (partial)\n1:21:16 End of recording\n\nPBS underwriting breaks and station promos:\n0:20:34 Columbia Forest Products, Minwax, Porter-Cable, Delta Woodworking Machinery, New Yankee Workshop home video and plans offer\n0:22:18 PBS ident, This Old House promo, Mystery! \"Second Sight\" promo, Antiques Roadshow promo, Great Entrepreneurs promo, Autoline Detroit promo, Conquistadors promo, Religion & Ethics NewsWeekly promo, Detroit Public TV station ID, Bank One\n0:26:50 Ace Hardware, State Farm Insurance, Krylon, Saturn\n\nCommercial breaks:\n0:50:24 Telepersonals\n0:51:52 ABC ident, WXYZ promo for Oprah\n0:58:17 GEICO Direct, Healthy Choice Bowls\n1:05:47 Bally Total Fitness, Lunchables, Neosporin, Macomb Center for the Performing Arts, Clorox Disinfecting Spray and Wipes, Evan A. Zagoria, Attorney at Law, WXYZ 7 Action News promo\n1:10:19 Meineke, Inside Edition website promo, MediaOne, Gardner-White Furniture, Clyde's carpet, Walt Michal's RV Center, WXYZ 7 Action News weather promo\n1:17:10 Mylanta Supreme, ThermaSilk, Hollywood.com, Aleve\n1:19:24 Miracle Whip, Weather Gard Window & Door Factory, Jell-O, Inside Edition promo\n\nThe cassette's original label reads \"Adobe Photoshop Version 2.5\" and is dated 4/93. It does not reflect the recorded contents.\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "WTVS",
+        "WXYZ"
+      ],
+      "network": "PBS, ABC",
+      "market": "Detroit, MI",
+      "market_city": "Detroit",
+      "market_state": "MI",
+      "national": false,
+      "content_date": "June 2000",
+      "content_year": 2000,
+      "content_month": 6,
+      "date_confidence": "probable",
+      "duration_minutes": 81,
+      "recording_speed": "EP",
+      "digitized": "2026-08-10",
+      "ia_identifier": "rewind-sacramento-multi-detroit-2000-2001-t0069",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-2000-2001-t0069.mp4",
+          "seconds": 4876.78
+        }
+      ]
+    },
+    {
+      "id": "t0070",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Detroit Television — November 2000–October 2002 — WXYZ 7 (ABC) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWXYZ 7 (ABC), Detroit, Michigan, with a brief switch to an NBC station. Recorded November 6, 2000, October 7–8, 2002 and October 15, 2002. The tape was reused and holds three recording sessions, with the newest first. The October 15, 2002 session is dated by its news coverage, including a 378-point rise in the Dow Jones Industrial Average, and by the recorder's handwritten index card, which notes \"10/15\" and \"WNT ~1.5h in\". The second session was recorded overnight on October 7–8, 2002, dated by coverage of that evening's presidential speech on Iraq from Cincinnati. The third session is the November 6, 2000 Monday Night Football game, played the night before the presidential election.\n\nTape contents:\nWXYZ 7 (ABC), October 15, 2002: the end of The Oprah Winfrey Show, on being single over 35, followed by WXYZ Action News at 5 and Action News at 6 and part of ABC World News Tonight. Local stories include a Rouge Steel accident in Dearborn, the second Granholm–Posthumus debate for governor, a threat at West Bloomfield High School, the dispute over control of the Detroit water system, a segment with Detroit Mayor Kwame Kilpatrick, a new Kmart logo tested in White Lake Township, Dominik Hasek's clothing line and Kirk Gibson joining the Detroit Tigers as bench coach. National stories include the Washington, D.C. area sniper investigation, the Bali nightclub bombing, the ImClone insider trading case and the Iraqi referendum on Saddam Hussein. During a commercial break the recording switches to an NBC station for part of that evening's NBC network newscast, with reports on prostate cancer testing and the sniper's victims.\n\nWXYZ 7 (ABC), night of October 7–8, 2002: the late edition of WXYZ Action News, joined in progress, with the televised Granholm–Posthumus debate in Grand Rapids, the Giants eliminating the Braves, Ernie Harwell on the Tigers manager search and the launch of space shuttle Atlantis. It is followed by ABC News Nightline with Chris Bury, on President Bush's Iraq speech, Tora Bora and U.S. troops in Afghanistan; Nightline Up Close, with Ted Koppel's interview of Nia Vardalos about My Big Fat Greek Wedding; Entertainment Tonight; and part of Inside Edition.\n\nWXYZ 7 (ABC), November 6, 2000: Monday Night Football, Minnesota Vikings at Green Bay Packers, from Lambeau Field. The recording joins the game in the first quarter and ends in the third, with Minnesota leading 13–10, and includes the Lexus Halftime Show. Breaks carry election-eve political advertising and WXYZ Action News promos on Detroit Lions coach Bobby Ross's announcement.\n\nProgram start times:\n0:00:03 WXYZ 7, October 15, 2002: joined during a commercial break\n0:02:40 The Oprah Winfrey Show (closing segments)\n0:12:33 WXYZ Action News at 5\n0:17:43 Rouge Steel accident\n0:22:57 Governor debate\n0:44:10 West Bloomfield High School threat\n0:50:16 Dating over 35, Table for Eight\n1:02:01 Sports: Dominik Hasek clothing line\n1:12:34 WXYZ Action News at 6\n1:19:07 Mayor Kwame Kilpatrick\n1:38:42 Sports: Kirk Gibson, Tigers bench coach\n1:44:38 ABC World News Tonight\n1:53:48 Iraq referendum\n2:03:07 NBC station: NBC network newscast (joined in progress)\n2:11:48 Blank tape\n2:12:02 WXYZ 7, October 7–8, 2002: WXYZ Action News (joined in progress)\n2:23:11 Grand Rapids governor debate\n2:30:51 Sports: Giants eliminate Braves\n2:36:23 Space shuttle Atlantis launch\n2:37:11 ABC News Nightline: Iraq speech\n2:46:08 Nightline: Tora Bora\n2:54:44 Nightline: U.S. troops in Afghanistan\n3:02:01 Nightline Up Close: Nia Vardalos\n3:30:24 Entertainment Tonight\n3:55:22 Inside Edition (partial)\n4:10:47 Blank tape\n4:11:08 WXYZ 7, November 6, 2000: Monday Night Football, Vikings at Packers (joined in progress)\n5:40:28 Lexus Halftime Show\n5:50:13 Second half\n6:07:34 End of recording\n\nCommercial breaks, October 15, 2002:\n0:00:03 Crest Whitestrips, Payless ShoeSource, Clinical Weight Management Center, Wal-Mart, Perfect Mortgage, Room for Everything\n0:04:12 Ad opposing Joe Knollenberg, Kibbles 'n Bits, Proposal K, Pillsbury Golden Layers, Big Lots, WXYZ Action News promo\n0:07:39 Omni Hotels, Merry Maids, V8, Clorox, The Santa Clause 2, Liquid-Plumr, LoanGiant\n0:11:05 Ad opposing Dick Posthumus\n0:26:10 WXYZ Action News promos, Edward Jones, Zocor, Proposal 4, Dodge Durango\n0:37:00 WXYZ Action News promo, Proposal K, DISH Network, Casino Windsor, ad opposing Joe Knollenberg\n0:41:36 The Oprah Winfrey Show promo, Thaddeus McCotter for Congress, Proposal 3, ad opposing David Fink, Fox Run Village and Henry Ford Village\n0:53:13 WXYZ Action News promo, Wallside Windows, Art Van, Kurtis Cabinet Express, Big Lots, Walgreens, Buick\n0:59:11 Entertainment Tonight promo, United Seniors Association, Michigan Department of Community Health, Wallside Windows, Greektown Casino\n1:04:56 Doppler 7 Weather promo, Michigan Department of Community Health, Candice Miller for Congress, 42nd Street at the Masonic Temple Theatre, Michigan Chamber of Commerce ad on Dick Posthumus\n1:09:07 Chrysler PT Cruiser, ad opposing Dick Posthumus, Radio City Christmas Spectacular at the Fox, Worry Free Vacations, Thaddeus McCotter for Congress\n1:24:10 ABC World News Tonight promo, Michigan Lottery, OptimEyes, Proposal 3, ad opposing David Fink\n1:28:11 WXYZ Action News promos, Walsh College, Chrysler Sebring, OptimEyes, ad opposing Joe Knollenberg, ad opposing Dick Posthumus\n1:35:45 WXYZ Action News This Morning promo, Hansons Windows & Siding, Proposal K, Buick, Casino Windsor\n1:41:31 WXYZ Action News at 7 promo, Art Van, Candice Miller for Congress, Thaddeus McCotter for Congress, Sports Update promo, Northwest Airlines, Michigan Chamber of Commerce ad on Dick Posthumus, Empire Home Services\n1:55:58 Buick, Total Raisin Bran, Shell, LensCrafters, Dulcolax\n2:00:57 Shell, Allegra, Liquid-Plumr, LensCrafters, Chevy Silverado\n2:06:29 (NBC) DuPont Stainmaster, Marie Callender's, Pontiac, Gateway, Detrol LA, MSNBC Donahue promo, Saturday Night Live promo\n\nCommercial breaks, October 7–8, 2002:\n2:15:25 Nightline promo, Mike Rogers for Congress, Volkswagen, Belle Tire, Circuit City, Kellogg's Cracklin' Oat Bran\n2:20:55 Doppler 7 Weather promo, Mitsubishi, Wallside Windows, Walt Disney World, Greektown Casino\n2:28:55 The Oprah Winfrey Show promo, Mercury Mountaineer, Best Buy, Action News This Morning promo\n2:34:18 Station promo, Michigan Regional Council of Carpenters and Millwrights, LoanGiant\n2:44:04 Microsoft .NET, Pontiac, ABC World News Tonight promo, WXYZ Action News promo, Tim Hortons\n2:53:06 GMC Sierra Denali, FedEx, Pontiac, MDs promo\n3:10:24 HealthQuest Chiropractic Centers, Gardner-White Furniture\n3:17:17 Zest, Listerine PocketPaks, Filtrete, Cingular Wireless, Pert Plus, The Bachelor promo, Doppler 7 Weather promo, LoanGiant, Make-A-Wish Foundation, United Way\n3:25:19 GMC Sierra, Flonase, MDs promo, WXYZ Action News promo, Army National Guard, adoption public service announcement\n3:29:38 ABC News promo, United Way, WXYZ promo\n3:40:44 L'Oréal Endless, Neutrogena Visibly Firm, Wal-Mart, Entertainment Tonight promo, America's Best Contacts & Eyeglasses\n3:44:48 Pepcid, WXYZ Action News promo\n3:52:31 Tombstone Pizza, West Nile virus public service announcement, Natural White, Merry Maids\n3:54:15 Food Network Emeril Salutes America Sweepstakes, Rock Financial, Doppler 7 Weather promo\n4:05:50 Weik & Associates, Hansons Windows\n\nCommercial breaks, November 6, 2000:\n4:18:49 How the Grinch Stole Christmas, Coors Light, Ford Super Duty\n4:21:24 Ford Escape, McDonald's, United Airlines, ABC college football promo\n4:34:17 Fidelity Investments, Proposal 1, WXYZ promo\n4:37:29 MSN Explorer, Ford Super Duty, The Miracle Worker promo\n4:40:40 Ford Escape, FedEx, Coors Light, ABC News election night promo, The Drew Carey Show promo\n4:44:52 Ameritrade, OfficeMax, Whose Line Is It Anyway? promo\n4:54:36 Bud Light, Circuit City, Chrysler Sebring\n4:58:57 ESPN.com and Ameritech Wireless, Chrysler, Visa\n5:06:27 Chrysler Town & Country, Bud Light, Two Guys and a Girl promo\n5:09:33 Nortel Networks, Chrysler Town & Country, The Drew Carey Show promo\n5:22:32 Little Nicky, State Farm, Intel Pentium III, Spin City promo\n5:25:24 UPS\n5:37:19 NFL, United Way, The Drew Carey Show promo, Spin City promo, Kinko's, Gore/Lieberman ad, WXYZ Action News promo\n5:47:04 The Beatles Revolution promo, WXYZ Action News promo, Michigan Chamber of Commerce judicial election ad, ad opposing Michigan Supreme Court justices Markman, Taylor and Young, George W. Bush campaign ad, WXYZ The Investigators promo\n6:02:57 20/20 promo, Budweiser\n6:04:08 Southwest Airlines, Compaq ProLiant, Budweiser\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "WXYZ"
+      ],
+      "network": "ABC, NBC",
+      "market": "Detroit, MI",
+      "market_city": "Detroit",
+      "market_state": "MI",
+      "national": false,
+      "content_date": "November 6, 2000",
+      "content_year": 2000,
+      "content_month": 11,
+      "date_confidence": "confirmed",
+      "duration_minutes": 368,
+      "recording_speed": "EP",
+      "digitized": "2026-12-22",
+      "ia_identifier": "rewind-sacramento-multi-detroit-2000-2002-t0070",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-2000-2002-t0070.mp4",
+          "seconds": 22054.59
         }
       ]
     },
