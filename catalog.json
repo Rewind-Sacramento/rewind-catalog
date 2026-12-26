@@ -9,12 +9,12 @@
       },
       "VHS": {
         "all": 447,
-        "published": 121
+        "published": 124
       }
     },
     "by_stage": {
-      "Captured": 12,
-      "Internet Archive Uploaded": 58,
+      "Captured": 10,
+      "Internet Archive Uploaded": 60,
       "Labeled": 341,
       "Metadata Identified": 3,
       "Workflow Completed": 60,
@@ -31,10 +31,10 @@
       },
       "off-air": {
         "all": 389,
-        "published": 67
+        "published": 70
       }
     },
-    "published": 121
+    "published": 124
   },
   "tapes": [
     {
@@ -2268,7 +2268,12 @@
       "recording_speed": "LP",
       "digitized": "2026-05-19",
       "ia_identifier": "rewind-sacramento-truth-lies-of-911-2002-t0021",
-      "youtube": [],
+      "youtube": [
+        {
+          "url": "https://youtu.be/TFKPEHDk0zg",
+          "label": "2002 — The Truth and Lies of 9-11 (From the Wilderness) — Full VHS Rip"
+        }
+      ],
       "video": [
         {
           "file": "rewind-sacramento-truth-lies-of-911-2002-t0021.mp4",
@@ -2489,12 +2494,7 @@
           "label": ""
         }
       ],
-      "video": [
-        {
-          "file": "rewind-sacramento-multi-national-2003-t0027.mp4",
-          "seconds": 21482.72
-        }
-      ]
+      "video": null
     },
     {
       "id": "t0029",
@@ -2521,12 +2521,7 @@
       "digitized": "2026-06-08",
       "ia_identifier": "rewind-sacramento-multi-sacramento-2012-2015-t0029",
       "youtube": [],
-      "video": [
-        {
-          "file": "rewind-sacramento-multi-sacramento-2012-2015-t0029.mp4",
-          "seconds": 22447.05
-        }
-      ]
+      "video": null
     },
     {
       "id": "t0030",
@@ -3872,6 +3867,104 @@
         {
           "file": "rewind-sacramento-multi-detroit-2000-2002-t0070.mp4",
           "seconds": 22054.59
+        }
+      ]
+    },
+    {
+      "id": "t0071",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Sacramento / Detroit Television — October 2000–January 2004 — KCRA 3 (NBC) / KXTV 10 (ABC) / KVIE 6 (PBS) / KOVR 13 (CBS) / WXYZ 7 (ABC) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKCRA 3 (NBC), KXTV News10 (ABC), KVIE Channel 6 (PBS) and KOVR 13 (CBS), Sacramento, California; and WXYZ Channel 7 (ABC), Detroit, Michigan. Recorded between October 19, 2000 and January 31, 2004. The tape was reused and holds eight recorded segments, with the newest first. The Sacramento segments run from January 31, 2004 back to December 28, 2003, and an older Detroit recording from October 19, 2000 remains at the end of the tape. Dates come from news coverage, program air dates, sports results and, for the December 28, 2003 newscast, a date shown on screen. The This Old House segment is undated on the tape and is estimated as mid-January 2004 from the original air dates of its episodes.\n\nTape contents:\nKCRA 3 (NBC), Sacramento, January 31, 2004: NBC Nightly News with Brian Williams on the eve of Super Bowl XXXVIII, covering canceled flights from Europe, Super Bowl security in Houston, the Democratic presidential race, President Bush at a Republican retreat, allegations about football recruiting at the University of Colorado, the televised poker craze, the MyDoom computer virus and the Houston Astrodome. Breaks include KCRA 3 promos for its Olympic and Commitment 2004 political coverage.\n\nKXTV News10 (ABC), Sacramento, January 30, 2004: ABC News Nightline, joined in progress, with reports on letters exchanged between students in Baghdad and Oakland and on Baghdad's last Jewish residents. The break includes a promo for Jimmy Kimmel Live from Houston and an ad for Cal Worthington's Folsom Imports.\n\nPBS station, January 15, 2004: the last part of The NewsHour with Jim Lehrer, with an interview with Mitch Daniels about Paul O'Neill's account of the Bush administration and Susan Dentzer's report on post-traumatic stress disorder in combat veterans.\n\nKVIE 6 (PBS), Sacramento, about mid-January 2004: This Old House, joined in progress, at the Concord, Massachusetts cottage project, followed by most of an episode of Ask This Old House on sticking closet doors in Venice Beach, California and exterior paint colors for a Queen Anne Victorian. A short blank gap interrupts Ask This Old House. The local break between the programs includes KVIE promos and a Sacramento station ID.\n\nNBC station, January 15, 2004: the closing credits of The Apprentice and the first part of Will & Grace, \"The Accidental Tsuris,\" with guest star Geena Davis.\n\nKOVR 13 (CBS), Sacramento, December 28, 2003: the fourth quarter of the Oakland Raiders at the San Diego Chargers, a 21–14 Chargers win in which LaDainian Tomlinson became the first NFL player with 100 receptions and 1,000 rushing yards in a season; The NFL Today; Blue's Clues, \"I'm So Happy!\", and a Nick Jr. Just for Me Story from the Nick on CBS block; and the opening minutes of a Teach Me to Trade paid program. Breaks include Sacramento-area car dealer ads and a KOVR 13 children's programming notice.\n\nKCRA 3 (NBC), Sacramento, December 28, 2003: NBC Nightly News, joined in progress, on the earthquake in Bam, Iran, the mad cow disease recall, holiday terror alerts, weapons inspectors in Libya, organic beef ranching, Southern California mudslides, the mutual fund scandal, the death of actor Alan Bates and a brother and sister reunited decades after the Holocaust. The recording stops during the last report.\n\nWXYZ 7 (ABC), Detroit, October 19, 2000: WXYZ Action News at 5, 5:30 and the start of the 6 p.m. newscast, with Robbie Timmons, Mark Hayes, Diana Lewis and Guy Gordon, weather with Jerry Hodak and sports with Don Shane. Stories include the USS Cole investigation, insurance coverage for September flood damage, a ground beef recall, a Toy Story 2 DVD error, an award for Wolfe Middle School in Center Line, Chris Chelios's knee surgery, a preview of that night's Detroit Lions game at Tampa Bay, questions about Detroit Fire Department air tanks, a truancy roundup and George W. Bush's campaign stop in Fraser. Breaks carry heavy advertising for the November 2000 election.\n\nProgram start times:\n0:00:03 KCRA 3, January 31, 2004: NBC Nightly News with Brian Williams\n0:08:01 Decision 2004\n0:15:55 University of Colorado football recruiting\n0:20:40 Televised poker\n0:26:20 The Houston Astrodome\n0:28:15 Blank tape\n0:28:35 KXTV News10, January 30, 2004: ABC News Nightline (joined in progress)\n0:33:25 Nightline: Baghdad's last Jews\n0:40:20 Blank tape\n0:40:41 PBS station, January 15, 2004: The NewsHour with Jim Lehrer (joined in progress)\n0:42:12 NewsHour: post-traumatic stress disorder\n0:53:27 KVIE 6, about mid-January 2004: This Old House (joined in progress)\n1:09:19 Ask This Old House: sticking closet doors\n1:19:10 Blank tape\n1:19:22 Ask This Old House: exterior paint colors\n1:27:27 NBC station, January 15, 2004: The Apprentice (closing credits)\n1:28:15 Will & Grace\n1:39:31 Blank tape\n1:39:51 KOVR 13, December 28, 2003: joined during a commercial break\n1:41:38 NFL on CBS: Raiders at Chargers, fourth quarter\n2:19:49 The NFL Today\n2:24:57 Nick on CBS: Blue's Clues\n2:51:05 Nick Jr. Just for Me Story: Dave the Brave Meets a Big Orange Monster\n2:54:44 Teach Me to Trade (paid program, partial)\n3:00:11 KCRA 3, December 28, 2003: NBC Nightly News (joined in progress)\n3:13:22 Organic beef ranchers\n3:18:44 California mudslides\n3:25:14 Siblings reunited\n3:27:16 Blank tape\n3:27:38 WXYZ 7, October 19, 2000: joined during a commercial break\n3:29:04 WXYZ Action News at 5\n3:44:30 WXYZ Action News at 5:30\n3:52:49 Sports: Chris Chelios, Lions at Buccaneers preview\n4:14:22 WXYZ Action News at 6 (partial)\n4:21:35 End of recording\n\nCommercial breaks, January 31, 2004 (KCRA):\n0:13:24 Rolaids Multi-Symptom, Imitrex, American Cancer Society, Phillips' Soft Chews, Ambien\n0:18:24 Cheez-It, Wellbutrin XL, LensCrafters, Miracle-Ear, Alka-Seltzer Plus, KCRA 3 Olympics promo with Toyota, KCRA 3 Commitment 2004 promo\n0:23:49 CVS/pharmacy, Levitra, Quaker Oatmeal, Breathe Right, Campbell's Select, LensCrafters, Bayer, Dateline NBC promo, NBC Nightly News promo\n\nCommercial break, January 30, 2004 (KXTV):\n0:30:41 Prevacid, Sprint, Jimmy Kimmel Live promo, CareerBuilder and news10.net, Folsom Imports\n\nPBS underwriting breaks, January 2004:\n0:52:27 ADM, CIT, SBC Communications\n1:05:14 GMC, State Farm, The Home Depot, Kohler\n1:07:07 PBS promo, Studio City Kitchens, KVIE promos for The Living Edens, African American World and The Perilous Fight, KVIE station ID\n1:10:04 Andersen Windows, The Home Depot, Century 21, GMC\n1:26:17 Andersen Windows, The Home Depot, Century 21, GMC\n\nCommercial breaks, January 15, 2004 (NBC station):\n1:27:27 The Apprentice promo, Will & Grace promo, Golden Globe Awards promo\n1:30:25 HP, The Big Bounce, Hyundai Santa Fe, Cheaper by the Dozen, CoverGirl Multiplying Mascara, ER promo, The Tracy Morgan Show promo, Whoopi promo\n\nCommercial breaks, December 28, 2003 (KOVR):\n1:39:51 Viagra, S.W.A.T. DVD, Miller Genuine Draft, Mazda RX-8, Sun Bowl promo, Without a Trace promo\n1:45:09 Nextel, Wendy's, GM Goodwrench, MasterCard\n2:09:06 Mazda6, Viagra, Budweiser \"We I.D.\", 60 Minutes promo, CSI: Miami promo\n2:18:02 Wachovia Securities, Viagra, Late Show with David Letterman promo\n2:21:30 Southwest Airlines, Super Bowl XXXVIII promo, CBS holiday greeting, Carmichael Honda, Dodge Ram, Lexus, Chevy trucks, Maita's Toyota of Sacramento, Carmichael Honda, KOVR 13 News promo, KOVR 13 children's programming notice\n2:49:57 Nick on CBS, Dora the Explorer Live!, McDonald's Happy Meal\n2:54:14 Library of Congress americaslibrary.gov public service announcement\n\nCommercial breaks, December 28, 2003 (KCRA):\n3:10:55 Walt Disney World, Hidden Valley Ranch, Philips Sonicare, Metamucil, Oral-B ProfessionalCare 7000, Tamiflu, NBC Nightly News promo\n3:15:49 American College of Gastroenterology heartburn message, Philips Sonicare, Publishers Clearing House, Vicks NyQuil Cough, Fixodent, American Red Cross, Today promo, Extra Strength Tylenol, KCRA 3 promo\n3:22:23 Cadillac SRX, Oral-B ProfessionalCare 7000, Coricidin HBP, Viagra, Hidden Valley Ranch, Crest Whitestrips, Publishers Clearing House, Dateline NBC promo, MSNBC Lockup promo, NBC Nightly News promo\n\nCommercial breaks, October 19, 2000 (WXYZ):\n3:27:38 U.S. Chamber of Commerce ad on Debbie Stabenow, Gardner-White Furniture, Michigan Women Vote! ad opposing Mike Rogers, Detroit Lions Primetime promo\n3:37:15 WXYZ Action News at 6 promo, HAP, Michigan Republican State Committee ad opposing Debbie Stabenow, Gorman's, AFL-CIO ad on Spencer Abraham\n3:41:58 WXYZ Healthy Living promo, Oakwood Healthcare System, Belle Tire, Abraham Senate 2000 ad opposing Debbie Stabenow, BigNet and Covad DSL, Michigan Republican State Committee ad opposing Dianne Byrum, Yes on Proposal A, college football promo\n3:50:04 Forrest Gump promo, David Bonior for Congress, Al Gore for President, Business Roundtable ad on Congressman Levin, La-Z-Boy Furniture Galleries\n3:57:49 WXYZ Action News at 6 promo, No on Proposal 1, Gardner-White Furniture, Right to Life of Michigan Educational Fund, Debbie Stabenow for Senate, WXYZ Investigators promo\n4:05:23 The Oprah Winfrey Show promo, Bush-Cheney 2000, M-CARE, Michigan Republican State Committee ad opposing Debbie Stabenow, Entertainment Tonight promo, Live with Regis promo\n4:11:46 David Bonior for Congress, House of Blinds and Drapery, Clyde's, SelectCare, Yes on Proposal 1\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "KCRA",
+        "KXTV",
+        "KVIE",
+        "KOVR",
+        "WXYZ"
+      ],
+      "network": "NBC, ABC, PBS, CBS",
+      "market": "Sacramento, CA",
+      "market_city": "Sacramento",
+      "market_state": "CA",
+      "national": false,
+      "content_date": "October 19, 2000",
+      "content_year": 2000,
+      "content_month": 10,
+      "date_confidence": "confirmed",
+      "duration_minutes": 262,
+      "recording_speed": "EP",
+      "digitized": "2026-12-22",
+      "ia_identifier": "rewind-sacramento-multi-sacramento-detroit-2000-2004-t0071",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-detroit-2000-2004-t0071.mp4",
+          "seconds": 15701.17
+        }
+      ]
+    },
+    {
+      "id": "t0072",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Sacramento Television — July–October 2003 — KCRA 3 (NBC) / KVIE 6 (PBS) / KOVR 13 (CBS) / KXTV 10 (ABC) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKCRA 3 (NBC), KVIE Channel 6 (PBS), KOVR 13 (CBS) and KXTV News10 (ABC), Sacramento, California. Recorded between July and October 2003. The tape was reused, with the newest recordings first: an evening of television from October 23, 2003 recorded across three stations, then KXTV from October 19, 2003, then the closing credits of a PBS program from about July 2003. Dates come from news coverage, program air dates and on-screen promo dates. The PBS credits are undated and are estimated from the program's original July 2003 run.\n\nThe picture is very dark from 0:00:36 to 0:30:05, through the whole NBC Nightly News segment. The sound is normal.\n\nTape contents:\nKCRA 3 (NBC), Sacramento, October 23, 2003: a KCRA 3 Reports news tease and NBC Nightly News with Tom Brokaw, covering immigration raids at Walmart stores, a terrorism investigation, President Bush in Australia, an Israeli helicopter strike in Gaza, the 20th anniversary of the Beirut Marine barracks bombing, travel to Cuba, a Medicare prescription drug plan, student loan fraud and research on the breast cancer gene. The recording runs into the opening of the KCRA 3 6 p.m. news. Breaks include a KCRA 3 Wastewatchers promo.\n\nPBS station, October 23, 2003: The NewsHour with Jim Lehrer, joined in progress, with a discussion of President Bush's visit to Australia, Kwame Holman's report on the AmeriCorps budget and Susan Dentzer on Medicare reform. The recording stops during the Medicare segment.\n\nKVIE 6 (PBS), Sacramento, October 23, 2003: The New This Old House Hour. This Old House reviews the plans for the Concord, Massachusetts cottage project, replaces a rotted sill and tours a converted carriage house. Ask This Old House builds a flagstone walkway and repairs a leaking shower. The breaks include a KVIE station ID and promos for KVIE's documentary Cosumnes: A River's Song and for River That Never Was, about the Cantara toxic spill.\n\nKCRA 3 (NBC), Sacramento, October 23, 2003: the closing credits of Friends, \"The One with the Cake,\" and a complete episode of Scrubs, \"My White Whale.\" Breaks include a KCRA 3 11 p.m. news tease with Dave Walker on California wildfires.\n\nKOVR 13 (CBS), Sacramento, October 23, 2003: network promos, the closing credits of CSI and a complete episode of Without a Trace, \"Prodigy.\" Breaks include KOVR 13 News at 10 promos and local advertising from the Northern California Buick Dealers and First 5 California.\n\nKXTV News10 (ABC), Sacramento, October 19, 2003: a complete episode of Hollywood Squares hosted by Tom Bergeron, with Martin Mull, Phyllis Diller, George Wallace, Kathy Griffin, Ty Pennington, Fyvush Finkel, Deborah Gibson, Melissa Peterman and Rita Rudner, followed by most of an episode of America's Funniest Home Videos. Breaks include a News10 promo with Alex Trebek for a Jeopardy! Contestant Fest at Sunrise Mall and ads for Breuners Furniture Outlet Center, County Bank and Cache Creek Casino Resort.\n\nPBS station, about July 2003: the closing credits of History Detectives, from the episode set in the Midwest.\n\nProgram start times:\n0:00:05 ABC program fragment, undated (a few seconds)\n0:00:10 KCRA 3, October 23, 2003: KCRA 3 Reports news tease\n0:00:30 NBC Nightly News with Tom Brokaw\n0:07:56 Israeli helicopter strike in Gaza\n0:10:36 Beirut barracks bombing, 20 years later\n0:15:36 Medicare prescription drug plan\n0:21:24 Student loan fraud\n0:26:40 Breast cancer gene research\n0:29:22 KCRA 3 6 p.m. news (opening only)\n0:30:05 PBS station, October 23, 2003: The NewsHour with Jim Lehrer (joined in progress)\n0:43:41 NewsHour: AmeriCorps budget\n0:50:00 NewsHour: Medicare reform\n0:53:49 KVIE 6, October 23, 2003: joined during an underwriting break\n0:54:31 This Old House: the Concord cottage\n1:04:11 This Old House: replacing a rotted sill\n1:09:12 This Old House: converted carriage house\n1:23:47 Ask This Old House\n1:25:30 Ask This Old House: flagstone walkway\n1:35:04 Ask This Old House: What Is It?\n1:37:58 Ask This Old House: leaking shower\n1:53:46 KCRA 3, October 23, 2003: joined during a commercial break\n1:55:37 Friends (closing credits)\n1:56:13 Scrubs\n2:23:40 KOVR 13, October 23, 2003: joined during a commercial break\n2:25:10 CSI (closing credits)\n2:25:36 Without a Trace\n3:23:46 Blank tape\n3:24:06 KXTV News10, October 19, 2003: joined during a commercial break\n3:25:31 Hollywood Squares\n3:55:31 America's Funniest Home Videos (partial)\n4:20:15 Blank tape\n4:20:19 PBS station, about July 2003: History Detectives (closing credits)\n4:20:50 End of recording\n\nCommercial breaks, October 23, 2003 (KCRA, NBC Nightly News):\n0:13:13 Bank One, Nexium, Claritin, ThermaCare, Katie Couric primetime special promo\n0:18:17 Bayer, Detrol LA, Burlington Coat Factory, Kellogg's cereal with Tony the Tiger, Ziploc, Today promo\n0:23:40 Panasonic, Aflac, a cereal ad, Swiffer, Chevrolet Malibu, a cat litter ad, Alka-Seltzer Plus, KCRA 3 Wastewatchers promo\n\nPBS underwriting breaks, October 23, 2003 (KVIE):\n0:53:49 LeafGuard, SureWest Wireless, The New This Old House Hour promo\n0:55:23 GMC, State Farm, The Home Depot, Kohler\n1:19:21 GMC, State Farm, The Home Depot, Kohler, This Old House magazine, Ask This Old House promo, KVIE promos for Frontline and Ken Burns' American Stories, LeafGuard, KVIE promo for Cosumnes: A River's Song, KVIE station ID\n1:24:30 GMC, The Home Depot, Andersen Windows, Century 21\n1:48:56 GMC, The Home Depot, Andersen Windows, Century 21, The New This Old House Hour promo, PBS promo, KVIE evening lineup, Genentech, Acura MDX, KVIE promo for Antiques Roadshow, PG&E, KVIE promos for Nature and Einstein's Wife, KVIE viewer support message, Redwood Creek\n\nCommercial breaks, October 23, 2003 (KCRA, Friends and Scrubs):\n1:53:46 Radio, Pepperidge Farm Milano, Verizon Wireless, FedEx, Lowe's, Radio Music Awards promo\n1:58:08 Kmart, Charlie's Angels: Full Throttle DVD, Crest Whitestrips, Mazda RX-8\n2:08:36 AT&T Wireless, Garnier Fructis, Bengay, Rolaids, The Home Depot, Will & Grace promo, Coupling promo, Katie Couric primetime special promo\n2:20:32 Excedrin, Always, Maybelline Wonder Finish, Verizon Wireless, Fear Factor and Radio Music Awards promo, Average Joe promo, KCRA 3 news at 11 promo, Days of Our Lives promo, SBC\n\nCommercial breaks, October 23, 2003 (KOVR):\n2:23:40 Coors Light (last seconds), JAG promo, The Handler promo, CBS at 75 promo, CSI promo, CBS Sunday Movie promo for What Women Want, Late Show with David Letterman promo\n2:28:43 Lean Cuisine, Kraft Singles, Arm & Hammer, Kmart, Celebrex, Joan of Arcadia promo\n2:42:37 Wellbutrin XL, Toys \"R\" Us, Metamucil, Runaway Jury, MasterCard, JAG promo, Cold Case promo\n2:56:10 UPS, Lowe's, CBS at 75 promo, KOVR 13 News at 10 promo, Northern California Buick Dealers, First 5 California, SBC\n3:05:24 Visa and Walt Disney World, Ziploc, Serta, Walmart, Ocean Spray, Wheat Thins, The Handler promo, 48 Hours Investigates promo, Mercedes-Benz ML350, SBC Yahoo! DSL, Macy's, KOVR 13 News at 10 promo\n3:22:00 KOVR 13 News at 10 promo, Burlington Coat Factory, Riesen, Without a Trace promo, Late Show with David Letterman promo\n\nCommercial breaks, October 19, 2003 (KXTV):\n3:24:06 Hyundai Sonata, PG&E, Washington Mutual, News10 promo\n3:31:05 AZO, News10 Jeopardy! Contestant Fest promo, News10 SBC College Football Saturday promo, County Bank, ampm, Subway\n3:37:04 King's Hawaiian, Beat the Experts, California Dodge Dealers, Cache Creek Casino Resort, BMW 5 Series, United Airlines, Meineke\n3:44:52 Walgreens, Merck Heart Protection Study, Discover Card, Prego, Hollywood Squares promo, Papa Murphy's, Northern California Toyota Dealers, AAMCO, News10 and Sutter Health promo for The New Age of Aging\n3:51:47 Rug Doctor, PanOxyl, Lysol, VTech\n3:53:26 Breuners Furniture Outlet Center, Kaiser Permanente, got milk?, The Home Depot, News10 Good Morning promo\n4:05:30 Radio, Walmart, redesigned $20 bill, Pillsbury Grands!, Super Mario Advance 4, NFL and United Way\n4:14:31 Kodak Perfect Touch, George of the Jungle 2, Pizza Hut P'Zone, Listerine PocketPaks, Rolaids, Duracell, 10-8: Officers on Duty promo, Monday Night Football promo\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "KCRA",
+        "KVIE",
+        "KOVR",
+        "KXTV"
+      ],
+      "network": "NBC, PBS, CBS, ABC",
+      "market": "Sacramento, CA",
+      "market_city": "Sacramento",
+      "market_state": "CA",
+      "national": false,
+      "content_date": "July 2003",
+      "content_year": 2003,
+      "content_month": 7,
+      "date_confidence": "probable",
+      "duration_minutes": 261,
+      "recording_speed": "EP",
+      "digitized": "2026-08-11",
+      "ia_identifier": "rewind-sacramento-multi-sacramento-2003-t0072",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2003-t0072.mp4",
+          "seconds": 15650.52
+        }
+      ]
+    },
+    {
+      "id": "t0073",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Sacramento Television — December 10, 2002, and undated — KOVR 13 (CBS) / KVIE 6 (PBS) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE Channel 6 (PBS) and KOVR 13 (CBS), Sacramento, California. The KOVR recording is from Tuesday, December 10, 2002, dated by its news coverage, Entertainment Tonight's birthday segment and CBS promos. The KVIE recording is undated. The Scientific American Frontiers episode it contains first aired on PBS on November 21, 2000, so it was recorded then or later.\n\nThe first 23 seconds have heavy static, and the picture is black and white until about 0:00:44. An ABC logo and a KOVR 13 logo from older recordings show briefly through the static.\n\nTape contents:\nKVIE 6 (PBS), Sacramento, undated: most of Scientific American Frontiers, \"Changing Your Mind,\" hosted by Alan Alda and joined in progress. Alda spends a night in a sleep lab with dream researcher Bob Stickgold, visits Gerald Edelman at the Neurosciences Institute to see the Darwin device and a study of consciousness, and joins Jordan Grafman of the National Institutes of Health to meet a woman living without most of the left side of her brain. The recording includes a promo for the next episode, underwriting from Agilent Technologies and a KVIE announcement for In the Life. It stops during the closing credits.\n\nKOVR 13 (CBS), Sacramento, December 10, 2002: Entertainment Tonight, joined in progress, with stories on Oprah Winfrey's health, Jennifer Lopez and Maid in Manhattan, and Cher and Michael Jackson at the Billboard Music Awards. It is followed by a complete repeat of JAG, \"The Promised Land\" (season 8, first aired October 1, 2002). Next is Time to Live, a paid program for St. Jude Children's Research Hospital with Marlo Thomas, which is cut off by the end of the tape. During its opening, an on-screen crawl says that night's episode of The Guardian will be shown at 2:05 a.m. on KOVR 13.\n\nThe KOVR breaks include KOVR 13 News promos on the investigation of the Alaska Airlines Flight 261 crash, phony insurance companies and a drive-through flu shot clinic, plus holiday advertising. Local and regional advertisers include Gottschalks, People's Folsom Lake Hyundai, Mervyn's and radio station 96.9 The Eagle.\n\nProgram start times:\n0:00:05 KVIE 6, undated: Scientific American Frontiers (joined in progress, heavy static until 0:00:23)\n0:00:23 Scientific American Frontiers: sleep lab and dreaming\n0:06:53 Scientific American Frontiers: Gerald Edelman and the Neurosciences Institute\n0:17:56 Scientific American Frontiers: Jordan Grafman and brain plasticity\n0:24:56 Blank tape\n0:25:03 KOVR 13, December 10, 2002: joined during a commercial break\n0:27:12 Entertainment Tonight (joined in progress)\n0:39:28 JAG\n1:39:16 Time to Live (paid program)\n2:02:26 End of recording\n\nPBS underwriting break, undated (KVIE):\n0:23:21 PBS Online promo, Scientific American Frontiers promo, Agilent Technologies, KVIE promo for In the Life\n\nCommercial breaks, December 10, 2002 (KOVR):\n0:25:03 Tylenol, Gottschalks, Walgreens, People's Folsom Lake Hyundai, Ross\n0:32:57 Jolly Time, KOVR 13 News flu shot clinic promo, 96.9 The Eagle, Dodge, Mervyn's, Toyota Toyotathon, 96.9 The Eagle, Armitron, Crest Whitestrips\n0:36:41 KOVR 13 News at 10 promo, Advance America, Hometown Buffet, got milk?, Lincoln Navigator, CBS Tuesday promo\n0:41:42 Star Trek Nemesis, Ferrero Rocher, LeapFrog Learning Center, Walmart, Zocor, Vicks VapoRub, Crest SpinBrush Pro, Forever Elizabeth, 48 Hours Investigates promo\n0:53:14 MSN 8, Kay Jewelers, Colgate Total, Celebrex, Olay Daily Facials, Verizon Wireless, Hyundai Santa Fe, The Amazing Race promo, Survivor: Thailand promo, CBS Cares and Kraft Dressings\n1:05:57 Sears, Analyze That, Sprint PCS, Office Depot, The Amazing Race promo, Late Show with David Letterman promo, Walgreens, GEM electric vehicles, KOVR 13 News at 10 promo\n1:18:47 United States Postal Service, Walmart, Kia, Glad, Alka-Seltzer Plus, Remington, Bank One, United States Postal Service, CSI and Without a Trace promo\n1:35:33 K-19: The Widowmaker, Zales, Pillsbury, 60 Minutes II promo, Robbie the Reindeer promo, JAG promo, The Guardian promo, CBS holiday greeting, Survivor: Thailand promo, Men's Wearhouse, Toyota Tundra, The Land Before Time: Journey to Big Water, Mervyn's, KOVR 13 promos\n\nThe tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (SP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "KVIE",
+        "KOVR"
+      ],
+      "network": "PBS, CBS",
+      "market": "Sacramento, CA",
+      "market_city": "Sacramento",
+      "market_state": "CA",
+      "national": false,
+      "content_date": "December 10, 2002",
+      "content_year": 2002,
+      "content_month": 12,
+      "date_confidence": "confirmed",
+      "duration_minutes": 122,
+      "recording_speed": "SP",
+      "digitized": "2026-08-12",
+      "ia_identifier": "rewind-sacramento-multi-sacramento-2002-t0073",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-2002-t0073.mp4",
+          "seconds": 7346.58
         }
       ]
     },
