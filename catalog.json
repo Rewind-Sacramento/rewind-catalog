@@ -9,21 +9,21 @@
       },
       "VHS": {
         "all": 447,
-        "published": 125
+        "published": 130
       }
     },
     "by_stage": {
-      "Captured": 8,
-      "Internet Archive Uploaded": 61,
+      "Captured": 3,
+      "Internet Archive Uploaded": 67,
       "Labeled": 341,
-      "Metadata Identified": 4,
+      "Metadata Identified": 3,
       "Workflow Completed": 60,
       "YouTube Commercial Segments Edit": 1
     },
     "by_type": {
       "commercial": {
         "all": 82,
-        "published": 54
+        "published": 58
       },
       "home-video": {
         "all": 4,
@@ -31,10 +31,10 @@
       },
       "off-air": {
         "all": 389,
-        "published": 71
+        "published": 72
       }
     },
-    "published": 125
+    "published": 130
   },
   "tapes": [
     {
@@ -1550,6 +1550,118 @@
         {
           "file": "rewind-sacramento-welcome-to-polynesia-1992-c0061.mp4",
           "seconds": 3350.15
+        }
+      ]
+    },
+    {
+      "id": "c0062",
+      "type": "commercial",
+      "format": "VHS",
+      "title": "Yosemite: Ascending Rhythm (2000) — Commercial VHS",
+      "description": "Commercially produced VHS tape digitized for preservation.\n\nYosemite: Ascending Rhythm (subtitled \"They Climb in Beauty\"), a video by Sterling Johnson and Ron Kauk with music by Dik Darnell. A SnowCreek Consort production in association with Midnight Lightning, presented by Patagonia. Copyright 2000. The label gives a running time of 62 minutes, color, Hi-Fi stereo.\n\nTape contents:\nThe main program is a rock climbing and nature film shot in Yosemite National Park, set to music with no narration. It moves from winter in Yosemite Valley through spring waterfalls, the high country and autumn, with crack, face and overhang climbing, bouldering, El Capitan and Half Dome. Short on-screen quotations come from climbers Ron Kauk, Steph Davis, Lynn Hill, Jerry Moffatt, Dean Potter, Eliza White, Brittany Griffith and Rikke Ishoy.\n\nThe end credits list the climbers as Steph Davis, Brittany Griffith, Lynn Hill, Rikke Ishoy, Yamila Cachero, Ron Kauk, Jerry Moffatt, Dean Potter, Sandra Sanchez, Sarah Schneider and Eliza White. The film was produced by Sterling Johnson and Ron Kauk, and photographed and edited by Sterling Johnson, with additional photography by Josh Helling, Ron Kauk, Mark Chapman and Chris Falkenstein.\n\nAfter the credits is a bonus segment from Evening Magazine on KPIX-TV, San Francisco (channel 5, CBS), copyright 1999. Host Jonathan Karsh introduces a behind-the-scenes report on Johnson and Kauk filming Ascending Rhythm in Yosemite, with interviews with both. It also shows a clip from Johnson's earlier video The Seasons.\n\nProgram start times (approximate):\n0:00:34 Yosemite: Ascending Rhythm, opening titles\n0:05:14 Waterfall climbing, Ron Kauk quotation\n0:11:20 Crack climbing, Steph Davis quotation\n0:16:32 Bouldering, Lynn Hill quotations\n0:18:32 Camp 4 bouldering, Jerry Moffatt quotation\n0:19:47 Dean Potter quotation\n0:21:56 Ron Kauk quotation\n0:25:39 Eliza White quotation\n0:31:39 Brittany Griffith quotation\n0:37:00 High country meadows, lakes and domes\n0:45:00 Autumn in Yosemite Valley\n0:50:36 Rikke Ishoy quotation\n0:52:52 Waterfall climbing, Steph Davis quotation\n0:57:42 Closing climb, Ron Kauk quotations\n0:59:28 End titles and credits\n1:02:57 Title card for the bonus segment\n1:03:11 Evening Magazine, KPIX-TV (1999)\n1:08:14 Black screen to end of tape\n1:09:08 End of recording\n\nSource format: VHS (SP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [],
+      "network": "",
+      "market": "National",
+      "market_city": "",
+      "market_state": "",
+      "national": true,
+      "content_date": "2000",
+      "content_year": 2000,
+      "content_month": null,
+      "date_confidence": "confirmed",
+      "duration_minutes": 69,
+      "recording_speed": "SP",
+      "digitized": "2026-12-21",
+      "ia_identifier": "rewind-sacramento-yosemite-ascending-rhythm-2000-c0062",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-yosemite-ascending-rhythm-2000-c0062.mp4",
+          "seconds": 4148.52
+        }
+      ]
+    },
+    {
+      "id": "c0063",
+      "type": "commercial",
+      "format": "VHS",
+      "title": "Bob Hope: Laughing with the Presidents (1997) — Commercial VHS",
+      "description": "Commercially produced VHS tape digitized for preservation.\n\nBob Hope: Laughing with the Presidents (titled \"Bob Hope's Laughing With The Presidents\" on the box), distributed by Guthy-Renker Video. The box design is copyright 1997. The program is an NBC television special that first aired on November 23, 1996, and carries a 1996 Hope Enterprises copyright. The box calls it Hope's last television special for NBC and gives a running time of approximately 50 minutes.\n\nTape contents:\nBob Hope and co-host Tony Danza look back at Hope's friendships with eleven U.S. presidents, from Franklin D. Roosevelt to Bill Clinton. The special mixes clips of Hope's monologues, White House visits, award ceremonies and golf games with new interviews and segments set in the Oval Office. It covers each president in turn, then a comic look at Hope running for president himself. No commercials appear on the tape.\n\nThe opening introduces Bill Clinton, Hillary Rodham Clinton, George Bush, Barbara Bush, Gerald Ford, Betty Ford, David Eisenhower and Julie Nixon Eisenhower, with special guest stars Don Johnson, Naomi Judd, Ann-Margret and Tom Selleck.\n\nCredits: executive producer Linda Hope; producer George Paige; director Daniel Helfgott; writers Gene Perret, Martha Bolton and Daniel Helfgott. A Hope Enterprises production.\n\nProgram start times (approximate):\n0:00:27 Copyright warning\n0:00:40 Guthy-Renker Video logo\n0:00:54 Program opening\n0:02:50 Title and guest introductions\n0:10:55 Presidents and golf\n0:14:17 Ronald Reagan's surprise visit to Pope Air Force Base\n0:15:37 Franklin D. Roosevelt\n0:17:05 Harry S. Truman\n0:18:36 Dwight D. Eisenhower\n0:19:46 John F. Kennedy\n0:21:35 Lyndon B. Johnson\n0:23:30 Richard Nixon\n0:25:42 Staying at the White House\n0:29:19 Gerald Ford\n0:30:57 Jimmy Carter\n0:33:17 Ronald Reagan\n0:35:05 George Bush\n0:36:39 Bill Clinton\n0:38:06 Bob Hope for president\n0:41:43 Tributes\n0:45:07 Closing with Hope and Danza\n0:46:09 End credits, with a Barbara Bush outtake\n0:47:01 Black screen to end of tape\n0:47:33 End of recording\n\nSource format: VHS (SP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [],
+      "network": "",
+      "market": "National",
+      "market_city": "",
+      "market_state": "",
+      "national": true,
+      "content_date": "1997",
+      "content_year": 1997,
+      "content_month": null,
+      "date_confidence": "probable",
+      "duration_minutes": 48,
+      "recording_speed": "SP",
+      "digitized": "2026-12-21",
+      "ia_identifier": "rewind-sacramento-bob-hope-laughing-with-the-presidents-1997-c0063",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-bob-hope-laughing-with-the-presidents-1997-c0063.mp4",
+          "seconds": 2853.69
+        }
+      ]
+    },
+    {
+      "id": "c0064",
+      "type": "commercial",
+      "format": "VHS",
+      "title": "We Bring A Quilt (1988) — Commercial VHS",
+      "description": "Commercially produced VHS tape digitized for preservation.\n\nWe Bring A Quilt, a documentary about the display of the AIDS Memorial Quilt in Washington, D.C., on October 8 and 9, 1988, released by The NAMES Project Foundation. The box and cassette label are copyright 1988 and give a running time of about 30 minutes. The box calls it \"the only version authorized by The NAMES Project Foundation\" and says that proceeds from its sale benefited The NAMES Project.\n\nTape contents:\nThe program follows the weekend from volunteer training on Friday, October 7, through the last day of the display on Sunday, October 9. It shows volunteers preparing and unfolding the Quilt on the Ellipse near the White House, the reading of names, a candlelight march, and visitors at the panels. Quilt makers, family members, volunteers, NAMES Project staff and people with AIDS are interviewed. The narration says that the Quilt had grown to more than 8,000 panels in one year, that the march drew 25,000 people, and that more than 210,000 people came to see the display.\n\nNAMES Project executive director Cleve Jones reads names at the opening and speaks at the candlelight march. Other readers identified on screen include filmmaker John Schlesinger and Richard, Susan and David Gere. Playwright David Lemos discusses his play about the Quilt, with a scene performed at New Playwrights' Theatre. The box calls the play \"More Than Names\"; the end credits call it \"Remember My Name.\"\n\nMusic listed in the credits:\n\"Thread of Life,\" written and performed by Patty Larkin, at Lisner Auditorium, George Washington University\n\"Names and Faces-The Quilt,\" written by Brian Hurley and performed by Hurley with the Flirtations\n\"We Shall Not Give Up The Fight,\" South African freedom song, performed by the Lesbian and Gay Chorus of Washington, D.C.\n\"Let Us Break Bread,\" arranged and performed by Paul Lynch\n\"Oh Freedom,\" performed by the Gay Men's Chorus of Washington, D.C.\n\nCredits: producer and director David Thompson; editor A.P. Gonzalez; camera Kevin White and Zack Krieger; sound John Luck and Haven L. McKinney; narration Robert Wagner.\n\nProgram start times (approximate):\n0:00:13 Opening interviews\n0:01:54 Cleve Jones speaking at the candlelight march\n0:02:27 Title\n0:02:32 Friday, October 7: volunteer training\n0:04:48 Patty Larkin, \"Thread of Life,\" with the Quilt being prepared\n0:07:19 Interviews about the panels\n0:09:16 David Lemos and a scene from his play\n0:10:35 Saturday, October 8: unfolding the Quilt and reading of names\n0:14:15 Brian Hurley, \"Names and Faces-The Quilt\"\n0:15:53 Interviews and further reading of names\n0:20:28 Candlelight march\n0:22:05 Cleve Jones speaks at the march\n0:23:09 Sunday, October 9: visitors and families\n0:25:47 Closing song and credits\n0:28:00 Black screen to end of tape\n0:29:19 End of recording\n\nSource format: VHS (SP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [],
+      "network": "",
+      "market": "National",
+      "market_city": "",
+      "market_state": "",
+      "national": true,
+      "content_date": "October 1988",
+      "content_year": 1988,
+      "content_month": 10,
+      "date_confidence": "confirmed",
+      "duration_minutes": 29,
+      "recording_speed": "SP",
+      "digitized": "2026-12-21",
+      "ia_identifier": "rewind-sacramento-we-bring-a-quilt-1988-c0064",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-we-bring-a-quilt-1988-c0064.mp4",
+          "seconds": 1759.96
+        }
+      ]
+    },
+    {
+      "id": "c0065",
+      "type": "commercial",
+      "format": "VHS",
+      "title": "Discovering London (1988) — Commercial VHS",
+      "description": "Commercially produced VHS tape digitized for preservation.\n\nDiscovering London, a video tour of London for visitors, with commentary by Ian McKellen. Written, produced and directed by Brian Taylor for Broadwalk Productions, London. The closing card is copyright 1988. The box calls it a \"60 minute video tour specially arranged to inform and guide the visitor around this exciting city\" and carries a London Tourist Board and Convention Bureau member logo. This is the NTSC edition, marked on the spine for the U.S.A., Canada and Japan.\n\nTape contents:\nThe box divides the program into three parts: \"In Central London,\" \"Around the City\" and \"Along the River.\" The second and third open with title cards on screen. The narration gives the history of each stop along with visitor information such as opening times, market days and guided tours.\n\nIn Central London covers the West End, Trafalgar Square, Buckingham Palace, Westminster, Hyde Park, Kensington, the South Kensington museums, Covent Garden, the British Museum, Regent's Park, London Zoo and Hampstead. Around the City covers the City of London, including the Bank of England, Lloyd's of London, the Tower of London, Tower Bridge, St. Paul's Cathedral, the Barbican and the Temple. Along the River covers Greenwich, the Thames Barrier, Kew Gardens, the South Bank, Bankside, Southwark, London Bridge and the riverside pubs of the East End.\n\nThe narration describes the Museum of the Moving Image as newly opened and the Royal Britain exhibition as a new museum.\n\nCredits: commentary Ian McKellen; script Brian Taylor; camera Rod Foster; camera assistant Gill Beasley; sound Ian Holmes and John Howard; editors Fred Ives and Dave Wicken; design Brian Lee; graphics Chris Chapman; produced and directed by Brian Taylor.\n\nProgram start times (approximate):\n0:00:28 Title and introduction\n0:01:38 Piccadilly Circus, Regent Street, Soho and Leicester Square\n0:03:46 Haymarket, Pall Mall and Trafalgar Square\n0:07:09 Admiralty Arch, The Mall and St. James's Palace\n0:08:44 Buckingham Palace and the Changing of the Guard\n0:10:52 Green Park and St. James's Park\n0:11:27 Westminster Abbey\n0:13:56 Jewel Tower, Houses of Parliament and Westminster Hall\n0:15:51 Tate Gallery\n0:16:30 Whitehall and the Cabinet War Rooms\n0:17:52 Piccadilly, Royal Academy and Burlington Arcade\n0:19:14 Hyde Park, Kensington Gardens and Kensington Palace\n0:21:01 Kensington Market and Portobello Road\n0:22:00 South Kensington museums\n0:23:32 Knightsbridge and Chelsea\n0:24:12 Covent Garden\n0:25:32 British Museum, Oxford Street and the Wallace Collection\n0:26:42 Madame Tussauds and the London Planetarium\n0:27:18 Regent's Park and London Zoo\n0:29:40 Hampstead Heath, Kenwood House and Hampstead Village\n0:30:50 \"Around the City\": Bank of England, Mansion House and Stock Exchange\n0:33:29 Lloyd's of London and the Monument\n0:35:34 Tower of London\n0:36:24 Tower Bridge and St. Katharine Docks\n0:38:55 City wall, Temple of Mithras and St. Paul's Cathedral\n0:39:58 Guildhall, Museum of London and the Barbican\n0:41:38 Smithfield and St. Bartholomew the Great\n0:42:45 Old Bailey and the Temple\n0:44:19 Lincoln's Inn Fields and Sir John Soane's Museum\n0:44:58 \"Along the River\": the Thames and its piers\n0:46:07 Greenwich and the Thames Barrier\n0:47:36 Kew Gardens\n0:48:20 South Bank\n0:49:36 Bankside\n0:51:18 Southwark Cathedral and the George Inn\n0:53:10 London Bridge, Hay's Galleria, London Dungeon and HMS Belfast\n0:54:51 Riverside pubs\n0:56:28 Closing views and credits\n0:57:32 Copyright card\n0:57:48 End of recording\n\nSource format: VHS (SP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [],
+      "network": "",
+      "market": "National",
+      "market_city": "",
+      "market_state": "",
+      "national": true,
+      "content_date": "1988",
+      "content_year": 1988,
+      "content_month": null,
+      "date_confidence": "confirmed",
+      "duration_minutes": 58,
+      "recording_speed": "SP",
+      "digitized": "2026-12-23",
+      "ia_identifier": "rewind-sacramento-discovering-london-1988-c0065",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-discovering-london-1988-c0065.mp4",
+          "seconds": 3468.87
         }
       ]
     },
@@ -3976,6 +4088,92 @@
           "file": "rewind-sacramento-multi-sacramento-2002-t0073.mp4",
           "seconds": 7346.58
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 5,
+          "kind": "show",
+          "text": "Scientific American Frontiers – Sleep lab: dreaming and word associations"
+        },
+        {
+          "t": 413,
+          "kind": "show",
+          "text": "Scientific American Frontiers – Gerald Edelman, Neurosciences Institute: Darwin robot and consciousness"
+        },
+        {
+          "t": 1076,
+          "kind": "show",
+          "text": "Scientific American Frontiers – Michelle Mack, living without a left hemisphere (Jordan Grafman)"
+        },
+        {
+          "t": 1401,
+          "end": 1632,
+          "kind": "ads",
+          "text": "PBS Online promo, Scientific American Frontiers promo, Agilent Technologies, KVIE promo (In the Life), Tylenol, Gottschalks, Walgreens, Folsom Lake Hyundai, Ross"
+        },
+        {
+          "t": 1632,
+          "kind": "show",
+          "text": "Entertainment Tonight – Oprah's health scare, Jennifer Lopez, Cher and Michael Jackson"
+        },
+        {
+          "t": 1977,
+          "end": 2171,
+          "kind": "ads",
+          "text": "Jolly Time, KOVR 13 News promo, Eagle 96.9, Dodge, Mervyn's, Toyota Toyotathon, Armitron, Crest Whitestrips"
+        },
+        {
+          "t": 2201,
+          "end": 2367,
+          "kind": "ads",
+          "text": "KOVR 13 News promo, Advance America, Hometown Buffet, got milk? (California Milk Processor Board), Lincoln Navigator, CBS promo"
+        },
+        {
+          "t": 2367,
+          "kind": "show",
+          "text": "JAG – Corporal Peter Mars desertion court-martial"
+        },
+        {
+          "t": 2502,
+          "end": 2668,
+          "kind": "ads",
+          "text": "Star Trek Nemesis, Ferrero Rocher, LeapFrog Learning Center, Wal-Mart, Zocor, Vicks VapoRub, Crest SpinBrush Pro, Forever Elizabeth, 48 Hours Investigates promo"
+        },
+        {
+          "t": 3194,
+          "end": 3377,
+          "kind": "ads",
+          "text": "MSN 8, Kay Jewelers, Colgate Total, Celebrex, Olay Daily Facials, Verizon Wireless, Hyundai Santa Fe, The Amazing Race promo, Survivor: Thailand promo, CBS Cares promo (Kraft Dressings)"
+        },
+        {
+          "t": 3957,
+          "end": 4128,
+          "kind": "ads",
+          "text": "Sears, Analyze That, Sprint PCS, Office Depot, The Amazing Race promo, Late Show promo, KOVR 13 News promo, Walgreens, GEM (DaimlerChrysler)"
+        },
+        {
+          "t": 4727,
+          "end": 4929,
+          "kind": "ads",
+          "text": "United States Postal Service, Wal-Mart, Kia, Glad, Alka-Seltzer Plus, Remington, Bank One, CSI promo, Without a Trace promo"
+        },
+        {
+          "t": 5733,
+          "end": 5956,
+          "kind": "ads",
+          "text": "K-19: The Widowmaker, Zales, Pillsbury, 60 Minutes II promo, Robbie the Reindeer promo, JAG promo, The Guardian promo, CBS promo, Survivor promo, Men's Wearhouse, Toyota Tundra, The Land Before Time: Journey to Big Water, Mervyn's, KOVR 13 News promo"
+        },
+        {
+          "t": 5956,
+          "kind": "show",
+          "text": "Time to Live – St. Jude Children's Research Hospital (paid program)"
+        },
+        {
+          "t": 6927,
+          "kind": "show",
+          "text": "Time to Live – DJ's brain tumor and Survivors Day"
+        }
       ]
     },
     {
@@ -4006,6 +4204,39 @@
         {
           "file": "rewind-sacramento-multi-detroit-toledo-1999-2002-t0074.mp4",
           "seconds": 13181.25
+        }
+      ]
+    },
+    {
+      "id": "t0076",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Detroit / Toledo Television — February 1998–August 2002 — WDIV 4 (NBC) / WXYZ 7 (ABC) / WTOL 11 (CBS) / TNT — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWDIV 4 (NBC) and WXYZ 7 (ABC), Detroit, Michigan; WTOL 11 (CBS), Toledo, Ohio; and the national cable network TNT. The tape was reused several times. In tape order, the main recordings are from Tuesday, March 5, 2002; Friday, March 15, 2002; Tuesday, August 6, 2002; Sunday, January 6, 2002; about late October or early November 2001; and Monday, February 23, 1998. The WTOL sign-off recording is dated by a promo previewing the Country Music Awards, held on November 7, 2001, and by station reports on families coping after the September 11 attacks. The other dates come from the programs themselves, their promos and news stories, and published broadcast records.\n\nThe picture is blank from about 4:39:52 to 4:40:10 and from about 5:00:04 to 5:00:22, and black or blue from about 5:15:40 to 5:27:40, after WTOL signs off.\n\nTape contents:\nNBC, February 2002: about one second of live hockey from the 2002 Winter Olympics in Salt Lake City, left over from an earlier recording.\n\nWDIV 4 (NBC), Detroit, March 5, 2002: Dateline NBC, \"The Man Who Knew Too Much,\" a Dateline/Court TV exclusive hosted by Jane Pauley and reported by Hoda Kotb. It is joined during the introduction and runs into the end credits. The breaks include WDIV Local 4 news promos with Emery King.\n\nWDIV 4 (NBC), Detroit, March 15, 2002: \"When a Killer Calls: A Dateline Special,\" a two-hour broadcast reported by Keith Morrison, with Jane Pauley and Stone Phillips. It is joined near the start and runs through the end credits. The breaks include Dateline sponsorship messages from Henry Ford Health System, WDIV Local 4 news promos with Carmen Harlan, and a weather promo for Chuck Gaidica.\n\nWDIV 4 (NBC), Detroit, August 6, 2002: Dateline NBC with Stone Phillips, joined in progress. Reports cover a waterspout that struck the yacht Nicorette during the 2001 Sydney to Hobart race (Edie Magnus), internet child modeling websites (Victoria Corderi), and the surgery that separated conjoined twin girls from Guatemala. Between reports, WDIV carries a Decision 2002 update on the Michigan primary with Carmen Harlan and Devin Scillian, including reports from the John Dingell, Lynn Rivers and David Bonior campaigns. After Dateline, the opening of Local First News at 11 covers Jennifer Granholm's win in the Democratic primary for governor.\n\nWXYZ 7 (ABC), Detroit, August 6, 2002: Channel 7 Action News at 11, joined in progress after a channel change, with Guy Gordon and Diana Lewis. Primary coverage includes exit poll analysis by Chuck Stokes, a live interview with Jennifer Granholm by Stephen Clark, commentary by former Detroit Mayor Dennis Archer, and a report by Angela Atalla on absentee ballot counting at Cobo Hall. Jerry Hodak has the weather and Don Shane has sports, with the Tigers, the Lions, the Stanley Cup in Russia and Barry Bonds's 599th home run. It is followed by ABC News Nightline with Chris Bury, on the spread of the West Nile virus. The recording stops during a commercial break before the end of Nightline.\n\nWTOL 11 (CBS), Toledo, January 6, 2002: part of 60 Minutes, with most of Morley Safer's \"Fat City,\" on the weight-loss centers of Durham, North Carolina, and the first part of Lesley Stahl's report on college athletes organizing through the Collegiate Athletes Coalition.\n\nWTOL 11 (CBS), Toledo, about late October or early November 2001, overnight: part of a Time-Life Guitar Rock infomercial with Riki Rachtman, local commercials and station promos, then the complete WTOL sign-off, with a station announcement, a national anthem film and color bars.\n\nTNT, February 23, 1998: part of WCW Monday Nitro, live from ARCO Arena in Sacramento, California, the night after SuperBrawl VIII. It includes Hollywood Hogan and Eric Bischoff in the ring, Randy Savage accepting a steel cage match at Uncensored, Ultimo Dragon vs. Kaz Hayashi, Raven vs. Chris Benoit, the opening of the second hour with the Nitro Girls, and Chris Jericho vs. Lenny Lane for the Cruiserweight title. The tape ends during a commercial break.\n\nLocal and regional advertisers include Metro Detroit Ford Dealers, Henry Ford Health System, Metro Detroit Cadillac dealers, Greektown Casino, Meijer, Cedar Point, the Woodward Dream Cruise, Bob Maxey Lincoln of Roseville, and the Toledo jewelers Leo Marks, Benway and Philips.\n\nProgram start times:\n0:00:04 NBC, February 2002: 2002 Winter Olympics hockey (about one second)\n0:00:06 WDIV 4, March 5, 2002: Dateline NBC, \"The Man Who Knew Too Much\" (joined in progress)\n0:56:39 WDIV 4, March 15, 2002: \"When a Killer Calls: A Dateline Special\" (joined in progress)\n2:53:27 WDIV 4, August 6, 2002: Dateline NBC, Sydney to Hobart race (joined in progress)\n3:11:50 Dateline NBC: internet child modeling websites\n3:28:33 WDIV Local 4: Decision 2002 update\n3:34:02 Dateline NBC: separation surgery\n3:51:20 WDIV Local 4: Local First News at 11\n3:53:27 WXYZ 7, August 6, 2002: Action News at 11 (joined in progress)\n4:11:54 Action News: weather\n4:14:06 Action News: sports\n4:19:54 ABC News Nightline: West Nile virus\n4:39:52 Blank tape\n4:40:11 WTOL 11, January 6, 2002: 60 Minutes, \"Fat City\" (joined in progress)\n4:55:23 60 Minutes: college athletes\n5:00:04 Blank tape\n5:00:23 WTOL 11, about late October or early November 2001: Guitar Rock infomercial (joined in progress)\n5:12:43 WTOL sign-off and national anthem\n5:15:12 WTOL color bars\n5:15:40 Black screen after sign-off, then blank tape\n5:27:40 TNT, February 23, 1998: commercial, then WCW Monday Nitro\n5:28:20 WCW Monday Nitro: Hollywood Hogan, Eric Bischoff and Randy Savage\n5:40:50 Nitro: Ultimo Dragon vs. Kaz Hayashi\n5:51:45 Nitro: Nitro Party video, then Raven vs. Chris Benoit\n6:02:14 Nitro: second hour, Nitro Girls, Chris Jericho vs. Lenny Lane\n6:12:29 End of recording\n\nCommercial breaks, March 5, 2002 (WDIV):\n0:06:49 Stouffer's Lean Cuisine, Nivea Q10 Plus, Mail Boxes Etc., Panic Room, Hungry Howie's Pizza, Dateline NBC promo\n0:09:03 The Hartford, Verizon Wireless, Kmart, Toyota Corolla, ER promo, Dateline NBC promo\n0:24:53 Today promo, NBC Nightly News promo, WDIV Local 4 news promo, General Motors, MSN, Metro Detroit Ford Dealers, The Great Indoors, WDIV Local 4 weather promo\n0:27:42 RE/MAX, Garnier Nutrisse, Yoplait Whips, Microsoft .NET, promo for Ed, The West Wing and Law & Order\n0:42:41 MetLife, JCPenney, Nexium, Tide, promo for The Tonight Show and Late Night, Law & Order: SVU promo, Today promo, Dateline NBC promo\n0:47:09 WDIV Local 4 news promo, unidentified commercial set in a locker room\n0:56:12 The Tonight Show promo, WDIV Local 4 news promo\n\nCommercial breaks, March 15, 2002 (WDIV):\n1:09:28 Ford, Viagra, Pepperidge Farm Sausalito, E.T. The Extra-Terrestrial, McDonald's, Honey Nut Cheerios, E.T. 20th Anniversary Special promo\n1:12:29 Weakest Link promo, Law & Order: Criminal Intent promo, Henry Ford Health System, Value City\n1:24:49 Sprint PCS, T.G.I. Friday's, Scott Tissue, GE Reveal, Prego, Mitsubishi Eclipse, Providence promo, TNBC promo\n1:27:31 Cingular Wireless, Sensodyne, Pepperidge Farm Milano, Lotrimin Ultra, Butterball, Microsoft .NET, The Matthew Shepard Story promo, Crossing Jordan promo\n1:42:15 Nissan Altima, The Hunchback of Notre Dame II, Stouffer's, Walt Disney World, United States Postal Service, Weakest Link promo, Saturday Night Live promo, Dateline NBC promo, CNBC golf promo, MSNBC.com, CVS, Chi-Chi's, Big Lots, WDIV Local 4 weather promo\n1:57:14 Imodium Advanced, Bausch & Lomb ReNu, Burlington Coat Factory, Mitsubishi Eclipse, Ethan Allen, AOL, MSNBC Silicon Summit III promo\n2:10:18 Toyota, Olive Garden, Flonase, Pillsbury, Jimmy Dean, Sprint PCS, The Matthew Shepard Story promo, Frasier and Watching Ellie promo, Law & Order: Criminal Intent promo, NBC Nightly News promo, Kohl's, Fantastic Sams, Libby's Juicy Juice, Henry Ford Health System sponsorship\n2:24:57 Microsoft .NET, Plavix, Glade PlugIns, Infusium 23, Clairol Herbal Essences, Janus\n2:35:15 Crossing Jordan promo, TNBC promo, WDIV Local 4 news promo, Big Lots, Old Country Buffet, Cadillac DeVille, WDIV Local 4 colon cancer special promo, Today promo, Dateline NBC promo\n2:38:58 Mitsubishi Eclipse, T.G.I. Friday's, Febreze, Scott Tissue, Yoplait Whips, Bay Hill Invitational promo, The More You Know PSA\n\nCommercial breaks, August 6, 2002 (WDIV):\n3:06:10 Capital One, KFC, Max Factor Lipfinity, Office Depot, SBC\n3:09:05 GMC Envoy XL, Mail Boxes Etc., Brawny, Revlon High Dimension, Sharpie, Today promo, Boomtown promo\n3:26:22 NBC Nightly News promo, Arby's, Petco, Jennie-O Turkey Store, Greektown Casino, Petco, WDIV Local 4 news promo\n3:38:44 Sprint PCS, Hallmark, Degree, Suave, Clarinex, Target, promo for The Tonight Show and Late Night, Law & Order: Criminal Intent and Crime & Punishment promo, Dateline NBC promo\n3:43:10 WDIV Local 4 news promo, Verizon Wireless, Advil Liqui-Gels, Physique, KFC, Parents. The Anti-Drug PSA\n3:50:29 The Tonight Show promo, Cedar Point\n\nCommercial breaks, August 6, 2002 (WXYZ):\n3:56:55 Oprah promo, Ford Super Duty, National City, Greektown Casino, Mitsubishi, WXYZ Action News promo\n4:08:29 Meijer, Metro Detroit Ford Dealers, Mervyn's, Discount Tire\n4:29:12 Circuit City, Empire Carpet, ICU promo, WXYZ weather promo, Woodward Dream Cruise\n4:36:44 Staples, Imodium A-D, Farmers Insurance, Sprint PCS, World News Tonight promo, Lincoln Town Car (Bob Maxey Lincoln), Cadillac\n\nCommercial breaks, January 6, 2002 (WTOL):\n4:52:04 Nissan Xterra, United States Postal Service, H&R Block, promo for The Education of Max Bickford and Entrapment, The Guardian promo, HomeTown Buffet, Chrysler Concorde, WTOL talk show promo\n\nCommercial breaks, about late October or early November 2001 (WTOL):\n5:11:09 Leo Marks, Benway and Philips jewelers, Craftmatic, WTOL promos for Changing America: Families Coping and AM Saturday\n\nCommercial breaks, February 23, 1998 (TNT):\n5:27:40 The Church of Jesus Christ of Latter-day Saints\n5:37:47 Slim Jim, America Online, Croissant Pockets, Uncommon Valor promo, Shake 'n Bake, Cool Whip, Mentos, MonsterVision promo, The Church of Jesus Christ of Latter-day Saints\n5:48:43 Carnival Cruise Lines WCW cruise, Babylon 5 promo, Wild Things, Visine, Slim Jim, Minwax, Twix\n5:59:48 The Big Lebowski, Extra gum, Friday Nitro promo, Reader's Digest, Turner Classic Movies promo\n6:10:09 WCW live events, Burger King Rugrats, Sports Illustrated, Alka-Seltzer Plus, unidentified commercial (cut off)\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "WDIV",
+        "WXYZ",
+        "WTOL",
+        "TNT"
+      ],
+      "network": "NBC, ABC, CBS, TNT",
+      "market": "Detroit, MI",
+      "market_city": "Detroit",
+      "market_state": "MI",
+      "national": false,
+      "content_date": "March 5, March 15, August 6 and January 6, 2002; about Oct–Nov 2001; February 23, 1998",
+      "content_year": 1998,
+      "content_month": 2,
+      "date_confidence": "confirmed",
+      "duration_minutes": 372,
+      "recording_speed": "EP",
+      "digitized": "2026-12-23",
+      "ia_identifier": "rewind-sacramento-multi-detroit-toledo-1998-2002-t0076",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-toledo-1998-2002-t0076.mp4",
+          "seconds": 22349.85
         }
       ]
     },
