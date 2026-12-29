@@ -15,8 +15,8 @@
     "by_stage": {
       "Captured": 3,
       "Internet Archive Uploaded": 67,
-      "Labeled": 341,
-      "Metadata Identified": 3,
+      "Labeled": 340,
+      "Metadata Identified": 4,
       "Workflow Completed": 60,
       "YouTube Commercial Segments Edit": 1
     },
@@ -1578,6 +1578,19 @@
         {
           "file": "rewind-sacramento-yosemite-ascending-rhythm-2000-c0062.mp4",
           "seconds": 4148.52
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 34,
+          "kind": "show",
+          "text": "Yosemite: Ascending Rhythm"
+        },
+        {
+          "t": 3794,
+          "kind": "show",
+          "text": "Evening Magazine – Yosemite's extreme photographer: Sterling Johnson and Ron Kauk filming \"Ascending Rhythm\""
         }
       ]
     },
@@ -3633,6 +3646,122 @@
           "file": "rewind-sacramento-kcra-sacramento-2002-11-t0059.mp4",
           "seconds": 7128.43
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 0,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix (joined in progress)"
+        },
+        {
+          "t": 181,
+          "end": 353,
+          "kind": "ads",
+          "text": "Chevrolet Monte Carlo, South Park Comedy Central promo, Pep Boys, NASCAR Thunder 2003, Prudential Financial, American Dreams NBC promo"
+        },
+        {
+          "t": 697,
+          "end": 842,
+          "kind": "ads",
+          "text": "Walmart, Enterprise Rent-A-Car, LiftMaster, Wrangler, UPS, Yamaha"
+        },
+        {
+          "t": 1097,
+          "end": 1237,
+          "kind": "ads",
+          "text": "Ford, Craftsman, NASCAR Winston Cup Yearbook, Crossing Jordan NBC promo"
+        },
+        {
+          "t": 1237,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix – quarter-distance field rundown"
+        },
+        {
+          "t": 1597,
+          "end": 1768,
+          "kind": "ads",
+          "text": "The Home Depot, Dodge Caravan, Monsters, Inc. DVD, Little Debbie, Discover Card, Tropicana, Ironman Triathlon NBC promo, American Dreams NBC promo"
+        },
+        {
+          "t": 1923,
+          "end": 2094,
+          "kind": "ads",
+          "text": "TGI Friday's, Enterprise Rent-A-Car, Philips, Sears, AutoTrader.com, Gravity Games NBC promo, America Online"
+        },
+        {
+          "t": 2589,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix – Dale Earnhardt Jr. runs out of fuel while leading"
+        },
+        {
+          "t": 2806,
+          "end": 2957,
+          "kind": "ads",
+          "text": "Chevy Silverado, Sprint PCS, Budweiser, NASCAR Thunder 2003, EA Sports, Wendy's"
+        },
+        {
+          "t": 3042,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix – Scott Wimmer crash, caution"
+        },
+        {
+          "t": 3217,
+          "end": 3364,
+          "kind": "ads",
+          "text": "Fear Factor NBC promo, Jack in the Box, AT&T Wireless, Nokia, Best Buy, KCRA promo, Homestead-Miami Speedway"
+        },
+        {
+          "t": 3615,
+          "end": 3786,
+          "kind": "ads",
+          "text": "GearWrench, NAPA Auto Parts, Miller Lite, Dodge Ram, Discover Card, Stacker 2, Frasier NBC promo"
+        },
+        {
+          "t": 4155,
+          "end": 4326,
+          "kind": "ads",
+          "text": "Ford F-Series, Coors Light, The Hot Chick, The Home Depot, Cingular, NASCAR on NBC promo"
+        },
+        {
+          "t": 4326,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix – past halfway, Kurt Busch leads"
+        },
+        {
+          "t": 4740,
+          "end": 4868,
+          "kind": "ads",
+          "text": "NASCAR Thunder 2003, EA Sports, Mountain Dew, South Park Comedy Central promo, Walmart"
+        },
+        {
+          "t": 5257,
+          "end": 5353,
+          "kind": "ads",
+          "text": "Dodge, Ronald McDonald House Charities, McDonald's, Bank One, Pep Boys"
+        },
+        {
+          "t": 5693,
+          "end": 5837,
+          "kind": "ads",
+          "text": "Budweiser, Die Another Day, Enterprise Rent-A-Car, Visa Check Card, TGI Friday's, Third Watch NBC promo"
+        },
+        {
+          "t": 5837,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix – Roush Racing season feature and green-flag pit stops"
+        },
+        {
+          "t": 6606,
+          "end": 6747,
+          "kind": "ads",
+          "text": "Coors Light, Chevy Monte Carlo, Kellogg's Frosted Mini-Wheats, NASCAR Winston Cup 2002 Year in Review DVD, Arena Football League NBC promo"
+        },
+        {
+          "t": 6747,
+          "kind": "show",
+          "text": "NASCAR Winston Cup Racing on NBC: Checker Auto Parts 500 at Phoenix – closing laps"
+        }
       ]
     },
     {
@@ -3694,6 +3823,278 @@
         {
           "file": "rewind-sacramento-multi-sacramento-1989-2003-t0061.mp4",
           "seconds": 22502.54
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 0,
+          "kind": "show",
+          "text": "Nightline — Army training at Fort Polk for Iraq (Deborah Amos)"
+        },
+        {
+          "t": 676,
+          "end": 813,
+          "kind": "ads",
+          "text": "GMC Envoy XUV, Circuit City, This Week promo, News 10 Good Morning promo, Thunder Valley Casino"
+        },
+        {
+          "t": 1136,
+          "end": 1302,
+          "kind": "ads",
+          "text": "Staples, HP, Sprint, Braun Syncro, Bengay Pain Relieving Patch, Jimmy Kimmel Live promo, Acura TL, Cache Creek Casino Resort"
+        },
+        {
+          "t": 1565,
+          "end": 1721,
+          "kind": "ads",
+          "text": "Oral-B Professional Care, Advil Liqui-Gels, Chase Chevrolet, California Lottery, First 5 California"
+        },
+        {
+          "t": 1770,
+          "end": 1894,
+          "kind": "ads",
+          "text": "ABC News promo, Good Morning America promo, Thunder Valley Casino, Mervyn's, Honda Civic, News 10 promo"
+        },
+        {
+          "t": 1894,
+          "kind": "show",
+          "text": "Jimmy Kimmel Live — holiday monologue"
+        },
+        {
+          "t": 2585,
+          "kind": "show",
+          "text": "Jimmy Kimmel Live — Seth Galifianakis (filling in for brother Zach) with Voices from Above choir"
+        },
+        {
+          "t": 2973,
+          "end": 3149,
+          "kind": "ads",
+          "text": "Visa, Red Lobster, AOL 9.0, Remington Smooth & Silky, Line of Fire promo, News 10 Good Morning promo, Sacramento Monarchs"
+        },
+        {
+          "t": 3191,
+          "kind": "show",
+          "text": "Jimmy Kimmel Live — Jeffrey Tambor"
+        },
+        {
+          "t": 3553,
+          "kind": "show",
+          "text": "60 Minutes II — composer John Rutter"
+        },
+        {
+          "t": 4081,
+          "end": 4192,
+          "kind": "ads",
+          "text": "Colace, Burlington Coat Factory, Seabiscuit DVD, Bank One, King of Queens promo, CBS Home for the Holidays promo"
+        },
+        {
+          "t": 4192,
+          "kind": "show",
+          "text": "60 Minutes II — Steve Hartman on Christmas cards"
+        },
+        {
+          "t": 4370,
+          "end": 4611,
+          "kind": "ads",
+          "text": "Cold Mountain, Sprint, Kohl's, The Young and the Restless promo, CBS News promo, People's Choice Awards promo, Families First Foster Santa, Salvation Army, KOVR 13 News promo, Entertainment Tonight promo, Mervyn's, Raley's, The Early Show promo"
+        },
+        {
+          "t": 4611,
+          "kind": "show",
+          "text": "The King of Queens — Doug's wife helps out at his office"
+        },
+        {
+          "t": 5038,
+          "kind": "show",
+          "text": "Fox NFL — San Francisco 49ers at Baltimore Ravens, first half"
+        },
+        {
+          "t": 5155,
+          "end": 5256,
+          "kind": "ads",
+          "text": "Visa, A Diamond Is Forever, NFL Total Access promo"
+        },
+        {
+          "t": 5511,
+          "end": 5602,
+          "kind": "ads",
+          "text": "Energizer Max, Coors Light"
+        },
+        {
+          "t": 6157,
+          "end": 6268,
+          "kind": "ads",
+          "text": "SBC Yahoo DSL, Fox NFL promo, GMC Yukon, Honda Pilot, Bernie Mac promo"
+        },
+        {
+          "t": 6348,
+          "end": 6439,
+          "kind": "ads",
+          "text": "Saturn Ion, AT&T Wireless, Stuck on You"
+        },
+        {
+          "t": 6867,
+          "end": 6978,
+          "kind": "ads",
+          "text": "Citizen Eco-Drive, Snickers, Wachovia, Saturn L300, The Simpsons promo"
+        },
+        {
+          "t": 7086,
+          "end": 7177,
+          "kind": "ads",
+          "text": "Energizer Max, Levitra, Pizza Hut"
+        },
+        {
+          "t": 7515,
+          "end": 7620,
+          "kind": "ads",
+          "text": "Gateway, Citizen Eco-Drive, The Simple Life promo"
+        },
+        {
+          "t": 7835,
+          "end": 7895,
+          "kind": "ads",
+          "text": "WebMD, Kay Jewelers, Pirates of the Caribbean DVD"
+        },
+        {
+          "t": 8078,
+          "end": 8179,
+          "kind": "ads",
+          "text": "Miller, Cadillac SRX"
+        },
+        {
+          "t": 8245,
+          "end": 8305,
+          "kind": "ads",
+          "text": "American Express, Wendy's"
+        },
+        {
+          "t": 8689,
+          "end": 8720,
+          "kind": "ads",
+          "text": "KFC"
+        },
+        {
+          "t": 8987,
+          "end": 9018,
+          "kind": "ads",
+          "text": "AT&T Wireless"
+        },
+        {
+          "t": 9132,
+          "end": 9290,
+          "kind": "ads",
+          "text": "NASCAR on Fox promo, Dodge Ram, Jack in the Box, Toyota, Ford, Fox 40 promo"
+        },
+        {
+          "t": 9290,
+          "kind": "show",
+          "text": "Fox NFL — Visa Halftime Report"
+        },
+        {
+          "t": 9475,
+          "end": 9577,
+          "kind": "ads",
+          "text": "Visa, 24 promo, Fox Sunday lineup promo, NFL Network"
+        },
+        {
+          "t": 9616,
+          "end": 9778,
+          "kind": "ads",
+          "text": "Fox 40 promo, Fox 40 News promo, GMC Sierra, McDonald's, Chevy Malibu"
+        },
+        {
+          "t": 9778,
+          "kind": "show",
+          "text": "Fox NFL — 49ers at Ravens, second half"
+        },
+        {
+          "t": 10099,
+          "end": 10200,
+          "kind": "ads",
+          "text": "Southwest Airlines, Dodge Durango, UPS"
+        },
+        {
+          "t": 10616,
+          "end": 10721,
+          "kind": "ads",
+          "text": "Dodge Durango, SBC Yahoo DSL, Budweiser, The Simple Life promo"
+        },
+        {
+          "t": 10901,
+          "end": 11011,
+          "kind": "ads",
+          "text": "Subway, James Bond DVD collection, Levitra, Chrysler Pacifica, 24 promo"
+        },
+        {
+          "t": 11324,
+          "end": 11415,
+          "kind": "ads",
+          "text": "Pepsi, Chrysler Pacifica"
+        },
+        {
+          "t": 11761,
+          "kind": "show",
+          "text": "Fox NFL — 49ers at Ravens, fourth quarter"
+        },
+        {
+          "t": 11774,
+          "end": 11878,
+          "kind": "ads",
+          "text": "Jackson Rancheria Casino, Toyota, Good Guys, Ford"
+        },
+        {
+          "t": 11923,
+          "end": 12033,
+          "kind": "ads",
+          "text": "Honda, FIFA Soccer 2004, NCAA Football 2004, Microsoft Office, United Way"
+        },
+        {
+          "t": 12069,
+          "end": 12179,
+          "kind": "ads",
+          "text": "Ford F-150, Braun Syncro, Visa"
+        },
+        {
+          "t": 12447,
+          "end": 12552,
+          "kind": "ads",
+          "text": "Stuck on You, Sprint, American Express, Ford F-150"
+        },
+        {
+          "t": 12739,
+          "end": 12849,
+          "kind": "ads",
+          "text": "Paycheck, Viagra, The Wedding Singer Fox promo, Budweiser"
+        },
+        {
+          "t": 13043,
+          "end": 13148,
+          "kind": "ads",
+          "text": "Ford Freestar, Taco Bell, Zales, Energizer Max, Fox Sunday lineup promo"
+        },
+        {
+          "t": 14209,
+          "end": 14311,
+          "kind": "ads",
+          "text": "SBC, PlayStation 2, State Farm, Ford Freestar"
+        },
+        {
+          "t": 14425,
+          "kind": "show",
+          "text": "City of Joy (film)"
+        },
+        {
+          "t": 22376,
+          "kind": "show",
+          "text": "The Golden Girls (fragment)"
+        },
+        {
+          "t": 22422,
+          "end": 22499,
+          "kind": "ads",
+          "text": "Excedrin, Campho-Phenique, Resolve, Lysol"
         }
       ]
     },
@@ -3990,6 +4391,384 @@
           "file": "rewind-sacramento-multi-detroit-2000-2002-t0070.mp4",
           "seconds": 22054.59
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 3,
+          "end": 161,
+          "kind": "ads",
+          "text": "Crest Whitestrips, Payless ShoeSource, Clinical Weight Management Center, Wal-Mart (Scooby-Doo video/DVD), Perfect Mortgage, Room for Everything (House of Blinds)"
+        },
+        {
+          "t": 161,
+          "kind": "show",
+          "text": "The Oprah Winfrey Show – Single Women Over 35 and Dating"
+        },
+        {
+          "t": 240,
+          "end": 426,
+          "kind": "ads",
+          "text": "Joe Knollenberg opposition ad, Kibbles 'n Bits, Vote Yes on Proposal K (arts, parks and kids), Pillsbury Golden Layers, Big Lots, WXYZ Action News promo"
+        },
+        {
+          "t": 461,
+          "end": 635,
+          "kind": "ads",
+          "text": "Omni Hotel, Merry Maids, V8, Clorox bleach, The Santa Clause 2, Liquid-Plumr, Loan Giant"
+        },
+        {
+          "t": 665,
+          "end": 698,
+          "kind": "ads",
+          "text": "Dick Posthumus opposition ad"
+        },
+        {
+          "t": 747,
+          "kind": "show",
+          "text": "Action News at 5 (WXYZ) – Sniper Claims 11th Victim; Rouge Steel Burns"
+        },
+        {
+          "t": 1578,
+          "end": 1720,
+          "kind": "ads",
+          "text": "WXYZ Action News at 11 promo, Edward Jones, Zocor, Proposal 4, Dodge Durango Tailgater Edition, WXYZ Action News at 5 promo"
+        },
+        {
+          "t": 2219,
+          "end": 2367,
+          "kind": "ads",
+          "text": "Action News at 6 promo, Proposal K, Dish Network, Casino Windsor, Joe Knollenberg opposition ad"
+        },
+        {
+          "t": 2477,
+          "end": 2650,
+          "kind": "ads",
+          "text": "Oprah promo, Thaddeus McCotter for Congress, Saturn L200, Proposal 3, Joe Knollenberg campaign (David Fink attack), Fox Run Village / Henry Ford Village (Erickson)"
+        },
+        {
+          "t": 3194,
+          "end": 3365,
+          "kind": "ads",
+          "text": "Action News at 6 promo, Wallside Windows, Art Van 43rd Anniversary Sale, Kurtis Kitchen & Bath Cabinet Express, Big Lots!, Walgreens, Buick"
+        },
+        {
+          "t": 3529,
+          "end": 3703,
+          "kind": "ads",
+          "text": "Action News at 6 promo, Entertainment Tonight promo, Joe Knollenberg campaign, Michigan Department of Community Health quit kit anti-smoking PSA, Wallside Windows, Greektown Casino"
+        },
+        {
+          "t": 3697,
+          "kind": "show",
+          "text": "Action News at 5 – Sports: Dominik Hasek Live Interview"
+        },
+        {
+          "t": 3886,
+          "end": 4018,
+          "kind": "ads",
+          "text": "Doppler 7 Weather promo, Michigan Department of Community Health quit kit anti-smoking PSA, Candice Miller for Congress, 42nd Street (Masonic Temple Theatre), Dick Posthumus (Michigan Chamber of Commerce)"
+        },
+        {
+          "t": 4151,
+          "end": 4293,
+          "kind": "ads",
+          "text": "Chrysler PT Cruiser, Dick Posthumus opposition ad, Radio City Christmas Spectacular, Worry-Free Vacations, Thaddeus McCotter campaign, Michigan Dental Association"
+        },
+        {
+          "t": 4355,
+          "kind": "show",
+          "text": "Action News at 6 (WXYZ)"
+        },
+        {
+          "t": 5050,
+          "end": 5180,
+          "kind": "ads",
+          "text": "World News Tonight promo, Michigan Lottery Change Play, OptimEyes 1-800-EYE-CARE, Yes on Proposal 3, Joe Knollenberg campaign (David Fink attack)"
+        },
+        {
+          "t": 5290,
+          "end": 5454,
+          "kind": "ads",
+          "text": "Action News at 6 promo, Walsh College, Action News at 11 promo, Chrysler Sebring, OptimEyes 1-800-EYE-CARE, Joe Knollenberg opposition ad, Dick Posthumus opposition ad"
+        },
+        {
+          "t": 5751,
+          "end": 5913,
+          "kind": "ads",
+          "text": "Action News This Morning promo, Hanson's Windows & Siding, Yes on Proposal K, Huntington Bank, Buick, Casino Windsor"
+        },
+        {
+          "t": 6111,
+          "end": 6248,
+          "kind": "ads",
+          "text": "Art Van, Candice Miller campaign, Thaddeus McCotter campaign, Sports Update promo, Northwest Airlines, Dick Posthumus ad (Michigan Chamber of Commerce), Empire Home Services carpet"
+        },
+        {
+          "t": 6248,
+          "kind": "show",
+          "text": "ABC World News Tonight with Peter Jennings"
+        },
+        {
+          "t": 6948,
+          "end": 7076,
+          "kind": "ads",
+          "text": "Buick, Total cereal, Shell, LensCrafters, Dulcolax"
+        },
+        {
+          "t": 7256,
+          "end": 7384,
+          "kind": "ads",
+          "text": "Shell, Allegra, Liquid-Plumr, LensCrafters, Quaker Oatmeal, Chevy Silverado"
+        },
+        {
+          "t": 7384,
+          "kind": "show",
+          "text": "NBC Nightly News with Tom Brokaw"
+        },
+        {
+          "t": 7573,
+          "end": 7741,
+          "kind": "ads",
+          "text": "DuPont Stainmaster, Marie Callender's, Pontiac, Gateway, Detrol LA, MSNBC Donahue promo, Saturday Night Live promo"
+        },
+        {
+          "t": 7922,
+          "kind": "show",
+          "text": "Action News at 11 (WXYZ)"
+        },
+        {
+          "t": 8125,
+          "end": 8286,
+          "kind": "ads",
+          "text": "Nightline promo, Mike Rogers for U.S. Congress, Volkswagen, Belle Tire, Circuit City, Kellogg's Cracklin' Oat Bran"
+        },
+        {
+          "t": 8455,
+          "end": 8591,
+          "kind": "ads",
+          "text": "Doppler 7 Weather promo, Mitsubishi Lancer, Wallside Windows, Walt Disney World, Greektown Casino"
+        },
+        {
+          "t": 8935,
+          "end": 9020,
+          "kind": "ads",
+          "text": "Oprah promo, Mercury Mountaineer, Best Buy, Action News promo"
+        },
+        {
+          "t": 9259,
+          "end": 9350,
+          "kind": "ads",
+          "text": "WXYZ promo, Michigan Regional Council of Carpenters and Millwrights, LoanGiant"
+        },
+        {
+          "t": 9431,
+          "kind": "show",
+          "text": "Nightline – War Fronts: Iraq and the Fight Against Terrorism"
+        },
+        {
+          "t": 9844,
+          "end": 9968,
+          "kind": "ads",
+          "text": "Microsoft .NET, Pontiac, World News Tonight promo, Action News promo, Tim Hortons"
+        },
+        {
+          "t": 10386,
+          "end": 10484,
+          "kind": "ads",
+          "text": "GMC Sierra Denali, FedEx, Pontiac, MDs promo"
+        },
+        {
+          "t": 10920,
+          "kind": "show",
+          "text": "Up Close – Nia Vardalos (My Big Fat Greek Wedding)"
+        },
+        {
+          "t": 11424,
+          "end": 11480,
+          "kind": "ads",
+          "text": "Flonase, HealthQuest, Gardner-White"
+        },
+        {
+          "t": 11837,
+          "end": 12062,
+          "kind": "ads",
+          "text": "Zest, Listerine PocketPaks, Filtrete, Cingular Wireless, Pert Plus, The Bachelor promo, Doppler 7 Weather promo, LoanGiant, Make-A-Wish, United Way"
+        },
+        {
+          "t": 12319,
+          "end": 12494,
+          "kind": "ads",
+          "text": "GMC Sierra, Flonase, MDs promo, Channel 7 Action News promo, Army National Guard, AdoptUSKids"
+        },
+        {
+          "t": 12581,
+          "end": 12624,
+          "kind": "ads",
+          "text": "ABC News promo, United Way, WXYZ promo"
+        },
+        {
+          "t": 12624,
+          "kind": "show",
+          "text": "Entertainment Tonight"
+        },
+        {
+          "t": 13244,
+          "end": 13344,
+          "kind": "ads",
+          "text": "L'Oréal Endless, Neutrogena Visibly Firm, Wal-Mart, Entertainment Tonight promo, America's Best"
+        },
+        {
+          "t": 13488,
+          "end": 13548,
+          "kind": "ads",
+          "text": "Pepcid, WXYZ promo"
+        },
+        {
+          "t": 13951,
+          "end": 14021,
+          "kind": "ads",
+          "text": "Tombstone Pizza, Michigan Department of Community Health West Nile Virus PSA, Natural White 5-Minute Tooth Whitening System, Merry Maids"
+        },
+        {
+          "t": 14055,
+          "end": 14122,
+          "kind": "ads",
+          "text": "Food Network Emeril Salutes America Sweepstakes, Rock Financial, WXYZ Doppler 7 Weather Team promo"
+        },
+        {
+          "t": 14122,
+          "kind": "show",
+          "text": "Inside Edition with Deborah Norville"
+        },
+        {
+          "t": 14750,
+          "end": 14813,
+          "kind": "ads",
+          "text": "Weik & Associates, Hanson's Windows"
+        },
+        {
+          "t": 15057,
+          "kind": "show",
+          "text": "Monday Night Football – Minnesota Vikings at Green Bay Packers, First Quarter"
+        },
+        {
+          "t": 15529,
+          "end": 15625,
+          "kind": "ads",
+          "text": "Coors Light, The Grinch, Ford F-Series Super Duty"
+        },
+        {
+          "t": 15684,
+          "end": 15808,
+          "kind": "ads",
+          "text": "Ford Escape, McDonald's, ABC Sports college football promo, Monday Night Football promo"
+        },
+        {
+          "t": 16447,
+          "end": 16565,
+          "kind": "ads",
+          "text": "Fidelity Investments, Yes on Proposal 1, WXYZ promo"
+        },
+        {
+          "t": 16574,
+          "kind": "show",
+          "text": "Monday Night Football – Vikings at Packers, Second Quarter"
+        },
+        {
+          "t": 16649,
+          "end": 16753,
+          "kind": "ads",
+          "text": "MSN Explorer, Ford F-Series Super Duty, The Miracle Worker promo"
+        },
+        {
+          "t": 16840,
+          "end": 16961,
+          "kind": "ads",
+          "text": "Ford Escape, FedEx, Coors Light, ABC News Election Night promo, The Drew Carey Show promo"
+        },
+        {
+          "t": 17092,
+          "end": 17196,
+          "kind": "ads",
+          "text": "Ameritrade, United Airlines, OfficeMax, Whose Line Is It Anyway? promo"
+        },
+        {
+          "t": 17676,
+          "end": 17786,
+          "kind": "ads",
+          "text": "Bud Light, Circuit City, Chrysler Sebring"
+        },
+        {
+          "t": 17872,
+          "end": 17995,
+          "kind": "ads",
+          "text": "Chrysler, Visa, ESPN.com, Ameritech, Primetime Thursday promo, Circuit City"
+        },
+        {
+          "t": 18376,
+          "end": 18479,
+          "kind": "ads",
+          "text": "Chrysler, Charles Schwab, Bud Light, Two Guys and a Girl promo"
+        },
+        {
+          "t": 18573,
+          "end": 18674,
+          "kind": "ads",
+          "text": "Nortel Networks, Chrysler, The Drew Carey Show promo"
+        },
+        {
+          "t": 19347,
+          "end": 19454,
+          "kind": "ads",
+          "text": "Little Nicky, State Farm, Intel Pentium III, Spin City promo"
+        },
+        {
+          "t": 19514,
+          "end": 19549,
+          "kind": "ads",
+          "text": "SAP (mySAP.com)"
+        },
+        {
+          "t": 20239,
+          "end": 20428,
+          "kind": "ads",
+          "text": "NFL (thank coaches, Tony Boselli), NFL / United Way (Santana Dotson), The Drew Carey Show promo, Spin City promo, Kinko's, Gore/Lieberman campaign (Al Gore), WXYZ Action News promo"
+        },
+        {
+          "t": 20428,
+          "kind": "show",
+          "text": "Monday Night Football – Lexus Halftime Show"
+        },
+        {
+          "t": 20633,
+          "end": 20697,
+          "kind": "ads",
+          "text": "Lexus LS 430"
+        },
+        {
+          "t": 20824,
+          "end": 21010,
+          "kind": "ads",
+          "text": "The Beatles Revolution promo, WXYZ Action News promo, Michigan Chamber of Commerce (against Robinson, Fitzgerald, Thomas), Michigan Supreme Court campaign ad: Justice Should Not Be For Sale (against Markman, Taylor, Young), George W. Bush campaign, WXYZ Action News Investigators promo"
+        },
+        {
+          "t": 20976,
+          "kind": "show",
+          "text": "Monday Night Football – Vikings at Packers, Second Half"
+        },
+        {
+          "t": 21692,
+          "end": 21815,
+          "kind": "ads",
+          "text": "Unbreakable (Touchstone Pictures), Lexus LS 430, 20/20 promo, Budweiser, Compaq, Southwest Airlines"
+        },
+        {
+          "t": 21846,
+          "end": 21940,
+          "kind": "ads",
+          "text": "Southwest Airlines, Compaq, Budweiser"
+        }
       ]
     },
     {
@@ -4024,6 +4803,288 @@
           "file": "rewind-sacramento-multi-sacramento-detroit-2000-2004-t0071.mp4",
           "seconds": 15701.17
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 0,
+          "kind": "show",
+          "text": "NBC Nightly News with Brian Williams – canceled Europe-to-U.S. flights terror threat; Super Bowl security in Houston"
+        },
+        {
+          "t": 481,
+          "kind": "show",
+          "text": "NBC Nightly News – Decision 2004: Democratic race (Kerry, Dean, Clark, Edwards); President Bush at Republican retreat"
+        },
+        {
+          "t": 804,
+          "end": 955,
+          "kind": "ads",
+          "text": "Rolaids Multi-Symptom, Imitrex, American Cancer Society, Phillips' Soft Chews, Ambien"
+        },
+        {
+          "t": 955,
+          "kind": "show",
+          "text": "NBC Nightly News – In-Depth: University of Colorado football recruiting sex-party allegations"
+        },
+        {
+          "t": 1104,
+          "end": 1240,
+          "kind": "ads",
+          "text": "Cheez-It, Wellbutrin XL, LensCrafters, Miracle-Ear, Alka-Seltzer Plus, Northern California Toyota Dealers, KCRA 3 Summer Olympics promo, KCRA 3 promo"
+        },
+        {
+          "t": 1240,
+          "kind": "show",
+          "text": "NBC Nightly News – Poker craze on TV; MyDoom virus warning"
+        },
+        {
+          "t": 1429,
+          "end": 1580,
+          "kind": "ads",
+          "text": "CVS/pharmacy, Levitra, Quaker Oatmeal, Breathe Right, Campbell's Select, LensCrafters, Bayer, Dateline NBC promo, NBC Nightly News promo"
+        },
+        {
+          "t": 1580,
+          "kind": "show",
+          "text": "NBC Nightly News – Last Word: the Houston Astrodome"
+        },
+        {
+          "t": 1715,
+          "kind": "show",
+          "text": "Nightline – Iraqi and Oakland students pen pals (Baghdad)"
+        },
+        {
+          "t": 1841,
+          "end": 2005,
+          "kind": "ads",
+          "text": "Prevacid, Sprint, ABC promo, CareerBuilder, Folsom Imports"
+        },
+        {
+          "t": 2005,
+          "kind": "show",
+          "text": "Nightline – Baghdad's last Jews (David Wright)"
+        },
+        {
+          "t": 2441,
+          "kind": "show",
+          "text": "The NewsHour with Jim Lehrer – Mitch Daniels interview on Paul O'Neill book"
+        },
+        {
+          "t": 2532,
+          "kind": "show",
+          "text": "The NewsHour with Jim Lehrer – Post-traumatic stress disorder in combat veterans"
+        },
+        {
+          "t": 3208,
+          "kind": "show",
+          "text": "This Old House – choosing antiques for the cottage; installing interior window"
+        },
+        {
+          "t": 4027,
+          "end": 4159,
+          "kind": "ads",
+          "text": "PBS promo, Studio City Kitchens, KVIE promo (Living Edens), KVIE promo (African American World), KVIE promo (The Perilous Fight), KVIE promo (station ID)"
+        },
+        {
+          "t": 4159,
+          "kind": "show",
+          "text": "Ask This Old House – sticking closet doors in Venice Beach, California"
+        },
+        {
+          "t": 4762,
+          "kind": "show",
+          "text": "Ask This Old House – choosing paint colors for a Queen Anne Victorian"
+        },
+        {
+          "t": 5247,
+          "end": 5295,
+          "kind": "ads",
+          "text": "NBC promo: The Apprentice, NBC promo: Will & Grace, NBC promo: Golden Globes"
+        },
+        {
+          "t": 5295,
+          "kind": "show",
+          "text": "Will & Grace – Lyle Finster cold open"
+        },
+        {
+          "t": 5425,
+          "end": 5602,
+          "kind": "ads",
+          "text": "HP digital photography, The Big Bounce, Hyundai Santa Fe, Cheaper by the Dozen, CoverGirl Multiplying Mascara, NBC promo: ER, NBC promo: Tracy Morgan, NBC promo: Whoopi"
+        },
+        {
+          "t": 5602,
+          "kind": "show",
+          "text": "Will & Grace – Grace's sister Janet visits"
+        },
+        {
+          "t": 5991,
+          "end": 6098,
+          "kind": "ads",
+          "text": "Viagra, S.W.A.T. DVD, Miller Genuine Draft, Mazda RX-8, CBS promo: Wells Fargo Sun Bowl, CBS promo: Without a Trace"
+        },
+        {
+          "t": 6098,
+          "kind": "show",
+          "text": "NFL on CBS – Oakland Raiders at San Diego Chargers, fourth quarter"
+        },
+        {
+          "t": 6308,
+          "end": 6399,
+          "kind": "ads",
+          "text": "Nextel, Wendy's, Mr. Goodwrench, MasterCard"
+        },
+        {
+          "t": 7744,
+          "end": 7856,
+          "kind": "ads",
+          "text": "Mazda6, Viagra, Anheuser-Busch \"We I.D.\" responsibility ad, NFL Playoffs promo, CBS promo: 60 Minutes, CBS promo: CSI: Miami"
+        },
+        {
+          "t": 8282,
+          "end": 8389,
+          "kind": "ads",
+          "text": "Wachovia Securities, Viagra, Late Show with David Letterman promo"
+        },
+        {
+          "t": 8389,
+          "kind": "show",
+          "text": "The NFL Today – postgame wrap-up and wild card preview"
+        },
+        {
+          "t": 8489,
+          "end": 8697,
+          "kind": "ads",
+          "text": "Southwest Airlines, NFL on CBS / Super Bowl XXXVIII promo, CBS promo (Happy Holidays), Carmichael Honda, Dodge Ram, Lexus December to Remember Sales Event, Chevy trucks year-end wrap-up, Maita's Toyota of Sacramento, KOVR 13 News promo, KOVR 13 children's programming notice"
+        },
+        {
+          "t": 8727,
+          "kind": "show",
+          "text": "Blue's Clues – What makes Blue happy?"
+        },
+        {
+          "t": 10197,
+          "end": 10265,
+          "kind": "ads",
+          "text": "Nick on CBS promo, Dora the Explorer Live!, McDonald's Happy Meal (Disney Princess)"
+        },
+        {
+          "t": 10265,
+          "kind": "show",
+          "text": "Nick Jr. Just For Me Story – Dave the Brave Meets a Big Orange Monster"
+        },
+        {
+          "t": 10454,
+          "end": 10484,
+          "kind": "ads",
+          "text": "americaslibrary.gov"
+        },
+        {
+          "t": 10484,
+          "kind": "show",
+          "text": "Teach Me To Trade (paid program, Whitney Education Group)"
+        },
+        {
+          "t": 10812,
+          "kind": "show",
+          "text": "NBC Nightly News – Iran earthquake in Bam; mad cow recall; terror alert; Iraq; Libya inspections"
+        },
+        {
+          "t": 11455,
+          "end": 11602,
+          "kind": "ads",
+          "text": "Walt Disney World, Hidden Valley Ranch, Philips Sonicare Elite, Metamucil capsules, Oral-B ProfessionalCare 7000, Tamiflu, NBC Nightly News promo"
+        },
+        {
+          "t": 11602,
+          "kind": "show",
+          "text": "NBC Nightly News – In-Depth: organic beef ranchers"
+        },
+        {
+          "t": 11749,
+          "end": 11924,
+          "kind": "ads",
+          "text": "1-800-HRT-BURN heartburn awareness, Philips Sonicare Elite, Publishers Clearing House, Vicks NyQuil Cough, Fixodent Complete, American Red Cross, NBC Nightly News promo, Today promo, Extra Strength Tylenol, KCRA 3 promo"
+        },
+        {
+          "t": 11924,
+          "kind": "show",
+          "text": "NBC Nightly News – California mudslides; mutual fund scandal; box office; Alan Bates dies"
+        },
+        {
+          "t": 12143,
+          "end": 12314,
+          "kind": "ads",
+          "text": "Cadillac SRX, Oral-B ProfessionalCare 7000, Coricidin HBP, Viagra, Hidden Valley Ranch, Crest Whitestrips, Publishers Clearing House, Dateline NBC promo, MSNBC promo, NBC Nightly News promo"
+        },
+        {
+          "t": 12314,
+          "kind": "show",
+          "text": "NBC Nightly News – Holocaust survivor siblings reunited in Israel"
+        },
+        {
+          "t": 12458,
+          "end": 12544,
+          "kind": "ads",
+          "text": "U.S. Chamber of Commerce political ad vs. Debbie Stabenow, Gardner-White, Michigan Women Vote! political ad vs. Mike Rogers, WXYZ 7 promo"
+        },
+        {
+          "t": 12544,
+          "kind": "show",
+          "text": "WXYZ 7 Action News 5 p.m. – Middle East violence, USS Cole, flood insurance, weather"
+        },
+        {
+          "t": 13034,
+          "end": 13180,
+          "kind": "ads",
+          "text": "WXYZ 7 Action News promo, HAP, Michigan Republican State Committee political ad vs. Debbie Stabenow, Gorman's, AFL-CIO political ad vs. Spence Abraham"
+        },
+        {
+          "t": 13318,
+          "end": 13469,
+          "kind": "ads",
+          "text": "WXYZ 7 Action News promo, WXYZ 7 Healthy Living promo, Oakwood Healthcare System, Belle Tire, Abraham Senate 2000 political ad vs. Debbie Stabenow, BigNet and Covad DSL, Michigan Republican State Committee political ad vs. Dianne Byrum, Proposal A (Yes on A Committee), WXYZ 7 promo"
+        },
+        {
+          "t": 13469,
+          "kind": "show",
+          "text": "WXYZ 7 Action News 5:30 – kids and guns; sports (Lions at Buccaneers preview)"
+        },
+        {
+          "t": 13804,
+          "end": 13947,
+          "kind": "ads",
+          "text": "ABC promo (Forrest Gump, Sears Family Theater), David Bonior, Al Gore for President, Business Roundtable (Call Congressman Levin), La-Z-Boy Furniture Galleries"
+        },
+        {
+          "t": 14269,
+          "end": 14415,
+          "kind": "ads",
+          "text": "WXYZ 7 promo (Action News Today at 6), Vote No on Proposal One (All Kids First!), Gardner-White, Right to Life of Michigan Educational Fund, Debbie Stabenow, WXYZ 7 promo (Investigators: To Catch a Killer)"
+        },
+        {
+          "t": 14415,
+          "kind": "show",
+          "text": "WXYZ 7 Action News – Healthy Living, weather, fears survey"
+        },
+        {
+          "t": 14723,
+          "end": 14875,
+          "kind": "ads",
+          "text": "WXYZ 7 promo (Oprah), Bush-Cheney 2000, M-Care, Michigan Republican State Committee (vs. Debbie Stabenow), WXYZ 7 promo (Entertainment Tonight), WXYZ 7 promo (Live with Regis)"
+        },
+        {
+          "t": 15106,
+          "end": 15256,
+          "kind": "ads",
+          "text": "David Bonior, House of Blinds and Drapery, Clyde's, SelectCare, Yes on Proposal 1 (Kids First! Yes)"
+        },
+        {
+          "t": 15256,
+          "kind": "show",
+          "text": "WXYZ 7 Action News 6 p.m. – Detroit Fire Department air tanks; West Side murder; truancy roundup"
+        }
       ]
     },
     {
@@ -4056,6 +5117,253 @@
         {
           "file": "rewind-sacramento-multi-sacramento-2003-t0072.mp4",
           "seconds": 15650.52
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 6,
+          "kind": "show",
+          "text": "NBC Nightly News with Tom Brokaw (opens after end of a KCRA 3 Reports promo)"
+        },
+        {
+          "t": 10,
+          "end": 30,
+          "kind": "ads",
+          "text": "KCRA 3 Reports promo"
+        },
+        {
+          "t": 83,
+          "kind": "show",
+          "text": "NBC Nightly News - Operation Rollback: raids on Wal-Mart stores over illegal workers"
+        },
+        {
+          "t": 185,
+          "kind": "show",
+          "text": "NBC Nightly News - Abdurahman Alamoudi indicted, alleged terror ties"
+        },
+        {
+          "t": 789,
+          "end": 932,
+          "kind": "ads",
+          "text": "Bank One Personal Platinum, Nexium, Claritin, ThermaCare, NBC promo"
+        },
+        {
+          "t": 928,
+          "kind": "show",
+          "text": "NBC Nightly News - In Depth: Medicare prescription drug benefit"
+        },
+        {
+          "t": 1095,
+          "end": 1257,
+          "kind": "ads",
+          "text": "Bayer, Detrol LA, Burlington Coat Factory, Tony's Cinnamon Crunchers, Ziploc Freezer Bags, Today promo"
+        },
+        {
+          "t": 1280,
+          "kind": "show",
+          "text": "NBC Nightly News - The Fleecing of America: identity theft and student loans"
+        },
+        {
+          "t": 1422,
+          "end": 1600,
+          "kind": "ads",
+          "text": "Aflac, Berry Burst Cheerios, Swiffer Duster, Chevy Malibu, Tidy Cats, Alka-Seltzer Plus Ready Relief Tabs, KCRA 3 promo"
+        },
+        {
+          "t": 1600,
+          "kind": "show",
+          "text": "NBC Nightly News - Lifeline: breast cancer gene (BRCA1 and BRCA2) study"
+        },
+        {
+          "t": 1761,
+          "kind": "show",
+          "text": "KCRA 3 Reports at 6 (opening)"
+        },
+        {
+          "t": 1797,
+          "kind": "show",
+          "text": "The NewsHour with Jim Lehrer - President Bush in Australia, with John Higley and Tony Walker"
+        },
+        {
+          "t": 2620,
+          "kind": "show",
+          "text": "The NewsHour with Jim Lehrer - AmeriCorps funding crisis (Kwame Holman)"
+        },
+        {
+          "t": 3000,
+          "kind": "show",
+          "text": "The NewsHour with Jim Lehrer - Medicare reform update with Susan Dentzer (Terence Smith)"
+        },
+        {
+          "t": 3230,
+          "end": 3248,
+          "kind": "ads",
+          "text": "LeafGuard, SureWest Wireless"
+        },
+        {
+          "t": 3248,
+          "kind": "show",
+          "text": "This Old House - Concord carriage house cottage: architect's plans, sill replacement"
+        },
+        {
+          "t": 3323,
+          "end": 3384,
+          "kind": "ads",
+          "text": "GMC, State Farm, The Home Depot, Kohler"
+        },
+        {
+          "t": 4152,
+          "kind": "show",
+          "text": "This Old House - Tour of David Weinstein's carriage house conversion"
+        },
+        {
+          "t": 4761,
+          "end": 4871,
+          "kind": "ads",
+          "text": "GMC, State Farm, The Home Depot, Kohler, This Old House magazine"
+        },
+        {
+          "t": 4871,
+          "kind": "show",
+          "text": "Ask This Old House"
+        },
+        {
+          "t": 4886,
+          "end": 5131,
+          "kind": "ads",
+          "text": "PBS promo, Ken Burns American Stories: The West (Speck of the Future) KVIE promo, KVIE promo, LeafGuard, GMC, The Home Depot, Andersen Windows, Century 21"
+        },
+        {
+          "t": 5187,
+          "kind": "show",
+          "text": "Ask This Old House - Roger Cook builds a flagstone walkway"
+        },
+        {
+          "t": 5870,
+          "kind": "show",
+          "text": "Ask This Old House - Richard Trethewey fixes a leaking shower"
+        },
+        {
+          "t": 6536,
+          "end": 6973,
+          "kind": "ads",
+          "text": "GMC, The Home Depot, Andersen Windows, Century 21, This Old House promo, PBS promo, KVIE promo, Genentech, Acura MDX, PG&E, Redwood Creek, Radio (Sony Pictures movie), Pepperidge Farm Milano, Verizon Wireless, FedEx, Lowe's, NBC promo"
+        },
+        {
+          "t": 6973,
+          "kind": "show",
+          "text": "Scrubs"
+        },
+        {
+          "t": 7088,
+          "end": 7180,
+          "kind": "ads",
+          "text": "Kmart, Charlie's Angels: Full Throttle DVD, Crest Whitestrips, Mazda RX-8"
+        },
+        {
+          "t": 7716,
+          "end": 7854,
+          "kind": "ads",
+          "text": "AT&T Wireless, Garnier Fructis, BenGay Pain Relieving Patch, Rolaids, The Home Depot, NBC promo"
+        },
+        {
+          "t": 8432,
+          "end": 8735,
+          "kind": "ads",
+          "text": "Excedrin Tension Headache, Always, Maybelline Wonder Finish, Verizon Wireless, NBC promo, KCRA 3 promo, SBC, CBS promo"
+        },
+        {
+          "t": 8773,
+          "kind": "show",
+          "text": "Without a Trace - missing teenage violinist Natasha"
+        },
+        {
+          "t": 8923,
+          "end": 9090,
+          "kind": "ads",
+          "text": "Lean Cuisine, Kraft Singles, Arm & Hammer, Kmart, Celebrex, CBS promo"
+        },
+        {
+          "t": 9757,
+          "end": 9940,
+          "kind": "ads",
+          "text": "Wellbutrin XL, Toys\"R\"Us, Metamucil, Runaway Jury, MasterCard, CBS promo"
+        },
+        {
+          "t": 10570,
+          "end": 10752,
+          "kind": "ads",
+          "text": "UPS, Lowe's, CBS promo, KOVR 13 promo, Buick Century, First 5 California, SBC"
+        },
+        {
+          "t": 11124,
+          "end": 11402,
+          "kind": "ads",
+          "text": "Visa (Walt Disney World), Ziploc, Serta, Wal-Mart, Ocean Spray White Cranberry Peach, Wheat Thins, CBS promo, Mercedes-Benz ML350, SBC Yahoo! DSL, Macy's, KOVR 13 promo"
+        },
+        {
+          "t": 12120,
+          "end": 12330,
+          "kind": "ads",
+          "text": "KOVR 13 promo, Burlington Coat Factory, Riesen, CBS promo, Hyundai Sonata, PG&E, Washington Mutual, News 10 promo"
+        },
+        {
+          "t": 12330,
+          "kind": "show",
+          "text": "Hollywood Squares"
+        },
+        {
+          "t": 12665,
+          "end": 12802,
+          "kind": "ads",
+          "text": "AZO Standard, News 10 promo, SBC College Football Saturday, County Bank, ampm, Subway"
+        },
+        {
+          "t": 13024,
+          "end": 13161,
+          "kind": "ads",
+          "text": "King's Hawaiian, University Games Beat the Experts, Dodge, Cache Creek, BMW 5 Series, United Airlines, Meineke"
+        },
+        {
+          "t": 13161,
+          "kind": "show",
+          "text": "Hollywood Squares - new contestants Tyler and Josh"
+        },
+        {
+          "t": 13492,
+          "end": 13714,
+          "kind": "ads",
+          "text": "Walgreens, Merck (Heart Protection Study), Discover Card, Prego, Hollywood Squares promo, Papa Murphy's, Toyota, AAMCO, News 10 promo"
+        },
+        {
+          "t": 13907,
+          "end": 14133,
+          "kind": "ads",
+          "text": "Rug Doctor, PanOxyl Bar Acne Wash, Lysol, VTech, Breuners Furniture Outlet Center, Kaiser Permanente, News 10 promo, got milk? (California Milk Processor Board), The Home Depot At-Home Services, News10 promo"
+        },
+        {
+          "t": 14133,
+          "kind": "show",
+          "text": "America's Funniest Home Videos"
+        },
+        {
+          "t": 14730,
+          "end": 14873,
+          "kind": "ads",
+          "text": "Radio (movie), Wal-Mart, New $20 bill (The New Color of Money), Pillsbury Grands!, Super Mario Advance 4, NFL / United Way"
+        },
+        {
+          "t": 15271,
+          "end": 15419,
+          "kind": "ads",
+          "text": "Kodak Perfect Touch, George of the Jungle 2, Pizza Hut, Listerine PocketPaks, Rolaids, Duracell, ABC promo: 10-8 Officers on Duty, ABC promo: Monday Night Football"
+        },
+        {
+          "t": 15631,
+          "end": 15646,
+          "kind": "ads",
+          "text": "History Detectives promo"
         }
       ]
     },
@@ -4204,6 +5512,158 @@
         {
           "file": "rewind-sacramento-multi-detroit-toledo-1999-2002-t0074.mp4",
           "seconds": 13181.25
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 2,
+          "kind": "show",
+          "text": "Franklin funds commercial (fragment, recording 1)"
+        },
+        {
+          "t": 2,
+          "end": 57,
+          "kind": "ads",
+          "text": "Franklin Group of Funds, WXYZ 7 Action News promo, ABC World News Tonight promo, Wasteland promo"
+        },
+        {
+          "t": 57,
+          "kind": "show",
+          "text": "WXYZ 7 Action News local cut-in (first day of Detroit schools, Pontiac plant pipe bomb, traffic and weather)"
+        },
+        {
+          "t": 178,
+          "end": 256,
+          "kind": "ads",
+          "text": "Live promo, Farmer Jack / Northwest Airlines WorldPerks, COC, Mumford"
+        },
+        {
+          "t": 252,
+          "kind": "show",
+          "text": "Good Morning America (9-9-99) - opening and headlines"
+        },
+        {
+          "t": 464,
+          "kind": "show",
+          "text": "Good Morning America - news with Antonio Mora (Bill Bradley campaign, Moscow bombing, East Timor)"
+        },
+        {
+          "t": 897,
+          "kind": "show",
+          "text": "Good Morning America - American Family: college homesickness"
+        },
+        {
+          "t": 1202,
+          "end": 1356,
+          "kind": "ads",
+          "text": "Rice Chex, Maxwell House, Flonase, Fixodent, The Richter Center, WXYZ 7 Action News This Morning promo"
+        },
+        {
+          "t": 1356,
+          "kind": "show",
+          "text": "Good Morning America - TLC video diary at MTV Video Music Awards rehearsals"
+        },
+        {
+          "t": 1606,
+          "end": 1723,
+          "kind": "ads",
+          "text": "Wal-Mart, Prilosec, Post Frosted Shredded Wheat, Dial"
+        },
+        {
+          "t": 1723,
+          "kind": "show",
+          "text": "WXYZ 7 Action News late news (Osborne High student attack, Detroit schools)"
+        },
+        {
+          "t": 2037,
+          "end": 2188,
+          "kind": "ads",
+          "text": "Citizens for Better Medicare, Stove Top Oven Classics, Wal-Mart film developing, Delta Dental"
+        },
+        {
+          "t": 2188,
+          "kind": "show",
+          "text": "WXYZ 7 Action News - Y2K airline travel, gun buyback, weather, new area codes"
+        },
+        {
+          "t": 2577,
+          "kind": "show",
+          "text": "Nightline - KGB defector Vasily Mitrokhin"
+        },
+        {
+          "t": 3113,
+          "end": 3253,
+          "kind": "ads",
+          "text": "Mitsubishi Eclipse, AT&T One Rate, Good Morning America promo, OppenheimerFunds, Mercury Grand Marquis"
+        },
+        {
+          "t": 3253,
+          "kind": "show",
+          "text": "Nightline - interview with Oleg Kalugin and Paul Redmond"
+        },
+        {
+          "t": 3622,
+          "end": 3785,
+          "kind": "ads",
+          "text": "MCI, Viagra, Toyota Camry, Microsoft, Politically Incorrect promo, Titanic (Fisher Theatre)"
+        },
+        {
+          "t": 4124,
+          "kind": "show",
+          "text": "Cat documentary (cat behaviorist, cat shows, Tippi Hedren's Shambala, nursing home cats, Scarlett the hero cat)"
+        },
+        {
+          "t": 5496,
+          "kind": "show",
+          "text": "Frontline - Campaign Against Terror"
+        },
+        {
+          "t": 7805,
+          "kind": "show",
+          "text": "Frontline - Campaign Against Terror: air strikes begin and the Northern Alliance"
+        },
+        {
+          "t": 9914,
+          "kind": "show",
+          "text": "Frontline - Campaign Against Terror: fall of Kabul, Bonn conference and Karzai"
+        },
+        {
+          "t": 11426,
+          "kind": "show",
+          "text": "Frontline - Campaign Against Terror: Tora Bora and aftermath"
+        },
+        {
+          "t": 12189,
+          "kind": "show",
+          "text": "Frontline closing, Frontline promo and funding credits"
+        },
+        {
+          "t": 12350,
+          "end": 12554,
+          "kind": "ads",
+          "text": "PBS promo (questioning), WGTE promo (Heroes of Ground Zero), WGTE promo (Frontline: Faith and Doubt at Ground Zero), WGTE promo (A Requiem for September 11), PBS promo (Meryl Streep), WGTE promo (station ID)"
+        },
+        {
+          "t": 12524,
+          "kind": "show",
+          "text": "BBC World News (Iraq, Scott Ritter)"
+        },
+        {
+          "t": 12711,
+          "kind": "show",
+          "text": "Inside Edition - Columbine student Bree starts at a new school (recording 3)"
+        },
+        {
+          "t": 12871,
+          "end": 13048,
+          "kind": "ads",
+          "text": "Band-Aid, Inside Edition promo, La-Z-Boy Furniture Galleries, Jell-O, Philadelphia Flavors, Neosporin, Michigan Opera Theatre, WXYZ 7 promo"
+        },
+        {
+          "t": 13048,
+          "kind": "show",
+          "text": "Inside Edition - behind the scenes of The Martin Short Show"
         }
       ]
     },
