@@ -1,40 +1,44 @@
 {
   "schema": 1,
   "totals": {
-    "all": 475,
+    "all": 481,
     "by_format": {
       "Betamax": {
         "all": 28,
         "published": 0
       },
       "VHS": {
-        "all": 447,
-        "published": 130
+        "all": 452,
+        "published": 131
+      },
+      "VHS-C": {
+        "all": 1,
+        "published": 0
       }
     },
     "by_stage": {
-      "Captured": 3,
-      "Internet Archive Uploaded": 67,
-      "Labeled": 340,
-      "Metadata Identified": 4,
+      "Captured": 4,
+      "Internet Archive Uploaded": 68,
+      "Labeled": 345,
+      "Metadata Identified": 3,
       "Workflow Completed": 60,
       "YouTube Commercial Segments Edit": 1
     },
     "by_type": {
       "commercial": {
-        "all": 82,
+        "all": 87,
         "published": 58
       },
       "home-video": {
-        "all": 4,
+        "all": 5,
         "published": 0
       },
       "off-air": {
         "all": 389,
-        "published": 72
+        "published": 73
       }
     },
-    "published": 130
+    "published": 131
   },
   "tapes": [
     {
@@ -5697,6 +5701,351 @@
         {
           "file": "rewind-sacramento-multi-detroit-toledo-1998-2002-t0076.mp4",
           "seconds": 22349.85
+        }
+      ]
+    },
+    {
+      "id": "t0077",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Detroit Television — August–September 2001 — WWJ 62 (CBS) / WXYZ 7 (ABC) — Off-Air VHS Recording",
+      "description": "Unedited VHS recording digitized from a home-recorded tape. About 16 minutes near the end of the tape are missing from this capture, as described below.\n\nWWJ 62 (CBS) and WXYZ 7 (ABC), Detroit, Michigan. In tape order, the recordings are from Friday, August 24, 2001; Friday, August 31, 2001; and Monday, September 24, 2001, continuing past midnight into September 25. The dates come from the programs themselves, their promos and news stories, on-screen dates, and published broadcast records.\n\nThe picture and sound are missing from 5:54:01 to 6:09:42, when the passthrough recorder in the capture chain shut off while the tape kept playing. They drop out again from about 6:10:32 to 6:10:52 and from about 6:11:06 to 6:11:23, and messages from the recorder cover part of the picture at times between 6:09:42 and 6:11:29. The picture has heavy static throughout, and color also drops in and out from 3:38:34 to the end.\n\nTape contents:\nWWJ 62 (CBS), Detroit, August 24, 2001: Breaking the News, a two-hour CBS special on the history of television news, joined in progress and running into the end credits. Journalists recall reporting from war zones, asking hard questions, Vietnam, Sarajevo, Iran-Contra, Tiananmen Square, interviews with world leaders, the Gulf War and the moon landing. Those featured include Christiane Amanpour, Jon Alpert, Ed Bradley, Dan Rather, Barbara Walters, Mike Wallace, Sam Donaldson, Ted Koppel, Morley Safer, Bob Simon, Bernard Shaw and Walter Cronkite.\n\nIt is followed by 48 Hours, \"Dad's Double Life,\" an updated repeat hosted by Dan Rather, and the opening of 62 CBS News at 11.\n\nWXYZ 7 (ABC), Detroit, August 31, 2001: 20/20 with Barbara Walters, joined during its first report. Reports cover allegations of student abuse at the Groton School in Massachusetts, radio host Larry Elder and his book The Ten Things You Can't Say in America (John Stossel), and a Men's Health contest on skin aging (Bill Ritter). It runs into the end credits.\n\nWXYZ 7 (ABC), Detroit, September 24, 2001: the fourth quarter of Monday Night Football, with the Green Bay Packers beating the Washington Redskins 37-0 at Lambeau Field, two weeks after the September 11 attacks. Al Michaels, Dan Fouts and Dennis Miller call the game.\n\nIt is followed by Channel 7 Action News at 11, under the title \"America Fights Back,\" with Guy Gordon and Diana Lewis. Stories include the freeze on suspected terrorist assets, a statement from Osama bin Laden, Michigan Air National Guard troops leaving Selfridge, stolen flags in southwest Detroit, discrimination against Arab American air travelers, and waits at the Detroit-Windsor border. Jerry Hodak has the weather. Don Shane has sports, with the Lions' quarterbacks, the Red Wings, the Tigers and Barry Bonds's 67th home run.\n\nABC News Nightline with Ted Koppel follows, on tracing the money behind terrorism, with Jonathan Winer and Michael Bromwich. The last full program is Politically Incorrect with Bill Maher, on racial profiling and free speech after September 11, with Michael Eric Dyson, Holland Taylor, Kerri Houston and Tom Smothers. The capture drops out during a commercial break late in the program. When it returns, there are local spots and the opening minutes of a Mad About You rerun, \"Yoko Said,\" cut off by the end of the tape.\n\nLocal and regional advertisers include Wallside Windows, Art Van, Value City, Gardner-White, Clyde's Carpet, Hanson's, Ram's Horn, The Jewelry Factory in Livonia, D.O.C, Marshall Field's, Metro Detroit Ford Dealers, UAW-Visteon, the City of Detroit Department of Elections, Focus: HOPE and MIChild.\n\nProgram start times:\n0:00:05 WWJ 62, August 24, 2001: Breaking the News (joined in progress), journalists in combat zones\n0:16:05 Breaking the News: asking hard questions\n0:30:48 Breaking the News: Vietnam\n0:46:09 Breaking the News: Sarajevo, Iran-Contra, Tiananmen Square\n0:59:57 Breaking the News: interviewing world leaders\n1:14:13 Breaking the News: the Gulf War\n1:25:27 Breaking the News: covering suffering\n1:37:19 Breaking the News: the space program\n1:43:03 48 Hours, \"Dad's Double Life\"\n2:43:00 62 CBS News at 11 (opening only)\n2:44:31 WXYZ 7, August 31, 2001: 20/20, Groton School (joined in progress)\n3:00:39 20/20: Larry Elder\n3:15:35 20/20: skin aging contest\n3:38:34 WXYZ 7, September 24, 2001: Monday Night Football, Redskins at Packers (joined in the fourth quarter)\n4:18:38 Channel 7 Action News at 11\n4:38:13 Action News: weather\n4:48:40 Action News: sports\n4:53:12 ABC News Nightline\n5:24:48 Politically Incorrect\n5:54:01 Picture and sound missing\n6:09:42 WXYZ 7, September 25, 2001: local spots\n6:10:28 Mad About You, \"Yoko Said\" (with further dropouts)\n6:12:36 End of recording\n\nCommercial breaks, August 24, 2001 (WWJ):\n0:11:49 Nexium, Sears, Glade PlugIns, I Can't Believe It's Not Butter! Sweet Cream & Calcium, ThermaSilk, Office Depot, The Education of Max Bickford promo, City of Detroit Department of Elections, Marshall Field's, 62 CBS News promo, Late Show promo\n0:27:21 Staples, Capital One, Scrubbing Bubbles, Dentyne Ice, Maytag Gemini, Sprint PCS, Burlington Coat Factory, NEC Invitational golf promo, Danny promo\n0:41:22 Sears, Rogaine for Women, Oral-B CrossAction, Duracell, Surpass, Arm & Hammer, The Curse of the Jade Scorpion, 48 Hours promo, The Guardian promo, Wallside Windows, Michigan Department of Career Development, Dodge Caravan, 62 CBS News promo, The Agency promo\n0:56:25 Celebrex, Verizon Wireless, Target, Georgia-Pacific, Vagisil Cleansing Foam, The Amazing Race promo\n1:09:56 Ziploc Easy Zipper, JCPenney, Jell-O, Honey Nut Chex, Bayer, Office Depot, 62 CBS News at 11 promo, D.O.C, Tombstone, 62 CBS News promo, The Guardian promo\n1:22:36 JCPenney, KFC, Advair, Lubriderm Skin Firming Lotion, JCPenney, NFL.com\n1:35:34 60 Minutes promo, The Last Don II promo, Burlington Coat Factory, Maxwell House, Clorox, RadioShack\n1:40:43 48 Hours promo, The Amazing Race promo, Wallside Windows, Art Van, Value City, 62 CBS News promo, Late Show promo\n1:52:09 JCPenney, Duracell, Rogaine, LensCrafters, Colgate Total, Brita, Applebee's, Body Smarts, Big Brother promo, Citizen Baines promo\n2:05:20 OfficeMax, Ragu Express, Minwax, Aleve, Verizon Wireless, Honda, Burlington Coat Factory\n2:14:16 Sears, Red Lobster, The Curse of the Jade Scorpion, Just For Men, 48 Hours promo, CBS Evening News promo, 60 Minutes II promo, Late Show promo, The Late Late Show promo, The Guardian promo, Chrysler and Jeep Superstores, 62 CBS News at 11 promo, Tim Hortons, Value City, SkyTel, 62 CBS News promo\n2:24:29 I Can't Believe It's Not Butter!, ThermaSilk, Flonase, Ensure, Hidden Valley, JCPenney, 60 Minutes promo, The Agency promo, The Education of Max Bickford promo, Metro Detroit Ford Dealers, Marshall Field's, Bob Evans Snackwiches, Crossing Over with John Edward promo\n2:32:38 62 CBS News at 11 promo, Burlington Coat Factory, Sprint PCS, LensCrafters, Listerine, RadioShack\n2:42:21 Late Show promo, 62 CBS News at 11 promo\n\nCommercial breaks, August 31, 2001 (WXYZ):\n2:57:14 JCPenney, Aquafresh, United States Postal Service, South Pacific DVD, Hoover WindTunnel, Sprint, 20/20 promo, Thieves promo\n3:10:43 American Express Travelers Cheques, RadioShack, Dove Nutrium, Burlington Coat Factory, Action News at 11 promo, The Big Ten Ticket promo, Orkin, Value City Furniture, EarthGrains, Doppler 7000 promo, World News Tonight promo, Alias promo\n3:23:43 Thieves promo, Kellogg's Frosted Mini-Wheats, IBM ThinkPad, Tylenol, Sears, Aflac, 20/20 promo, World News Tonight promo, Monday Night Football promo, Once and Again promo, Thomasville, Northwest Airlines\n3:34:27 Action News promo, Federal Citizen Information Center (Pueblo) PSA, Hoover WindTunnel, Abreva, Target\n\nCommercial breaks, September 24, 2001 (WXYZ):\n3:44:07 Dodge Ram, McDonald's, NFL and United Way PSA, Spin City promo\n3:55:55 Sega Sports, Ford Trucks, Philly promo, college football promo\n4:02:06 Ford F-Series Super Duty, Training Day, Olive Garden, Goodyear, Thieves promo\n4:07:49 Subway, The Last Castle, Capital One, Thieves promo\n4:12:58 RadioShack, Taco Bell\n4:16:37 ABC Tuesday premieres promo, Circuit City, Sears Craftsman, Wendy's\n4:29:53 Action News promo, Saab 9-5, T.J. Maxx, General Motors, Ram's Horn\n4:35:56 Iyanla promo, General Motors, UAW-Visteon, Nightline promo, Chrysler minivans\n4:42:15 Action News promo, Corian, Michigan Lottery results, Ford F-Series, Oprah promo\n4:46:05 American Red Cross, Hanson's, Saab 9-5, Arby's\n5:01:07 Chevrolet Silverado, Pfizer, World News Tonight promo, Clyde's Carpet, IHOP\n5:08:33 MasterCard, Mitsubishi Lancer, Prevacid, Politically Incorrect promo, Bally Total Fitness, Gardner-White\n5:17:21 Ford, Lincoln and Mercury Quality Care, ING, Wallside Windows, MSN, WXYZ promo, Focus: HOPE Walk 2001\n5:22:35 ABC News promo, Spin City promo, Corian, Wallside Windows, Clyde's Carpet, Iyanla promo\n5:32:59 One A Day Active, Trojan, Claritin, Don't Say a Word, Philly promo, Loan Giant, America's Best\n5:44:59 Classical Hits, Dharma & Greg promo, The Jewelry Factory, Gardner-White, MIChild\n5:51:26 The Last Castle, Nasonex, Spin City promo, Iyanla promo, WXYZ promo, The Church of Jesus Christ of Latter-day Saints, WXYZ website promo (cut off)\n6:09:42 ASPCA PSA (end only), Focus: HOPE Walk 2001, Action News promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → Panasonic DMR-ES15 (passthrough) → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "WWJ",
+        "WXYZ"
+      ],
+      "network": "CBS, ABC",
+      "market": "Detroit, MI",
+      "market_city": "Detroit",
+      "market_state": "MI",
+      "national": false,
+      "content_date": "August 24, August 31 and September 24, 2001",
+      "content_year": 2001,
+      "content_month": 8,
+      "date_confidence": "confirmed",
+      "duration_minutes": 373,
+      "recording_speed": "EP",
+      "digitized": "2026-12-27",
+      "ia_identifier": "rewind-sacramento-multi-detroit-2001-t0077",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-2001-t0077.mp4",
+          "seconds": 22356.56
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 0,
+          "kind": "show",
+          "text": "Breaking the News (CBS) – Journalists in combat zones"
+        },
+        {
+          "t": 709,
+          "end": 965,
+          "kind": "ads",
+          "text": "Nexium, Sears, Glade PlugIns, I Can't Believe It's Not Butter! Sweet Cream & Calcium, ThermaSilk, Office Depot, The Education of Max Bickford CBS promo, Detroit voters ballot message (City of Detroit Department of Elections), Marshall Field's, 62 CBS News promo, Late Show CBS promo"
+        },
+        {
+          "t": 965,
+          "kind": "show",
+          "text": "Breaking the News – Asking the tough questions"
+        },
+        {
+          "t": 1641,
+          "end": 1848,
+          "kind": "ads",
+          "text": "Staples, Capital One, Scrubbing Bubbles, Dentyne Ice, Maytag Gemini, Sprint PCS, Burlington Coat Factory, World Golf Championships NEC Invitational CBS promo, Danny CBS promo"
+        },
+        {
+          "t": 1848,
+          "kind": "show",
+          "text": "Breaking the News – Vietnam on television"
+        },
+        {
+          "t": 2482,
+          "end": 2769,
+          "kind": "ads",
+          "text": "Sears, Rogaine for Women, Oral-B CrossAction, Duracell, Surpass, Arm & Hammer, The Curse of the Jade Scorpion, 48 Hours CBS promo, The Guardian CBS promo, Wallside Windows, Michigan Department of Career Development, Dodge Grand Caravan, 62 CBS News promo, The Agency CBS promo"
+        },
+        {
+          "t": 2769,
+          "kind": "show",
+          "text": "Breaking the News – The power of television news (Sarajevo, Iran-Contra, Tiananmen)"
+        },
+        {
+          "t": 3385,
+          "end": 3597,
+          "kind": "ads",
+          "text": "Celebrex, Verizon Wireless, Target, Georgia-Pacific, Vagisil Cleansing Foam, The Amazing Race CBS promo"
+        },
+        {
+          "t": 3597,
+          "kind": "show",
+          "text": "Breaking the News – Interviewing world leaders (Castro, Khomeini, Sadat, Mandela)"
+        },
+        {
+          "t": 4196,
+          "end": 4453,
+          "kind": "ads",
+          "text": "Ziploc Easy Zipper, JCPenney, Jell-O, Honey Nut Chex, Bayer, Office Depot, 62 CBS News at 11 promo, D.O.C, Tombstone, 62 CBS News promo, The Guardian CBS promo"
+        },
+        {
+          "t": 4453,
+          "kind": "show",
+          "text": "Breaking the News – Gulf War: trapped in Baghdad"
+        },
+        {
+          "t": 4956,
+          "end": 5127,
+          "kind": "ads",
+          "text": "JCPenney, KFC, Advair, Lubriderm Skin Firming Lotion, NFL.com"
+        },
+        {
+          "t": 5127,
+          "kind": "show",
+          "text": "Breaking the News – Emotions and covering suffering"
+        },
+        {
+          "t": 5734,
+          "end": 5839,
+          "kind": "ads",
+          "text": "60 Minutes CBS promo, The Last Don II CBS promo, Burlington Coat Factory, Maxwell House, Clorox, RadioShack"
+        },
+        {
+          "t": 5839,
+          "kind": "show",
+          "text": "Breaking the News – The space program and the moon landing"
+        },
+        {
+          "t": 6043,
+          "end": 6183,
+          "kind": "ads",
+          "text": "48 Hours CBS promo, The Amazing Race CBS promo, Wallside Windows, Art Van, Value City, CBS 62 News promo, Late Show CBS promo"
+        },
+        {
+          "t": 6183,
+          "kind": "show",
+          "text": "48 Hours – Dad's Double Life (Patrick Welsh / Tim Kingsbury)"
+        },
+        {
+          "t": 6729,
+          "end": 6899,
+          "kind": "ads",
+          "text": "JCPenney, Duracell, Rogaine, LensCrafters, Colgate Total, Brita, Body Smarts, Big Brother CBS promo, Citizen Baines CBS promo"
+        },
+        {
+          "t": 7520,
+          "end": 7699,
+          "kind": "ads",
+          "text": "OfficeMax, Ragu Express, Minwax, Aleve, Verizon Wireless, Honda, Burlington Coat Factory"
+        },
+        {
+          "t": 8056,
+          "end": 8302,
+          "kind": "ads",
+          "text": "Sears, Red Lobster, The Curse of the Jade Scorpion, Just For Men, 48 Hours CBS promo, CBS Evening News promo, 60 Minutes II CBS promo, Late Show with David Letterman CBS promo, The Late Late Show with Craig Kilborn CBS promo, The Guardian CBS promo, Chrysler and Jeep Superstores, 62 CBS News at 11 promo, Tim Hortons, Value City, SkyTel, 62 CBS News promo"
+        },
+        {
+          "t": 8313,
+          "kind": "show",
+          "text": "48 Hours – Dad's Double Life: Galveston turns"
+        },
+        {
+          "t": 8669,
+          "end": 8896,
+          "kind": "ads",
+          "text": "I Can't Believe It's Not Butter!, ThermaSilk, Flonase, Ensure, Hidden Valley, JCPenney, 60 Minutes CBS promo, The Agency CBS promo, The Education of Max Bickford CBS promo, Ford, Marshall Field's, Bob Evans Snackwiches, Crossing Over with John Edward 62 CBS promo"
+        },
+        {
+          "t": 8896,
+          "kind": "show",
+          "text": "48 Hours – Dad's Double Life: sentencing and Welsh interview"
+        },
+        {
+          "t": 9158,
+          "end": 9295,
+          "kind": "ads",
+          "text": "62 CBS News at 11 promo, Burlington Coat Factory, Sprint PCS, LensCrafters, Listerine, RadioShack"
+        },
+        {
+          "t": 9741,
+          "end": 9783,
+          "kind": "ads",
+          "text": "Late Show with David Letterman CBS promo, 62 CBS News at 11 promo"
+        },
+        {
+          "t": 9758,
+          "kind": "show",
+          "text": "62 CBS News at 11"
+        },
+        {
+          "t": 9871,
+          "kind": "show",
+          "text": "20/20 – Groton School molestation allegations (Zeke Hawkins)"
+        },
+        {
+          "t": 10634,
+          "end": 10839,
+          "kind": "ads",
+          "text": "JCPenney, Aquafresh, U.S. Postal Service, South Pacific DVD, Hoover WindTunnel, Sprint, 20/20 ABC promo, Thieves ABC promo"
+        },
+        {
+          "t": 10839,
+          "kind": "show",
+          "text": "20/20 – Larry Elder, 10 Things You Can't Say in America"
+        },
+        {
+          "t": 11443,
+          "end": 11735,
+          "kind": "ads",
+          "text": "American Express Travelers Cheques, RadioShack, Dove Nutrium, Burlington Coat Factory, Action News at 11 promo, The Big Ten Ticket promo, Orkin, Value City Furniture, EarthGrains, Doppler 7000 Action News promo, World News Tonight with Peter Jennings ABC promo, Alias ABC promo"
+        },
+        {
+          "t": 11735,
+          "kind": "show",
+          "text": "20/20 – Skin aging contest with Men's Health"
+        },
+        {
+          "t": 12223,
+          "end": 12477,
+          "kind": "ads",
+          "text": "Thieves ABC promo, Kellogg's Frosted Mini-Wheats, IBM ThinkPad, Tylenol, Sears, Aflac, 20/20 ABC promo, World News Tonight ABC promo, Monday Night Football ABC promo, Once and Again ABC promo, Thomasville, Northwest Airlines"
+        },
+        {
+          "t": 12867,
+          "end": 12945,
+          "kind": "ads",
+          "text": "Action News promo, Federal Citizen Information Center Pueblo, Hoover WindTunnel, Abreva"
+        },
+        {
+          "t": 13114,
+          "kind": "show",
+          "text": "Monday Night Football – Washington Redskins at Green Bay Packers, 4th quarter"
+        },
+        {
+          "t": 13447,
+          "end": 13553,
+          "kind": "ads",
+          "text": "Dodge Ram, McDonald's, NFL United Way, Spin City ABC promo"
+        },
+        {
+          "t": 14155,
+          "end": 14253,
+          "kind": "ads",
+          "text": "Sega Sports, Ford Trucks, Philly ABC promo"
+        },
+        {
+          "t": 14526,
+          "end": 14632,
+          "kind": "ads",
+          "text": "Ford F-Series Super Duty, Training Day, Olive Garden, Goodyear"
+        },
+        {
+          "t": 14869,
+          "end": 14971,
+          "kind": "ads",
+          "text": "Subway, The Last Castle, Capital One Platinum Card, ABC Thieves promo"
+        },
+        {
+          "t": 15178,
+          "end": 15241,
+          "kind": "ads",
+          "text": "RadioShack, Taco Bell"
+        },
+        {
+          "t": 15397,
+          "end": 15518,
+          "kind": "ads",
+          "text": "ABC Tuesday premieres promo, Circuit City, Sears Craftsman, Wendy's"
+        },
+        {
+          "t": 15518,
+          "kind": "show",
+          "text": "Channel 7 Action News at 11 – America Fights Back"
+        },
+        {
+          "t": 16193,
+          "end": 16325,
+          "kind": "ads",
+          "text": "Action News promo, Saab 9-5, T.J. Maxx, GM, Ram's Horn"
+        },
+        {
+          "t": 16556,
+          "end": 16670,
+          "kind": "ads",
+          "text": "WXYZ promo (Iyanla), GM, UAW-Visteon, Nightline ABC promo, Chrysler minivans"
+        },
+        {
+          "t": 16935,
+          "end": 17047,
+          "kind": "ads",
+          "text": "Action News promo, Corian, Ford F-Series, WXYZ promo (Oprah)"
+        },
+        {
+          "t": 17165,
+          "end": 17266,
+          "kind": "ads",
+          "text": "American Red Cross, Hanson's, Saab 9-5, Arby's"
+        },
+        {
+          "t": 17592,
+          "kind": "show",
+          "text": "Nightline – Following the money: terrorist finances"
+        },
+        {
+          "t": 18067,
+          "end": 18204,
+          "kind": "ads",
+          "text": "Chevy Silverado, Pfizer, World News Tonight ABC promo, Clyde's Carpet, IHOP"
+        },
+        {
+          "t": 18513,
+          "end": 18680,
+          "kind": "ads",
+          "text": "MasterCard, Prevacid, Politically Incorrect ABC promo, Bally Total Fitness, Gardner White"
+        },
+        {
+          "t": 19041,
+          "end": 19199,
+          "kind": "ads",
+          "text": "Ford Lincoln Mercury Quality Care, ING, Wallside Windows, MSN, WXYZ promo, Focus: HOPE"
+        },
+        {
+          "t": 19355,
+          "end": 19488,
+          "kind": "ads",
+          "text": "ABC News promo, Spin City ABC promo, Corian, Wallside Windows, Clyde's Carpet, Iyanla WXYZ promo, ABC promo"
+        },
+        {
+          "t": 19488,
+          "kind": "show",
+          "text": "Politically Incorrect – Racial profiling panel"
+        },
+        {
+          "t": 19979,
+          "end": 20158,
+          "kind": "ads",
+          "text": "One A Day Active, Trojan, Claritin, Don't Say a Word, Philly ABC promo, Loan Giant, America's Best"
+        },
+        {
+          "t": 20699,
+          "end": 20893,
+          "kind": "ads",
+          "text": "Classical Hits, Dharma & Greg ABC promo, The Jewelry Factory, Gardner-White Furniture, MIChild"
+        },
+        {
+          "t": 21086,
+          "end": 21237,
+          "kind": "ads",
+          "text": "The Last Castle, Nasonex, Spin City ABC promo, Iyanla WXYZ promo, WXYZ promo, The Church of Jesus Christ of Latter-day Saints, EZNow.com"
+        },
+        {
+          "t": 22181,
+          "end": 22233,
+          "kind": "ads",
+          "text": "Focus: HOPE Walk 2001, Channel 7 Action News promo"
         }
       ]
     },
