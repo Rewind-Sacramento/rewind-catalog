@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "totals": {
-    "all": 481,
+    "all": 484,
     "by_format": {
       "Betamax": {
         "all": 28,
         "published": 0
       },
       "VHS": {
-        "all": 452,
+        "all": 455,
         "published": 131
       },
       "VHS-C": {
@@ -19,14 +19,14 @@
     "by_stage": {
       "Captured": 4,
       "Internet Archive Uploaded": 68,
-      "Labeled": 345,
+      "Labeled": 348,
       "Metadata Identified": 3,
       "Workflow Completed": 60,
       "YouTube Commercial Segments Edit": 1
     },
     "by_type": {
       "commercial": {
-        "all": 87,
+        "all": 90,
         "published": 58
       },
       "home-video": {
