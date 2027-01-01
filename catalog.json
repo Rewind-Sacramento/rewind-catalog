@@ -17,10 +17,10 @@
       }
     },
     "by_stage": {
-      "Captured": 4,
+      "Captured": 5,
       "Internet Archive Uploaded": 68,
-      "Labeled": 348,
-      "Metadata Identified": 3,
+      "Labeled": 346,
+      "Metadata Identified": 4,
       "Workflow Completed": 60,
       "YouTube Commercial Segments Edit": 1
     },
@@ -1624,6 +1624,124 @@
           "file": "rewind-sacramento-bob-hope-laughing-with-the-presidents-1997-c0063.mp4",
           "seconds": 2853.69
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 27,
+          "kind": "show",
+          "text": "Copyright warning"
+        },
+        {
+          "t": 40,
+          "kind": "show",
+          "text": "Guthy-Renker Video logo"
+        },
+        {
+          "t": 54,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Program opening"
+        },
+        {
+          "t": 170,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Title and guest introductions"
+        },
+        {
+          "t": 655,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Presidents and golf"
+        },
+        {
+          "t": 857,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Ronald Reagan's surprise visit to Pope Air Force Base"
+        },
+        {
+          "t": 937,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Franklin D. Roosevelt"
+        },
+        {
+          "t": 1025,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Harry S. Truman"
+        },
+        {
+          "t": 1116,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Dwight D. Eisenhower"
+        },
+        {
+          "t": 1186,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – John F. Kennedy"
+        },
+        {
+          "t": 1295,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Lyndon B. Johnson"
+        },
+        {
+          "t": 1410,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Richard Nixon"
+        },
+        {
+          "t": 1542,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Staying at the White House"
+        },
+        {
+          "t": 1759,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Gerald Ford"
+        },
+        {
+          "t": 1857,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Jimmy Carter"
+        },
+        {
+          "t": 1997,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Ronald Reagan"
+        },
+        {
+          "t": 2105,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – George Bush"
+        },
+        {
+          "t": 2199,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Bill Clinton"
+        },
+        {
+          "t": 2286,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Bob Hope for president"
+        },
+        {
+          "t": 2503,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Tributes"
+        },
+        {
+          "t": 2707,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – Closing with Hope and Danza"
+        },
+        {
+          "t": 2769,
+          "kind": "show",
+          "text": "Bob Hope: Laughing with the Presidents – End credits, with a Barbara Bush outtake"
+        },
+        {
+          "t": 2821,
+          "kind": "show",
+          "text": "Black screen to end of tape"
+        }
       ]
     },
     {
@@ -1652,6 +1770,84 @@
           "file": "rewind-sacramento-we-bring-a-quilt-1988-c0064.mp4",
           "seconds": 1759.96
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 13,
+          "kind": "show",
+          "text": "We Bring A Quilt – Opening interviews"
+        },
+        {
+          "t": 114,
+          "kind": "show",
+          "text": "We Bring A Quilt – Cleve Jones speaking at the candlelight march"
+        },
+        {
+          "t": 147,
+          "kind": "show",
+          "text": "We Bring A Quilt – Title"
+        },
+        {
+          "t": 152,
+          "kind": "show",
+          "text": "We Bring A Quilt – Friday, October 7: volunteer training"
+        },
+        {
+          "t": 288,
+          "kind": "show",
+          "text": "We Bring A Quilt – Patty Larkin, \"Thread of Life,\" with the Quilt being prepared"
+        },
+        {
+          "t": 439,
+          "kind": "show",
+          "text": "We Bring A Quilt – Interviews about the panels"
+        },
+        {
+          "t": 556,
+          "kind": "show",
+          "text": "We Bring A Quilt – David Lemos and a scene from his play"
+        },
+        {
+          "t": 635,
+          "kind": "show",
+          "text": "We Bring A Quilt – Saturday, October 8: unfolding the Quilt and reading of names"
+        },
+        {
+          "t": 855,
+          "kind": "show",
+          "text": "We Bring A Quilt – Brian Hurley, \"Names and Faces-The Quilt\""
+        },
+        {
+          "t": 953,
+          "kind": "show",
+          "text": "We Bring A Quilt – Interviews and further reading of names"
+        },
+        {
+          "t": 1228,
+          "kind": "show",
+          "text": "We Bring A Quilt – Candlelight march"
+        },
+        {
+          "t": 1325,
+          "kind": "show",
+          "text": "We Bring A Quilt – Cleve Jones speaks at the march"
+        },
+        {
+          "t": 1389,
+          "kind": "show",
+          "text": "We Bring A Quilt – Sunday, October 9: visitors and families"
+        },
+        {
+          "t": 1547,
+          "kind": "show",
+          "text": "We Bring A Quilt – Closing song and credits"
+        },
+        {
+          "t": 1680,
+          "kind": "show",
+          "text": "Black screen to end of tape"
+        }
       ]
     },
     {
@@ -1679,6 +1875,204 @@
         {
           "file": "rewind-sacramento-discovering-london-1988-c0065.mp4",
           "seconds": 3468.87
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 28,
+          "kind": "show",
+          "text": "Discovering London – Title and introduction"
+        },
+        {
+          "t": 98,
+          "kind": "show",
+          "text": "Discovering London – Piccadilly Circus, Regent Street, Soho and Leicester Square"
+        },
+        {
+          "t": 226,
+          "kind": "show",
+          "text": "Discovering London – Haymarket, Pall Mall and Trafalgar Square"
+        },
+        {
+          "t": 429,
+          "kind": "show",
+          "text": "Discovering London – Admiralty Arch, The Mall and St. James's Palace"
+        },
+        {
+          "t": 524,
+          "kind": "show",
+          "text": "Discovering London – Buckingham Palace and the Changing of the Guard"
+        },
+        {
+          "t": 652,
+          "kind": "show",
+          "text": "Discovering London – Green Park and St. James's Park"
+        },
+        {
+          "t": 687,
+          "kind": "show",
+          "text": "Discovering London – Westminster Abbey"
+        },
+        {
+          "t": 836,
+          "kind": "show",
+          "text": "Discovering London – Jewel Tower, Houses of Parliament and Westminster Hall"
+        },
+        {
+          "t": 951,
+          "kind": "show",
+          "text": "Discovering London – Tate Gallery"
+        },
+        {
+          "t": 990,
+          "kind": "show",
+          "text": "Discovering London – Whitehall and the Cabinet War Rooms"
+        },
+        {
+          "t": 1072,
+          "kind": "show",
+          "text": "Discovering London – Piccadilly, Royal Academy and Burlington Arcade"
+        },
+        {
+          "t": 1154,
+          "kind": "show",
+          "text": "Discovering London – Hyde Park, Kensington Gardens and Kensington Palace"
+        },
+        {
+          "t": 1261,
+          "kind": "show",
+          "text": "Discovering London – Kensington Market and Portobello Road"
+        },
+        {
+          "t": 1320,
+          "kind": "show",
+          "text": "Discovering London – South Kensington museums"
+        },
+        {
+          "t": 1412,
+          "kind": "show",
+          "text": "Discovering London – Knightsbridge and Chelsea"
+        },
+        {
+          "t": 1452,
+          "kind": "show",
+          "text": "Discovering London – Covent Garden"
+        },
+        {
+          "t": 1532,
+          "kind": "show",
+          "text": "Discovering London – British Museum, Oxford Street and the Wallace Collection"
+        },
+        {
+          "t": 1602,
+          "kind": "show",
+          "text": "Discovering London – Madame Tussauds and the London Planetarium"
+        },
+        {
+          "t": 1638,
+          "kind": "show",
+          "text": "Discovering London – Regent's Park and London Zoo"
+        },
+        {
+          "t": 1780,
+          "kind": "show",
+          "text": "Discovering London – Hampstead Heath, Kenwood House and Hampstead Village"
+        },
+        {
+          "t": 1850,
+          "kind": "show",
+          "text": "Discovering London – \"Around the City\": Bank of England, Mansion House and Stock Exchange"
+        },
+        {
+          "t": 2009,
+          "kind": "show",
+          "text": "Discovering London – Lloyd's of London and the Monument"
+        },
+        {
+          "t": 2134,
+          "kind": "show",
+          "text": "Discovering London – Tower of London"
+        },
+        {
+          "t": 2184,
+          "kind": "show",
+          "text": "Discovering London – Tower Bridge and St. Katharine Docks"
+        },
+        {
+          "t": 2335,
+          "kind": "show",
+          "text": "Discovering London – City wall, Temple of Mithras and St. Paul's Cathedral"
+        },
+        {
+          "t": 2398,
+          "kind": "show",
+          "text": "Discovering London – Guildhall, Museum of London and the Barbican"
+        },
+        {
+          "t": 2498,
+          "kind": "show",
+          "text": "Discovering London – Smithfield and St. Bartholomew the Great"
+        },
+        {
+          "t": 2565,
+          "kind": "show",
+          "text": "Discovering London – Old Bailey and the Temple"
+        },
+        {
+          "t": 2659,
+          "kind": "show",
+          "text": "Discovering London – Lincoln's Inn Fields and Sir John Soane's Museum"
+        },
+        {
+          "t": 2698,
+          "kind": "show",
+          "text": "Discovering London – \"Along the River\": the Thames and its piers"
+        },
+        {
+          "t": 2767,
+          "kind": "show",
+          "text": "Discovering London – Greenwich and the Thames Barrier"
+        },
+        {
+          "t": 2856,
+          "kind": "show",
+          "text": "Discovering London – Kew Gardens"
+        },
+        {
+          "t": 2900,
+          "kind": "show",
+          "text": "Discovering London – South Bank"
+        },
+        {
+          "t": 2976,
+          "kind": "show",
+          "text": "Discovering London – Bankside"
+        },
+        {
+          "t": 3078,
+          "kind": "show",
+          "text": "Discovering London – Southwark Cathedral and the George Inn"
+        },
+        {
+          "t": 3190,
+          "kind": "show",
+          "text": "Discovering London – London Bridge, Hay's Galleria, London Dungeon and HMS Belfast"
+        },
+        {
+          "t": 3291,
+          "kind": "show",
+          "text": "Discovering London – Riverside pubs"
+        },
+        {
+          "t": 3388,
+          "kind": "show",
+          "text": "Discovering London – Closing views and credits"
+        },
+        {
+          "t": 3452,
+          "kind": "show",
+          "text": "Discovering London – Copyright card"
         }
       ]
     },
@@ -2476,8 +2870,12 @@
       "ia_identifier": "rewind-sacramento-multi-sacramento-2003-t0023",
       "youtube": [
         {
+          "url": "https://youtu.be/EOyJL537bic",
+          "label": "2003 — Sacramento, CA — Full Off-Air VHS Rip"
+        },
+        {
           "url": "https://youtu.be/ljQwSxp6g2I",
-          "label": ""
+          "label": "November 2003 — KCRA 3 (NBC Sacramento, CA) Commercial Breaks & Local News Clips"
         }
       ],
       "video": [
@@ -4107,7 +4505,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — January–November 2003 — KXTV 10 (ABC) / KCRA 3 (NBC) / KOVR 13 (CBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKXTV 10 (ABC), KCRA 3 (NBC) and KOVR 13 (CBS), Sacramento, California. Recorded January 11 through November 20, 2003. The tape was recorded over several times, and the surviving recordings appear in reverse chronological order; they are dated by program air dates. A three-second unidentified fragment opens the tape, and an undated fragment of an earlier recording closes it.\n\nTape contents:\nKXTV 10 (ABC), November 20, 2003: ABC News Nightline and the opening portion of Jimmy Kimmel Live!, with KXTV News 10 promos and commercial breaks including Folsom Premium Outlets, Senator Super Stores, Eskaton Village Roseville, Arezzo Lighting, Naturwood Home Furnishings, Carl's Jr., Sizzler, Cadillac, Honda, Nokia, CarMax and a promo for the film Bad Santa.\n\nKXTV 10 (ABC), January 15–16, 2003: the second half of ABC News Nightline and Nightline UpClose, with KXTV News 10 promos including Coats for Kids, and commercial breaks including Monster Jam at ARCO Arena, Southwest Airlines fares from Sacramento, Mail Boxes Etc., Vioxx, Staples, DirecTV, Maaco, AT&T Wireless and Cingular Wireless.\n\nKCRA 3 (NBC), January 12, 2003: the closing portion of Boomtown (\"Sinaloa Cowboys\"), with KCRA 3 branding, NBC promos including Meet My Folks, and a promo for the 60th Golden Globe Awards, ending as a late local news tease begins.\n\nKOVR 13 (CBS), then KXTV 10 (ABC), January 11, 2003, recorded in one session with a channel change at 6:30 PM: the 2002–03 AFC Divisional Playoff, Pittsburgh Steelers at Tennessee Titans, joined at the end of the second quarter and running through the overtime finish (34–31), with the halftime show, a Punt, Pass & Kick national champions presentation and the postgame show; the KOVR 13 evening newscast; then on KXTV, ABC World News Tonight Saturday, a weekend Jeopardy! and the opening minutes of Wheel of Fortune. Commercial breaks include ATM Mortgage, Stones in His Pockets at the Sacramento Community Center Theater, the McClellan Business Park RV liquidation sale (Village RV), Future Ford of Roseville, Cal Worthington's Folsom Imports, Elk Grove Auto Mall, Les Schwab (Sacramento Autorama), Eskaton Village Roseville, Reno Hilton, Longs Drugs, Miller Lite, Dodge Ram, Circuit City, Nextel, Subway, Coors, PlayStation 2, EXPO Design Center, SBC, Best Buy, Hometown Buffet, Gateway and Disney Cruise Line, plus KXTV News 10 station IDs and promos including Big Brothers Big Sisters.\n\nUndated, station unknown: a fragment of a holiday special featuring Andy Williams (cut off).\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKXTV 10 (ABC), KCRA 3 (NBC) and KOVR 13 (CBS), Sacramento, California. Recorded January 11 through November 20, 2003. The tape was recorded over several times, and the surviving recordings appear in reverse chronological order; they are dated by program air dates. A three-second unidentified fragment opens the tape, and an undated fragment of an earlier recording closes it.\n\nTape contents:\nKXTV 10 (ABC), November 20, 2003: ABC News Nightline with Ted Koppel, on the bombings of the British consulate and a bank in Istanbul, the protests during President Bush's state visit to London and the war on terrorism, with guests Richard Clarke and Toby Dodge; and the opening portion of Jimmy Kimmel Live!, with a monologue on Michael Jackson's arrest and co-host Jon Favreau in Las Vegas, with KXTV News 10 promos and commercial breaks including Folsom Premium Outlets, Senator Super Stores, Eskaton Village Roseville, Arezzo Lighting, Naturwood Home Furnishings, Carl's Jr., Sizzler, Cadillac, Honda, Nokia, CarMax and a promo for the film Bad Santa.\n\nKXTV 10 (ABC), January 15–16, 2003: the second half of ABC News Nightline with Chris Bury, on President Bush's opposition to the University of Michigan's affirmative action policies, with David Frum, Robert George and Christopher Edley; and Nightline UpClose with Gloria Steinem, with KXTV News 10 promos including Coats for Kids, and commercial breaks including Monster Jam at ARCO Arena, Southwest Airlines fares from Sacramento, Mail Boxes Etc., Vioxx, Staples, DirecTV, Maaco, AT&T Wireless and Cingular Wireless.\n\nKCRA 3 (NBC), January 12, 2003: the closing portion of Boomtown (\"Sinaloa Cowboys\"), with KCRA 3 branding, NBC promos including Meet My Folks, and a promo for the 60th Golden Globe Awards, ending as a late local news tease begins.\n\nKOVR 13 (CBS), then KXTV 10 (ABC), January 11, 2003, recorded in one session with a channel change at 6:30 PM: the 2002–03 AFC Divisional Playoff, Pittsburgh Steelers at Tennessee Titans, joined at the end of the second quarter and running through the overtime finish (34–31), with the halftime show, a Punt, Pass & Kick national champions presentation and the postgame show; the KOVR 13 News at 6, with the search for Laci Peterson at the Berkeley Marina, where an object spotted by sonar turned out to be an anchor, and a special assignment on Area 51; then on KXTV, ABC World News Tonight Saturday with Elizabeth Vargas, on Illinois Governor George Ryan's commutation of every death sentence in the state, the North Korea nuclear dispute, troops leaving for the Persian Gulf, California's budget deficit, the funeral of Mamie Till-Mobley and the recovery of stolen Beatles tapes; a weekend Jeopardy! and the opening minutes of Wheel of Fortune. Commercial breaks include ATM Mortgage, Stones in His Pockets at the Sacramento Community Center Theater, the McClellan Business Park RV liquidation sale (Village RV), Future Ford of Roseville, Cal Worthington's Folsom Imports, Elk Grove Auto Mall, Les Schwab (Sacramento Autorama), Eskaton Village Roseville, Reno Hilton, Longs Drugs, Miller Lite, Dodge Ram, Circuit City, Nextel, Subway, Coors, PlayStation 2, EXPO Design Center, SBC, Best Buy, Hometown Buffet, Gateway and Disney Cruise Line, plus KXTV News 10 station IDs and promos including Big Brothers Big Sisters.\n\nUndated, station unknown: a fragment of a holiday special featuring Andy Williams (cut off).\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KXTV",
         "KCRA",
@@ -4139,7 +4537,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — January 18–20, 2004 — KXTV 10 (ABC) / KOVR 13 (CBS) / KTXL 40 (FOX) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKXTV 10 (ABC), KOVR 13 (CBS) and KTXL FOX 40 (FOX), Sacramento, California. Recorded January 18 through January 20, 2004. The tape was recorded over several times, and the surviving recordings appear in reverse chronological order; they are dated by program air dates.\n\nTape contents:\nKXTV 10 (ABC), January 20, 2004: KXTV News 10 at 11, cut off before the end of the newscast.\n\nKXTV 10 (ABC), January 19, 2004: a partial broadcast of ABC News Nightline, with a KXTV news ticker and a commercial break.\n\nKOVR 13 (CBS), then KTXL FOX 40 (FOX), January 18, 2004, recorded in one session with a channel change: the NFL on CBS broadcast of the 2003–04 AFC Championship Game, Indianapolis Colts at New England Patriots, joined in the second quarter and running through the Patriots' 24–14 win (part of the second half was not recorded), with the halftime show, KOVR 13 and KOVR-DT station IDs and promos for Super Bowl XXXVIII; then on KTXL FOX 40, the NFC Championship Game, Carolina Panthers at Philadelphia Eagles, from kickoff into the fourth quarter, where the tape ends, with the halftime show, a FOX 40 local news update and KTXL-TV / KTXL-DT station IDs.\n\nCommercial breaks include Sleep Train Mattress Centers, the Northern California Home & Landscape Expo at Cal Expo, Tuff Shed, John Ascuaga's Nugget, Cache Creek Casino Resort, David Allen & Associates, O1 Communications, KOVR digital channel 13.1 HDTV with The Home Theater Company, Les Schwab (Sacramento Autorama), Elk Grove Auto Mall, McDonald's, Toyota Sequoia, Jackson Rancheria Casino, Hummer of Sacramento, Apple iPod and iTunes, SBC Yahoo! DSL, Cingular Wireless, Circuit City, Wachovia Securities, Saturn VUE, Computer Associates, HP, IBM, Nextel, and promos for the films The Big Bounce, 50 First Dates, Along Came Polly and Barbershop 2: Back in Business.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKXTV 10 (ABC), KOVR 13 (CBS) and KTXL FOX 40 (FOX), Sacramento, California. Recorded January 18 through January 20, 2004. The tape was recorded over several times, and the surviving recordings appear in reverse chronological order; they are dated by program air dates.\n\nTape contents:\nKXTV 10 (ABC), January 20, 2004: KXTV News 10 at 11, with Dale Schornack, meteorologist Elissa Lynn and sportscaster Will Selva, cut off before the end of the newscast. Stories include President Bush's State of the Union address, the Democratic candidates after the Iowa caucuses, a vote to reorganize the Grant school district, state hearings on corruption in the prison system, the move of Scott Peterson's murder trial to San Mateo County, with a live report from Redwood City, Governor Schwarzenegger's Proposition 57 campaign, disability access lawsuits, the Kings' overtime loss to Portland, and Sho Yano, a 13-year-old student at the University of Chicago.\n\nKXTV 10 (ABC), January 19, 2004: a partial broadcast of ABC News Nightline on the results of the Iowa caucuses, covering John Kerry, John Edwards and Howard Dean, with a KXTV news ticker and a commercial break.\n\nKOVR 13 (CBS), then KTXL FOX 40 (FOX), January 18, 2004, recorded in one session with a channel change: the NFL on CBS broadcast of the 2003–04 AFC Championship Game, Indianapolis Colts at New England Patriots, joined in the second quarter and running through the Patriots' 24–14 win (part of the second half was not recorded), with the halftime show, KOVR 13 and KOVR-DT station IDs and promos for Super Bowl XXXVIII; then on KTXL FOX 40, the NFC Championship Game, Carolina Panthers at Philadelphia Eagles, from kickoff into the fourth quarter, where the tape ends, with the halftime show, a FOX 40 local news update and KTXL-TV / KTXL-DT station IDs.\n\nCommercial breaks include Sleep Train Mattress Centers, the Northern California Home & Landscape Expo at Cal Expo, Tuff Shed, John Ascuaga's Nugget, Cache Creek Casino Resort, David Allen & Associates, O1 Communications, KOVR digital channel 13.1 HDTV with The Home Theater Company, Les Schwab (Sacramento Autorama), Elk Grove Auto Mall, McDonald's, Toyota Sequoia, Jackson Rancheria Casino, Hummer of Sacramento, Apple iPod and iTunes, SBC Yahoo! DSL, Cingular Wireless, Circuit City, Wachovia Securities, Saturn VUE, Computer Associates, HP, IBM, Nextel, and promos for the films The Big Bounce, 50 First Dates, Along Came Polly and Barbershop 2: Back in Business.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KXTV",
         "KOVR",
@@ -4209,7 +4607,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — December 2002 — KXTV 10 (ABC) / KVIE 6 (PBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKXTV 10 (ABC) and KVIE 6 (PBS), Sacramento, California. Recorded December 2002. The main recording is from KXTV on Christmas night, December 25, 2002, continuing past midnight into December 26, dated by the night's events and programming. It ends partway through the tape, uncovering an earlier KVIE recording from mid-December 2002, dated by a broadcast of the December 12, 2002 episode of Charlie Rose.\n\nTape contents:\nKXTV 10 (ABC), December 25–26, 2002: the final portion of the 1997 film Buddy, followed by News10 at 11:00, ABC News Nightline, Nightline UpClose, an overnight encore of News10 at 11:00, overnight paid programming and the opening of a holiday episode of Martha Stewart Living. Commercial breaks include Les Schwab Tires, Bank of Lodi, Roseville Auto Mall, Folsom Auto Mall, Northern California Buick and GMC dealers, Breuners Furniture, Sleep Train, Village RV, Lexus of Sacramento, Starry Night Pro (tagging Fry's Electronics), Good Guys, Sears, Orchard Supply Hardware, Long John Silver's, Ross Dress for Less, Saturn, Pontiac, Oldsmobile, Auburn Honda, Capitol Yamaha (IFMA Freestyle Motocross at ARCO Arena), RoomSource Furniture, and California's Flex Your Power campaign. Also News10 Coats for Kids, Cal Expo Holiday of Lights and NEWS10 Connects community PSAs; ABC promos for Celebrity Mole Hawaii, Dragnet, Dick Clark's New Year's Rockin' Eve 2003, Miracles, the first season of The Bachelorette, the upcoming Jimmy Kimmel Live and Super Bowl XXXVII; and full infomercials for Specialty Merchandise Corporation (SMC) and Guthy-Renker's Principal Secret.\n\nKVIE 6 (PBS), December 2002: the conclusion of Frontline: \"Medicating Kids\" with a Frontline 20th anniversary bumper, a KVIE year-end fundraising appeal featuring its regional programs (Central Valley Chronicles, California Connected, California Heartland), KVIE promos including Yanni Live at Royal Albert Hall, Nature and NewsHour with Jim Lehrer, and the Friday primetime lineup, followed by the December 12, 2002 episode of Charlie Rose (a discussion of Senator Trent Lott's remarks with David Brooks, then an interview with director Baz Luhrmann on his Broadway production of La Bohème), which cuts off mid-interview.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKXTV 10 (ABC) and KVIE 6 (PBS), Sacramento, California. Recorded December 2002. The main recording is from KXTV on Christmas night, December 25, 2002, continuing past midnight into December 26, dated by the night's events and programming. It ends partway through the tape, uncovering an earlier KVIE recording from mid-December 2002, dated by a broadcast of the December 12, 2002 episode of Charlie Rose.\n\nTape contents:\nKXTV 10 (ABC), December 25–26, 2002: the final portion of the 1997 film Buddy, followed by News10 at 11:00 with Dale Schornack, Cristina Mendonsa and Elissa Lynn; ABC News Nightline with Chris Bury, on the history of Irving Berlin's \"White Christmas\"; Nightline UpClose, with Ted Koppel's interview of Archbishop Desmond Tutu; an overnight encore of News10 at 11:00; overnight paid programming; and the opening of a holiday episode of Martha Stewart Living. The newscast leads with the disappearance of Laci Peterson in Modesto the day before. It also covers an arrest in the killing of two brothers in Modesto, fires in downtown Davis, in Palo Alto and at a Sacramento elementary school, a Northeast snowstorm, FAO Schwarz store closings, weapons inspections in Iraq, mail delivery on Christmas Day, and the Sacramento Kings' 105–99 win over the Lakers, with live reports from Los Angeles. Commercial breaks include Les Schwab Tires, Bank of Lodi, Roseville Auto Mall, Folsom Auto Mall, Northern California Buick and GMC dealers, Breuners Furniture, Sleep Train, Village RV, Lexus of Sacramento, Starry Night Pro (tagging Fry's Electronics), Good Guys, Sears, Orchard Supply Hardware, Long John Silver's, Ross Dress for Less, Saturn, Pontiac, Oldsmobile, Auburn Honda, Capitol Yamaha (IFMA Freestyle Motocross at ARCO Arena), RoomSource Furniture, and California's Flex Your Power campaign. Also News10 Coats for Kids, Cal Expo Holiday of Lights and NEWS10 Connects community PSAs; ABC promos for Celebrity Mole Hawaii, Dragnet, Dick Clark's New Year's Rockin' Eve 2003, Miracles, the first season of The Bachelorette, the upcoming Jimmy Kimmel Live and Super Bowl XXXVII; and full infomercials for Specialty Merchandise Corporation (SMC) and Guthy-Renker's Principal Secret.\n\nKVIE 6 (PBS), December 2002: the conclusion of Frontline: \"Medicating Kids\" with a Frontline 20th anniversary bumper, a KVIE year-end fundraising appeal featuring its regional programs (Central Valley Chronicles, California Connected, California Heartland), KVIE promos including Yanni Live at Royal Albert Hall, Nature and NewsHour with Jim Lehrer, and the Friday primetime lineup, followed by the December 12, 2002 episode of Charlie Rose (a discussion of Senator Trent Lott's remarks with David Brooks, then an interview with director Baz Luhrmann on his Broadway production of La Bohème), which cuts off mid-interview.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KXTV",
         "KVIE"
@@ -4281,7 +4679,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — December 2002 — KVIE 6 (PBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE Channel 6 (PBS), Sacramento, California. Recorded December 27–28, 2002. The tape opens with Friday evening public affairs programming from December 27 and continues with KVIE's Saturday home-improvement and lifestyle programming. The Friday date comes from on-air references to the following week's broadcasts, and the Saturday dates come from KVIE's own promos. The final portion of the tape, which repeats part of the Saturday home-improvement block before moving on to cooking programs, is dated by its promos to the same Saturday, probably December 28. The recorder's handwritten index card, kept with the tape, notes the Saturday morning recording and the move from Wall Street Week to the home shows.\n\nTape contents:\nFriday, December 27, 2002: the closing portion of Wall Street Week with Fortune, followed by Washington Week (year-end edition), with KVIE local underwriting for U.S. Bancorp Piper Jaffray and ABC Auto Glass.\n\nSaturday, December 28, 2002: Hometime (deck and patio renovation, part 2, with Dean Johnson and Robin Hartl); The New Yankee Workshop (\"Canopy Bed,\" with Norm Abram, including a visit to Leonard's Antiques in Seekonk, Massachusetts); This Old House (Winchester, Massachusetts project, including a tree relocation, a home theater, a rainwater collection system and a custom copper weather vane); Ask This Old House (building sawhorses, installing a frost-proof sillcock, \"What Is It?\" and wet leaf cleanup and composting); MotorWeek (2003 Volvo XC90 and 2002 Mini Cooper S road tests, Goss's Garage, an Auction Block segment on a 1987 Ferrari 328 GTB, a 2002 Acura RSX Type-S long-term update and Motor News on DaimlerChrysler fuel-cell concepts); and The Victory Garden (putting the garden to bed for winter, heirloom squashes and gourds, foraging for wild foods and The Old Farmer's Almanac). The recording then cuts without a break into an episode of Hometime already in progress (an accessible Habitat for Humanity home), followed by a second airing of the same New Yankee Workshop, This Old House and Ask This Old House episodes. After a brief VCR pause, the recording resumes partway through a Martin Yan cooking program and continues into part of The Kitchen Sessions, ending mid-program.\n\nNational underwriting includes Chevy Trucks, The Stanley Works, Delta Faucet, Johns Manville, Columbia Forest Products, Minwax, Porter-Cable, Delta, Thompson's WaterSeal, Ace Hardware, State Farm, Kohler, GMC Trucks, Century 21, Pep Boys, eBay Motors, The Scotts Company, Lee Kum Kee, GE Monogram, Gallo of Sonoma and Jenn-Air. KVIE station breaks include local underwriting for Kline Music, a Sacramento Museum Day promo supported by Bank of Lodi, The Making Of profile of Southside Art Center from the Sacramento Metropolitan Arts Commission, a UC Davis NewsWatch segment, a commuter segment on the Altamont Pass, a Heart of the Golden State profile of a San Joaquin County teacher, a KVIE year-end 2002 membership appeal, a \"Season's greetings\" station ID, and promos for Central Valley Chronicles, California Heartland, Antiques Roadshow, Masterpiece Theatre: Wives and Daughters, Live from Lincoln Center, The Richard Rodgers Gala, Sinatra: The Classic Duets, Stage on Screen: Waiting for Godot, American Experience: Chicago: City of the Century, Frontline, NOVA, Nature, Great Performances: From Vienna: The New Year's Celebration and The Great Balloon Race.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE Channel 6 (PBS), Sacramento, California. Recorded December 27–28, 2002. The tape opens with Friday evening public affairs programming from December 27 and continues with KVIE's Saturday home-improvement and lifestyle programming. The Friday date comes from on-air references to the following week's broadcasts, and the Saturday dates come from KVIE's own promos. The final portion of the tape, which repeats part of the Saturday home-improvement block before moving on to cooking programs, is dated by its promos to the same Saturday, probably December 28. The recorder's handwritten index card, kept with the tape, notes the Saturday morning recording and the move from Wall Street Week to the home shows.\n\nTape contents:\nFriday, December 27, 2002: the closing portion of Wall Street Week with Fortune, on media companies, including an interview with Clear Channel chief financial officer Randall Mays, followed by the year-end edition of Washington Week, in which moderator Gwen Ifill and reporters Michael Duffy, Jeanne Cummings, Richard Berke and Joan Biskupic review foreign policy, the economy, politics and the law in 2002, with KVIE local underwriting for U.S. Bancorp Piper Jaffray and ABC Auto Glass.\n\nSaturday, December 28, 2002: Hometime (deck and patio renovation, part 2, with Dean Johnson and Robin Hartl); The New Yankee Workshop (\"Canopy Bed,\" with Norm Abram, including a visit to Leonard's Antiques in Seekonk, Massachusetts); This Old House (Winchester, Massachusetts project, including a tree relocation, a home theater, a rainwater collection system and a custom copper weather vane); Ask This Old House (building sawhorses, installing a frost-proof sillcock, \"What Is It?\" and wet leaf cleanup and composting); MotorWeek (2003 Volvo XC90 and 2002 Mini Cooper S road tests, Goss's Garage, an Auction Block segment on a 1987 Ferrari 328 GTB, a 2002 Acura RSX Type-S long-term update and Motor News on DaimlerChrysler fuel-cell concepts); and The Victory Garden (putting the garden to bed for winter, heirloom squashes and gourds, foraging for wild foods and The Old Farmer's Almanac). The recording then cuts without a break into an episode of Hometime already in progress (an accessible Habitat for Humanity home), followed by a second airing of the same New Yankee Workshop, This Old House and Ask This Old House episodes. After a brief VCR pause, the recording resumes partway through a Martin Yan cooking program and continues into part of The Kitchen Sessions, ending mid-program.\n\nNational underwriting includes Chevy Trucks, The Stanley Works, Delta Faucet, Johns Manville, Columbia Forest Products, Minwax, Porter-Cable, Delta, Thompson's WaterSeal, Ace Hardware, State Farm, Kohler, GMC Trucks, Century 21, Pep Boys, eBay Motors, The Scotts Company, Lee Kum Kee, GE Monogram, Gallo of Sonoma and Jenn-Air. KVIE station breaks include local underwriting for Kline Music, a Sacramento Museum Day promo supported by Bank of Lodi, The Making Of profile of Southside Art Center from the Sacramento Metropolitan Arts Commission, a UC Davis NewsWatch segment, a commuter segment on the Altamont Pass, a Heart of the Golden State profile of a San Joaquin County teacher, a KVIE year-end 2002 membership appeal, a \"Season's greetings\" station ID, and promos for Central Valley Chronicles, California Heartland, Antiques Roadshow, Masterpiece Theatre: Wives and Daughters, Live from Lincoln Center, The Richard Rodgers Gala, Sinatra: The Classic Duets, Stage on Screen: Waiting for Godot, American Experience: Chicago: City of the Century, Frontline, NOVA, Nature, Great Performances: From Vienna: The New Year's Celebration and The Great Balloon Race.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KVIE"
       ],
@@ -4365,6 +4763,123 @@
           "file": "rewind-sacramento-multi-detroit-2000-2001-t0069.mp4",
           "seconds": 4876.78
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 1,
+          "kind": "show",
+          "text": "The New Yankee Workshop – Barrister's Bookcase (joined in progress)"
+        },
+        {
+          "t": 1338,
+          "end": 1544,
+          "kind": "ads",
+          "text": "PBS promo, This Old House promo, Mystery promo, Antiques Roadshow promo, Great Entrepreneurs promo, Autoline Detroit promo, Conquistadors promo, Religion & Ethics NewsWeekly promo, Detroit Public TV promo, Bank One"
+        },
+        {
+          "t": 1538,
+          "kind": "show",
+          "text": "This Old House – West Palm Beach project (garage repairs)"
+        },
+        {
+          "t": 1615,
+          "end": 1677,
+          "kind": "ads",
+          "text": "State Farm Insurance, Krylon, Saturn"
+        },
+        {
+          "t": 1805,
+          "kind": "show",
+          "text": "This Old House – Driveway removal by concrete cutters, pool coping and retaining wall"
+        },
+        {
+          "t": 2140,
+          "kind": "show",
+          "text": "This Old House – Drip irrigation system"
+        },
+        {
+          "t": 2385,
+          "kind": "show",
+          "text": "This Old House – Norm tours a $13.9 million Palm Beach mansion"
+        },
+        {
+          "t": 3025,
+          "kind": "show",
+          "text": "Telepersonals ad, then the end of Politically Incorrect"
+        },
+        {
+          "t": 3025,
+          "end": 3080,
+          "kind": "ads",
+          "text": "Telepersonals"
+        },
+        {
+          "t": 3080,
+          "kind": "show",
+          "text": "Politically Incorrect with Bill Maher – closing moments (WXYZ 7, late January 2001)"
+        },
+        {
+          "t": 3112,
+          "end": 3122,
+          "kind": "ads",
+          "text": "ABC ident, WXYZ promo: Oprah"
+        },
+        {
+          "t": 3122,
+          "kind": "show",
+          "text": "Mad About You – Cheating on Sheila (cuts off before the end)"
+        },
+        {
+          "t": 3497,
+          "end": 3560,
+          "kind": "ads",
+          "text": "GEICO Direct, Healthy Choice Bowls"
+        },
+        {
+          "t": 3947,
+          "end": 4131,
+          "kind": "ads",
+          "text": "Bally Total Fitness, Lunchables, Neosporin, Macomb Center for the Performing Arts, Clorox Disinfecting Spray, Clorox Disinfecting Wipes, Evan A. Zagoria, Attorney at Law, WXYZ 7 Action News promo"
+        },
+        {
+          "t": 4201,
+          "kind": "show",
+          "text": "Inside Edition (WXYZ 7, about June 2000, joined in progress)"
+        },
+        {
+          "t": 4219,
+          "end": 4400,
+          "kind": "ads",
+          "text": "Meineke, Inside Edition website promo, MediaOne, Gardner-White Furniture, Clyde's carpet, Walt Michal's RV Center, WXYZ 7 Action News weather promo"
+        },
+        {
+          "t": 4400,
+          "kind": "show",
+          "text": "Inside Edition – Jerry Lewis's stalker released"
+        },
+        {
+          "t": 4614,
+          "kind": "show",
+          "text": "Inside Edition – Inside Track, Jennifer Aniston trivia"
+        },
+        {
+          "t": 4630,
+          "end": 4739,
+          "kind": "ads",
+          "text": "Mylanta Supreme, Inside Edition promo, ThermaSilk, Hollywood.com, Aleve"
+        },
+        {
+          "t": 4764,
+          "end": 4833,
+          "kind": "ads",
+          "text": "Miracle Whip, Weather Gard Window & Door Factory, Jell-O, Inside Edition promo"
+        },
+        {
+          "t": 4837,
+          "kind": "show",
+          "text": "Inside Edition – Jennifer Aniston and her mother's tell-all book"
+        }
       ]
     },
     {
@@ -4372,7 +4887,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Detroit Television — November 2000–October 2002 — WXYZ 7 (ABC) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWXYZ 7 (ABC), Detroit, Michigan, with a brief switch to an NBC station. Recorded November 6, 2000, October 7–8, 2002 and October 15, 2002. The tape was reused and holds three recording sessions, with the newest first. The October 15, 2002 session is dated by its news coverage, including a 378-point rise in the Dow Jones Industrial Average, and by the recorder's handwritten index card, which notes \"10/15\" and \"WNT ~1.5h in\". The second session was recorded overnight on October 7–8, 2002, dated by coverage of that evening's presidential speech on Iraq from Cincinnati. The third session is the November 6, 2000 Monday Night Football game, played the night before the presidential election.\n\nTape contents:\nWXYZ 7 (ABC), October 15, 2002: the end of The Oprah Winfrey Show, on being single over 35, followed by WXYZ Action News at 5 and Action News at 6 and part of ABC World News Tonight. Local stories include a Rouge Steel accident in Dearborn, the second Granholm–Posthumus debate for governor, a threat at West Bloomfield High School, the dispute over control of the Detroit water system, a segment with Detroit Mayor Kwame Kilpatrick, a new Kmart logo tested in White Lake Township, Dominik Hasek's clothing line and Kirk Gibson joining the Detroit Tigers as bench coach. National stories include the Washington, D.C. area sniper investigation, the Bali nightclub bombing, the ImClone insider trading case and the Iraqi referendum on Saddam Hussein. During a commercial break the recording switches to an NBC station for part of that evening's NBC network newscast, with reports on prostate cancer testing and the sniper's victims.\n\nWXYZ 7 (ABC), night of October 7–8, 2002: the late edition of WXYZ Action News, joined in progress, with the televised Granholm–Posthumus debate in Grand Rapids, the Giants eliminating the Braves, Ernie Harwell on the Tigers manager search and the launch of space shuttle Atlantis. It is followed by ABC News Nightline with Chris Bury, on President Bush's Iraq speech, Tora Bora and U.S. troops in Afghanistan; Nightline Up Close, with Ted Koppel's interview of Nia Vardalos about My Big Fat Greek Wedding; Entertainment Tonight; and part of Inside Edition.\n\nWXYZ 7 (ABC), November 6, 2000: Monday Night Football, Minnesota Vikings at Green Bay Packers, from Lambeau Field. The recording joins the game in the first quarter and ends in the third, with Minnesota leading 13–10, and includes the Lexus Halftime Show. Breaks carry election-eve political advertising and WXYZ Action News promos on Detroit Lions coach Bobby Ross's announcement.\n\nProgram start times:\n0:00:03 WXYZ 7, October 15, 2002: joined during a commercial break\n0:02:40 The Oprah Winfrey Show (closing segments)\n0:12:33 WXYZ Action News at 5\n0:17:43 Rouge Steel accident\n0:22:57 Governor debate\n0:44:10 West Bloomfield High School threat\n0:50:16 Dating over 35, Table for Eight\n1:02:01 Sports: Dominik Hasek clothing line\n1:12:34 WXYZ Action News at 6\n1:19:07 Mayor Kwame Kilpatrick\n1:38:42 Sports: Kirk Gibson, Tigers bench coach\n1:44:38 ABC World News Tonight\n1:53:48 Iraq referendum\n2:03:07 NBC station: NBC network newscast (joined in progress)\n2:11:48 Blank tape\n2:12:02 WXYZ 7, October 7–8, 2002: WXYZ Action News (joined in progress)\n2:23:11 Grand Rapids governor debate\n2:30:51 Sports: Giants eliminate Braves\n2:36:23 Space shuttle Atlantis launch\n2:37:11 ABC News Nightline: Iraq speech\n2:46:08 Nightline: Tora Bora\n2:54:44 Nightline: U.S. troops in Afghanistan\n3:02:01 Nightline Up Close: Nia Vardalos\n3:30:24 Entertainment Tonight\n3:55:22 Inside Edition (partial)\n4:10:47 Blank tape\n4:11:08 WXYZ 7, November 6, 2000: Monday Night Football, Vikings at Packers (joined in progress)\n5:40:28 Lexus Halftime Show\n5:50:13 Second half\n6:07:34 End of recording\n\nCommercial breaks, October 15, 2002:\n0:00:03 Crest Whitestrips, Payless ShoeSource, Clinical Weight Management Center, Wal-Mart, Perfect Mortgage, Room for Everything\n0:04:12 Ad opposing Joe Knollenberg, Kibbles 'n Bits, Proposal K, Pillsbury Golden Layers, Big Lots, WXYZ Action News promo\n0:07:39 Omni Hotels, Merry Maids, V8, Clorox, The Santa Clause 2, Liquid-Plumr, LoanGiant\n0:11:05 Ad opposing Dick Posthumus\n0:26:10 WXYZ Action News promos, Edward Jones, Zocor, Proposal 4, Dodge Durango\n0:37:00 WXYZ Action News promo, Proposal K, DISH Network, Casino Windsor, ad opposing Joe Knollenberg\n0:41:36 The Oprah Winfrey Show promo, Thaddeus McCotter for Congress, Proposal 3, ad opposing David Fink, Fox Run Village and Henry Ford Village\n0:53:13 WXYZ Action News promo, Wallside Windows, Art Van, Kurtis Cabinet Express, Big Lots, Walgreens, Buick\n0:59:11 Entertainment Tonight promo, United Seniors Association, Michigan Department of Community Health, Wallside Windows, Greektown Casino\n1:04:56 Doppler 7 Weather promo, Michigan Department of Community Health, Candice Miller for Congress, 42nd Street at the Masonic Temple Theatre, Michigan Chamber of Commerce ad on Dick Posthumus\n1:09:07 Chrysler PT Cruiser, ad opposing Dick Posthumus, Radio City Christmas Spectacular at the Fox, Worry Free Vacations, Thaddeus McCotter for Congress\n1:24:10 ABC World News Tonight promo, Michigan Lottery, OptimEyes, Proposal 3, ad opposing David Fink\n1:28:11 WXYZ Action News promos, Walsh College, Chrysler Sebring, OptimEyes, ad opposing Joe Knollenberg, ad opposing Dick Posthumus\n1:35:45 WXYZ Action News This Morning promo, Hansons Windows & Siding, Proposal K, Buick, Casino Windsor\n1:41:31 WXYZ Action News at 7 promo, Art Van, Candice Miller for Congress, Thaddeus McCotter for Congress, Sports Update promo, Northwest Airlines, Michigan Chamber of Commerce ad on Dick Posthumus, Empire Home Services\n1:55:58 Buick, Total Raisin Bran, Shell, LensCrafters, Dulcolax\n2:00:57 Shell, Allegra, Liquid-Plumr, LensCrafters, Chevy Silverado\n2:06:29 (NBC) DuPont Stainmaster, Marie Callender's, Pontiac, Gateway, Detrol LA, MSNBC Donahue promo, Saturday Night Live promo\n\nCommercial breaks, October 7–8, 2002:\n2:15:25 Nightline promo, Mike Rogers for Congress, Volkswagen, Belle Tire, Circuit City, Kellogg's Cracklin' Oat Bran\n2:20:55 Doppler 7 Weather promo, Mitsubishi, Wallside Windows, Walt Disney World, Greektown Casino\n2:28:55 The Oprah Winfrey Show promo, Mercury Mountaineer, Best Buy, Action News This Morning promo\n2:34:18 Station promo, Michigan Regional Council of Carpenters and Millwrights, LoanGiant\n2:44:04 Microsoft .NET, Pontiac, ABC World News Tonight promo, WXYZ Action News promo, Tim Hortons\n2:53:06 GMC Sierra Denali, FedEx, Pontiac, MDs promo\n3:10:24 HealthQuest Chiropractic Centers, Gardner-White Furniture\n3:17:17 Zest, Listerine PocketPaks, Filtrete, Cingular Wireless, Pert Plus, The Bachelor promo, Doppler 7 Weather promo, LoanGiant, Make-A-Wish Foundation, United Way\n3:25:19 GMC Sierra, Flonase, MDs promo, WXYZ Action News promo, Army National Guard, adoption public service announcement\n3:29:38 ABC News promo, United Way, WXYZ promo\n3:40:44 L'Oréal Endless, Neutrogena Visibly Firm, Wal-Mart, Entertainment Tonight promo, America's Best Contacts & Eyeglasses\n3:44:48 Pepcid, WXYZ Action News promo\n3:52:31 Tombstone Pizza, West Nile virus public service announcement, Natural White, Merry Maids\n3:54:15 Food Network Emeril Salutes America Sweepstakes, Rock Financial, Doppler 7 Weather promo\n4:05:50 Weik & Associates, Hansons Windows\n\nCommercial breaks, November 6, 2000:\n4:18:49 How the Grinch Stole Christmas, Coors Light, Ford Super Duty\n4:21:24 Ford Escape, McDonald's, United Airlines, ABC college football promo\n4:34:17 Fidelity Investments, Proposal 1, WXYZ promo\n4:37:29 MSN Explorer, Ford Super Duty, The Miracle Worker promo\n4:40:40 Ford Escape, FedEx, Coors Light, ABC News election night promo, The Drew Carey Show promo\n4:44:52 Ameritrade, OfficeMax, Whose Line Is It Anyway? promo\n4:54:36 Bud Light, Circuit City, Chrysler Sebring\n4:58:57 ESPN.com and Ameritech Wireless, Chrysler, Visa\n5:06:27 Chrysler Town & Country, Bud Light, Two Guys and a Girl promo\n5:09:33 Nortel Networks, Chrysler Town & Country, The Drew Carey Show promo\n5:22:32 Little Nicky, State Farm, Intel Pentium III, Spin City promo\n5:25:24 UPS\n5:37:19 NFL, United Way, The Drew Carey Show promo, Spin City promo, Kinko's, Gore/Lieberman ad, WXYZ Action News promo\n5:47:04 The Beatles Revolution promo, WXYZ Action News promo, Michigan Chamber of Commerce judicial election ad, ad opposing Michigan Supreme Court justices Markman, Taylor and Young, George W. Bush campaign ad, WXYZ The Investigators promo\n6:02:57 20/20 promo, Budweiser\n6:04:08 Southwest Airlines, Compaq ProLiant, Budweiser\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWXYZ 7 (ABC), Detroit, Michigan, with a brief switch to an NBC station. Recorded November 6, 2000, October 7–8, 2002 and October 15, 2002. The tape was reused and holds three recording sessions, with the newest first. The October 15, 2002 session is dated by its news coverage, including a 378-point rise in the Dow Jones Industrial Average, and by the recorder's handwritten index card, which notes \"10/15\" and \"WNT ~1.5h in\". The second session was recorded overnight on October 7–8, 2002, dated by coverage of that evening's presidential speech on Iraq from Cincinnati. The third session is the November 6, 2000 Monday Night Football game, played the night before the presidential election.\n\nTape contents:\nWXYZ 7 (ABC), October 15, 2002: the end of The Oprah Winfrey Show, on being single over 35, followed by WXYZ Action News at 5 and Action News at 6 and part of ABC World News Tonight. Local stories include a Rouge Steel accident in Dearborn, the sentencing of Brian Bourne to life in prison for the killing of Detroit Police Officer Michael Scanlon, the second Granholm–Posthumus debate for governor, a threat at West Bloomfield High School, the dispute over control of the Detroit water system, a segment with Detroit Mayor Kwame Kilpatrick, a new Kmart logo tested in White Lake Township, Dominik Hasek's clothing line and Kirk Gibson joining the Detroit Tigers as bench coach. National stories include the Washington, D.C. area sniper investigation after the killing of FBI employee Linda Franklin in Falls Church, Virginia, the Bali nightclub bombing, the ImClone insider trading case and the Iraqi referendum on Saddam Hussein. During a commercial break the recording switches to an NBC station for part of that evening's NBC network newscast, with reports on prostate cancer testing and the sniper's victims.\n\nWXYZ 7 (ABC), night of October 7–8, 2002: the late edition of WXYZ Action News, joined in progress, with the televised Granholm–Posthumus debate in Grand Rapids, the Giants eliminating the Braves, Ernie Harwell on the Tigers manager search and the launch of space shuttle Atlantis. It is followed by ABC News Nightline with Chris Bury, on President Bush's Iraq speech, Tora Bora and U.S. troops in Afghanistan; Nightline Up Close, with Ted Koppel's interview of Nia Vardalos about My Big Fat Greek Wedding; Entertainment Tonight; and part of Inside Edition with Deborah Norville, on the sniper shooting of a 13-year-old boy outside his school in Bowie, Maryland.\n\nWXYZ 7 (ABC), November 6, 2000: Monday Night Football, Minnesota Vikings at Green Bay Packers, from Lambeau Field. The recording joins the game in the first quarter and ends in the third, with Minnesota leading 13–10, and includes the Lexus Halftime Show. Breaks carry election-eve political advertising and WXYZ Action News promos on Detroit Lions coach Bobby Ross's announcement.\n\nProgram start times:\n0:00:03 WXYZ 7, October 15, 2002: joined during a commercial break\n0:02:40 The Oprah Winfrey Show (closing segments)\n0:12:33 WXYZ Action News at 5\n0:17:43 Rouge Steel accident\n0:22:57 Governor debate\n0:44:10 West Bloomfield High School threat\n0:50:16 Dating over 35, Table for Eight\n1:02:01 Sports: Dominik Hasek clothing line\n1:12:34 WXYZ Action News at 6\n1:19:07 Mayor Kwame Kilpatrick\n1:38:42 Sports: Kirk Gibson, Tigers bench coach\n1:44:38 ABC World News Tonight\n1:53:48 Iraq referendum\n2:03:07 NBC station: NBC network newscast (joined in progress)\n2:11:48 Blank tape\n2:12:02 WXYZ 7, October 7–8, 2002: WXYZ Action News (joined in progress)\n2:23:11 Grand Rapids governor debate\n2:30:51 Sports: Giants eliminate Braves\n2:36:23 Space shuttle Atlantis launch\n2:37:11 ABC News Nightline: Iraq speech\n2:46:08 Nightline: Tora Bora\n2:54:44 Nightline: U.S. troops in Afghanistan\n3:02:01 Nightline Up Close: Nia Vardalos\n3:30:24 Entertainment Tonight\n3:55:22 Inside Edition (partial)\n4:10:47 Blank tape\n4:11:08 WXYZ 7, November 6, 2000: Monday Night Football, Vikings at Packers (joined in progress)\n5:40:28 Lexus Halftime Show\n5:50:13 Second half\n6:07:34 End of recording\n\nCommercial breaks, October 15, 2002:\n0:00:03 Crest Whitestrips, Payless ShoeSource, Clinical Weight Management Center, Wal-Mart, Perfect Mortgage, Room for Everything\n0:04:12 Ad opposing Joe Knollenberg, Kibbles 'n Bits, Proposal K, Pillsbury Golden Layers, Big Lots, WXYZ Action News promo\n0:07:39 Omni Hotels, Merry Maids, V8, Clorox, The Santa Clause 2, Liquid-Plumr, LoanGiant\n0:11:05 Ad opposing Dick Posthumus\n0:26:10 WXYZ Action News promos, Edward Jones, Zocor, Proposal 4, Dodge Durango\n0:37:00 WXYZ Action News promo, Proposal K, DISH Network, Casino Windsor, ad opposing Joe Knollenberg\n0:41:36 The Oprah Winfrey Show promo, Thaddeus McCotter for Congress, Proposal 3, ad opposing David Fink, Fox Run Village and Henry Ford Village\n0:53:13 WXYZ Action News promo, Wallside Windows, Art Van, Kurtis Cabinet Express, Big Lots, Walgreens, Buick\n0:59:11 Entertainment Tonight promo, United Seniors Association, Michigan Department of Community Health, Wallside Windows, Greektown Casino\n1:04:56 Doppler 7 Weather promo, Michigan Department of Community Health, Candice Miller for Congress, 42nd Street at the Masonic Temple Theatre, Michigan Chamber of Commerce ad on Dick Posthumus\n1:09:07 Chrysler PT Cruiser, ad opposing Dick Posthumus, Radio City Christmas Spectacular at the Fox, Worry Free Vacations, Thaddeus McCotter for Congress\n1:24:10 ABC World News Tonight promo, Michigan Lottery, OptimEyes, Proposal 3, ad opposing David Fink\n1:28:11 WXYZ Action News promos, Walsh College, Chrysler Sebring, OptimEyes, ad opposing Joe Knollenberg, ad opposing Dick Posthumus\n1:35:45 WXYZ Action News This Morning promo, Hansons Windows & Siding, Proposal K, Buick, Casino Windsor\n1:41:31 WXYZ Action News at 7 promo, Art Van, Candice Miller for Congress, Thaddeus McCotter for Congress, Sports Update promo, Northwest Airlines, Michigan Chamber of Commerce ad on Dick Posthumus, Empire Home Services\n1:55:58 Buick, Total Raisin Bran, Shell, LensCrafters, Dulcolax\n2:00:57 Shell, Allegra, Liquid-Plumr, LensCrafters, Chevy Silverado\n2:06:29 (NBC) DuPont Stainmaster, Marie Callender's, Pontiac, Gateway, Detrol LA, MSNBC Donahue promo, Saturday Night Live promo\n\nCommercial breaks, October 7–8, 2002:\n2:15:25 Nightline promo, Mike Rogers for Congress, Volkswagen, Belle Tire, Circuit City, Kellogg's Cracklin' Oat Bran\n2:20:55 Doppler 7 Weather promo, Mitsubishi, Wallside Windows, Walt Disney World, Greektown Casino\n2:28:55 The Oprah Winfrey Show promo, Mercury Mountaineer, Best Buy, Action News This Morning promo\n2:34:18 Station promo, Michigan Regional Council of Carpenters and Millwrights, LoanGiant\n2:44:04 Microsoft .NET, Pontiac, ABC World News Tonight promo, WXYZ Action News promo, Tim Hortons\n2:53:06 GMC Sierra Denali, FedEx, Pontiac, MDs promo\n3:10:24 HealthQuest Chiropractic Centers, Gardner-White Furniture\n3:17:17 Zest, Listerine PocketPaks, Filtrete, Cingular Wireless, Pert Plus, The Bachelor promo, Doppler 7 Weather promo, LoanGiant, Make-A-Wish Foundation, United Way\n3:25:19 GMC Sierra, Flonase, MDs promo, WXYZ Action News promo, Army National Guard, adoption public service announcement\n3:29:38 ABC News promo, United Way, WXYZ promo\n3:40:44 L'Oréal Endless, Neutrogena Visibly Firm, Wal-Mart, Entertainment Tonight promo, America's Best Contacts & Eyeglasses\n3:44:48 Pepcid, WXYZ Action News promo\n3:52:31 Tombstone Pizza, West Nile virus public service announcement, Natural White, Merry Maids\n3:54:15 Food Network Emeril Salutes America Sweepstakes, Rock Financial, Doppler 7 Weather promo\n4:05:50 Weik & Associates, Hansons Windows\n\nCommercial breaks, November 6, 2000:\n4:18:49 How the Grinch Stole Christmas, Coors Light, Ford Super Duty\n4:21:24 Ford Escape, McDonald's, United Airlines, ABC college football promo\n4:34:17 Fidelity Investments, Proposal 1, WXYZ promo\n4:37:29 MSN Explorer, Ford Super Duty, The Miracle Worker promo\n4:40:40 Ford Escape, FedEx, Coors Light, ABC News election night promo, The Drew Carey Show promo\n4:44:52 Ameritrade, OfficeMax, Whose Line Is It Anyway? promo\n4:54:36 Bud Light, Circuit City, Chrysler Sebring\n4:58:57 ESPN.com and Ameritech Wireless, Chrysler, Visa\n5:06:27 Chrysler Town & Country, Bud Light, Two Guys and a Girl promo\n5:09:33 Nortel Networks, Chrysler Town & Country, The Drew Carey Show promo\n5:22:32 Little Nicky, State Farm, Intel Pentium III, Spin City promo\n5:25:24 UPS\n5:37:19 NFL, United Way, The Drew Carey Show promo, Spin City promo, Kinko's, Gore/Lieberman ad, WXYZ Action News promo\n5:47:04 The Beatles Revolution promo, WXYZ Action News promo, Michigan Chamber of Commerce judicial election ad, ad opposing Michigan Supreme Court justices Markman, Taylor and Young, George W. Bush campaign ad, WXYZ The Investigators promo\n6:02:57 20/20 promo, Budweiser\n6:04:08 Southwest Airlines, Compaq ProLiant, Budweiser\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "WXYZ"
       ],
@@ -4780,7 +5295,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento / Detroit Television — October 2000–January 2004 — KCRA 3 (NBC) / KXTV 10 (ABC) / KVIE 6 (PBS) / KOVR 13 (CBS) / WXYZ 7 (ABC) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKCRA 3 (NBC), KXTV News10 (ABC), KVIE Channel 6 (PBS) and KOVR 13 (CBS), Sacramento, California; and WXYZ Channel 7 (ABC), Detroit, Michigan. Recorded between October 19, 2000 and January 31, 2004. The tape was reused and holds eight recorded segments, with the newest first. The Sacramento segments run from January 31, 2004 back to December 28, 2003, and an older Detroit recording from October 19, 2000 remains at the end of the tape. Dates come from news coverage, program air dates, sports results and, for the December 28, 2003 newscast, a date shown on screen. The This Old House segment is undated on the tape and is estimated as mid-January 2004 from the original air dates of its episodes.\n\nTape contents:\nKCRA 3 (NBC), Sacramento, January 31, 2004: NBC Nightly News with Brian Williams on the eve of Super Bowl XXXVIII, covering canceled flights from Europe, Super Bowl security in Houston, the Democratic presidential race, President Bush at a Republican retreat, allegations about football recruiting at the University of Colorado, the televised poker craze, the MyDoom computer virus and the Houston Astrodome. Breaks include KCRA 3 promos for its Olympic and Commitment 2004 political coverage.\n\nKXTV News10 (ABC), Sacramento, January 30, 2004: ABC News Nightline, joined in progress, with reports on letters exchanged between students in Baghdad and Oakland and on Baghdad's last Jewish residents. The break includes a promo for Jimmy Kimmel Live from Houston and an ad for Cal Worthington's Folsom Imports.\n\nPBS station, January 15, 2004: the last part of The NewsHour with Jim Lehrer, with an interview with Mitch Daniels about Paul O'Neill's account of the Bush administration and Susan Dentzer's report on post-traumatic stress disorder in combat veterans.\n\nKVIE 6 (PBS), Sacramento, about mid-January 2004: This Old House, joined in progress, at the Concord, Massachusetts cottage project, followed by most of an episode of Ask This Old House on sticking closet doors in Venice Beach, California and exterior paint colors for a Queen Anne Victorian. A short blank gap interrupts Ask This Old House. The local break between the programs includes KVIE promos and a Sacramento station ID.\n\nNBC station, January 15, 2004: the closing credits of The Apprentice and the first part of Will & Grace, \"The Accidental Tsuris,\" with guest star Geena Davis.\n\nKOVR 13 (CBS), Sacramento, December 28, 2003: the fourth quarter of the Oakland Raiders at the San Diego Chargers, a 21–14 Chargers win in which LaDainian Tomlinson became the first NFL player with 100 receptions and 1,000 rushing yards in a season; The NFL Today; Blue's Clues, \"I'm So Happy!\", and a Nick Jr. Just for Me Story from the Nick on CBS block; and the opening minutes of a Teach Me to Trade paid program. Breaks include Sacramento-area car dealer ads and a KOVR 13 children's programming notice.\n\nKCRA 3 (NBC), Sacramento, December 28, 2003: NBC Nightly News, joined in progress, on the earthquake in Bam, Iran, the mad cow disease recall, holiday terror alerts, weapons inspectors in Libya, organic beef ranching, Southern California mudslides, the mutual fund scandal, the death of actor Alan Bates and a brother and sister reunited decades after the Holocaust. The recording stops during the last report.\n\nWXYZ 7 (ABC), Detroit, October 19, 2000: WXYZ Action News at 5, 5:30 and the start of the 6 p.m. newscast, with Robbie Timmons, Mark Hayes, Diana Lewis and Guy Gordon, weather with Jerry Hodak and sports with Don Shane. Stories include the USS Cole investigation, insurance coverage for September flood damage, a ground beef recall, a Toy Story 2 DVD error, an award for Wolfe Middle School in Center Line, Chris Chelios's knee surgery, a preview of that night's Detroit Lions game at Tampa Bay, questions about Detroit Fire Department air tanks, a truancy roundup and George W. Bush's campaign stop in Fraser. Breaks carry heavy advertising for the November 2000 election.\n\nProgram start times:\n0:00:03 KCRA 3, January 31, 2004: NBC Nightly News with Brian Williams\n0:08:01 Decision 2004\n0:15:55 University of Colorado football recruiting\n0:20:40 Televised poker\n0:26:20 The Houston Astrodome\n0:28:15 Blank tape\n0:28:35 KXTV News10, January 30, 2004: ABC News Nightline (joined in progress)\n0:33:25 Nightline: Baghdad's last Jews\n0:40:20 Blank tape\n0:40:41 PBS station, January 15, 2004: The NewsHour with Jim Lehrer (joined in progress)\n0:42:12 NewsHour: post-traumatic stress disorder\n0:53:27 KVIE 6, about mid-January 2004: This Old House (joined in progress)\n1:09:19 Ask This Old House: sticking closet doors\n1:19:10 Blank tape\n1:19:22 Ask This Old House: exterior paint colors\n1:27:27 NBC station, January 15, 2004: The Apprentice (closing credits)\n1:28:15 Will & Grace\n1:39:31 Blank tape\n1:39:51 KOVR 13, December 28, 2003: joined during a commercial break\n1:41:38 NFL on CBS: Raiders at Chargers, fourth quarter\n2:19:49 The NFL Today\n2:24:57 Nick on CBS: Blue's Clues\n2:51:05 Nick Jr. Just for Me Story: Dave the Brave Meets a Big Orange Monster\n2:54:44 Teach Me to Trade (paid program, partial)\n3:00:11 KCRA 3, December 28, 2003: NBC Nightly News (joined in progress)\n3:13:22 Organic beef ranchers\n3:18:44 California mudslides\n3:25:14 Siblings reunited\n3:27:16 Blank tape\n3:27:38 WXYZ 7, October 19, 2000: joined during a commercial break\n3:29:04 WXYZ Action News at 5\n3:44:30 WXYZ Action News at 5:30\n3:52:49 Sports: Chris Chelios, Lions at Buccaneers preview\n4:14:22 WXYZ Action News at 6 (partial)\n4:21:35 End of recording\n\nCommercial breaks, January 31, 2004 (KCRA):\n0:13:24 Rolaids Multi-Symptom, Imitrex, American Cancer Society, Phillips' Soft Chews, Ambien\n0:18:24 Cheez-It, Wellbutrin XL, LensCrafters, Miracle-Ear, Alka-Seltzer Plus, KCRA 3 Olympics promo with Toyota, KCRA 3 Commitment 2004 promo\n0:23:49 CVS/pharmacy, Levitra, Quaker Oatmeal, Breathe Right, Campbell's Select, LensCrafters, Bayer, Dateline NBC promo, NBC Nightly News promo\n\nCommercial break, January 30, 2004 (KXTV):\n0:30:41 Prevacid, Sprint, Jimmy Kimmel Live promo, CareerBuilder and news10.net, Folsom Imports\n\nPBS underwriting breaks, January 2004:\n0:52:27 ADM, CIT, SBC Communications\n1:05:14 GMC, State Farm, The Home Depot, Kohler\n1:07:07 PBS promo, Studio City Kitchens, KVIE promos for The Living Edens, African American World and The Perilous Fight, KVIE station ID\n1:10:04 Andersen Windows, The Home Depot, Century 21, GMC\n1:26:17 Andersen Windows, The Home Depot, Century 21, GMC\n\nCommercial breaks, January 15, 2004 (NBC station):\n1:27:27 The Apprentice promo, Will & Grace promo, Golden Globe Awards promo\n1:30:25 HP, The Big Bounce, Hyundai Santa Fe, Cheaper by the Dozen, CoverGirl Multiplying Mascara, ER promo, The Tracy Morgan Show promo, Whoopi promo\n\nCommercial breaks, December 28, 2003 (KOVR):\n1:39:51 Viagra, S.W.A.T. DVD, Miller Genuine Draft, Mazda RX-8, Sun Bowl promo, Without a Trace promo\n1:45:09 Nextel, Wendy's, GM Goodwrench, MasterCard\n2:09:06 Mazda6, Viagra, Budweiser \"We I.D.\", 60 Minutes promo, CSI: Miami promo\n2:18:02 Wachovia Securities, Viagra, Late Show with David Letterman promo\n2:21:30 Southwest Airlines, Super Bowl XXXVIII promo, CBS holiday greeting, Carmichael Honda, Dodge Ram, Lexus, Chevy trucks, Maita's Toyota of Sacramento, Carmichael Honda, KOVR 13 News promo, KOVR 13 children's programming notice\n2:49:57 Nick on CBS, Dora the Explorer Live!, McDonald's Happy Meal\n2:54:14 Library of Congress americaslibrary.gov public service announcement\n\nCommercial breaks, December 28, 2003 (KCRA):\n3:10:55 Walt Disney World, Hidden Valley Ranch, Philips Sonicare, Metamucil, Oral-B ProfessionalCare 7000, Tamiflu, NBC Nightly News promo\n3:15:49 American College of Gastroenterology heartburn message, Philips Sonicare, Publishers Clearing House, Vicks NyQuil Cough, Fixodent, American Red Cross, Today promo, Extra Strength Tylenol, KCRA 3 promo\n3:22:23 Cadillac SRX, Oral-B ProfessionalCare 7000, Coricidin HBP, Viagra, Hidden Valley Ranch, Crest Whitestrips, Publishers Clearing House, Dateline NBC promo, MSNBC Lockup promo, NBC Nightly News promo\n\nCommercial breaks, October 19, 2000 (WXYZ):\n3:27:38 U.S. Chamber of Commerce ad on Debbie Stabenow, Gardner-White Furniture, Michigan Women Vote! ad opposing Mike Rogers, Detroit Lions Primetime promo\n3:37:15 WXYZ Action News at 6 promo, HAP, Michigan Republican State Committee ad opposing Debbie Stabenow, Gorman's, AFL-CIO ad on Spencer Abraham\n3:41:58 WXYZ Healthy Living promo, Oakwood Healthcare System, Belle Tire, Abraham Senate 2000 ad opposing Debbie Stabenow, BigNet and Covad DSL, Michigan Republican State Committee ad opposing Dianne Byrum, Yes on Proposal A, college football promo\n3:50:04 Forrest Gump promo, David Bonior for Congress, Al Gore for President, Business Roundtable ad on Congressman Levin, La-Z-Boy Furniture Galleries\n3:57:49 WXYZ Action News at 6 promo, No on Proposal 1, Gardner-White Furniture, Right to Life of Michigan Educational Fund, Debbie Stabenow for Senate, WXYZ Investigators promo\n4:05:23 The Oprah Winfrey Show promo, Bush-Cheney 2000, M-CARE, Michigan Republican State Committee ad opposing Debbie Stabenow, Entertainment Tonight promo, Live with Regis promo\n4:11:46 David Bonior for Congress, House of Blinds and Drapery, Clyde's, SelectCare, Yes on Proposal 1\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKCRA 3 (NBC), KXTV News10 (ABC), KVIE Channel 6 (PBS) and KOVR 13 (CBS), Sacramento, California; and WXYZ Channel 7 (ABC), Detroit, Michigan. Recorded between October 19, 2000 and January 31, 2004. The tape was reused and holds eight recorded segments, with the newest first. The Sacramento segments run from January 31, 2004 back to December 28, 2003, and an older Detroit recording from October 19, 2000 remains at the end of the tape. Dates come from news coverage, program air dates, sports results and, for the December 28, 2003 newscast, a date shown on screen. The This Old House segment is undated on the tape and is estimated as mid-January 2004 from the original air dates of its episodes.\n\nTape contents:\nKCRA 3 (NBC), Sacramento, January 31, 2004: NBC Nightly News with Brian Williams on the eve of Super Bowl XXXVIII, covering canceled flights from Europe, Super Bowl security in Houston, the Democratic presidential race, President Bush at a Republican retreat, allegations about football recruiting at the University of Colorado, the televised poker craze, the MyDoom computer virus and the Houston Astrodome. Breaks include KCRA 3 promos for its Olympic and Commitment 2004 political coverage.\n\nKXTV News10 (ABC), Sacramento, January 30, 2004: ABC News Nightline, joined in progress, with reports on letters exchanged between students in Baghdad and Oakland and on Baghdad's last Jewish residents. The break includes a promo for Jimmy Kimmel Live from Houston and an ad for Cal Worthington's Folsom Imports.\n\nPBS station, January 15, 2004: the last part of The NewsHour with Jim Lehrer, with an interview with Mitch Daniels about Paul O'Neill's account of the Bush administration and Susan Dentzer's report on post-traumatic stress disorder in combat veterans.\n\nKVIE 6 (PBS), Sacramento, about mid-January 2004: This Old House, joined in progress, at the Concord, Massachusetts cottage project, followed by most of an episode of Ask This Old House on sticking closet doors in Venice Beach, California and exterior paint colors for a Queen Anne Victorian. A short blank gap interrupts Ask This Old House. The local break between the programs includes KVIE promos and a Sacramento station ID.\n\nNBC station, January 15, 2004: the closing credits of The Apprentice and the first part of Will & Grace, \"The Accidental Tsuris,\" with guest star Geena Davis.\n\nKOVR 13 (CBS), Sacramento, December 28, 2003: the fourth quarter of the Oakland Raiders at the San Diego Chargers, a 21–14 Chargers win in which LaDainian Tomlinson became the first NFL player with 100 receptions and 1,000 rushing yards in a season; The NFL Today; Blue's Clues, \"I'm So Happy!\", and a Nick Jr. Just for Me Story from the Nick on CBS block; and the opening minutes of a Teach Me to Trade paid program. Breaks include Sacramento-area car dealer ads and a KOVR 13 children's programming notice.\n\nKCRA 3 (NBC), Sacramento, December 28, 2003: NBC Nightly News, joined in progress, on the earthquake in Bam, Iran, the mad cow disease recall, holiday terror alerts, weapons inspectors in Libya, organic beef ranching, Southern California mudslides, the mutual fund scandal, the death of actor Alan Bates and a brother and sister reunited decades after the Holocaust. The recording stops during the last report.\n\nWXYZ 7 (ABC), Detroit, October 19, 2000: WXYZ Action News at 5, 5:30 and the start of the 6 p.m. newscast, with Robbie Timmons, Mark Hayes, Diana Lewis and Guy Gordon, weather with Jerry Hodak and sports with Don Shane. Stories include the USS Cole investigation, insurance coverage for September flood damage, a ground beef recall, a Toy Story 2 DVD error, an award for Wolfe Middle School in Center Line, Chris Chelios's knee surgery, a preview of that night's Detroit Lions game at Tampa Bay, questions about Detroit Fire Department air tanks, a truancy roundup, a shooting at a home on Rosemont Street in Detroit that killed one woman and wounded another, and George W. Bush's campaign stop in Fraser. Breaks carry heavy advertising for the November 2000 election.\n\nProgram start times:\n0:00:03 KCRA 3, January 31, 2004: NBC Nightly News with Brian Williams\n0:08:01 Decision 2004\n0:15:55 University of Colorado football recruiting\n0:20:40 Televised poker\n0:26:20 The Houston Astrodome\n0:28:15 Blank tape\n0:28:35 KXTV News10, January 30, 2004: ABC News Nightline (joined in progress)\n0:33:25 Nightline: Baghdad's last Jews\n0:40:20 Blank tape\n0:40:41 PBS station, January 15, 2004: The NewsHour with Jim Lehrer (joined in progress)\n0:42:12 NewsHour: post-traumatic stress disorder\n0:53:27 KVIE 6, about mid-January 2004: This Old House (joined in progress)\n1:09:19 Ask This Old House: sticking closet doors\n1:19:10 Blank tape\n1:19:22 Ask This Old House: exterior paint colors\n1:27:27 NBC station, January 15, 2004: The Apprentice (closing credits)\n1:28:15 Will & Grace\n1:39:31 Blank tape\n1:39:51 KOVR 13, December 28, 2003: joined during a commercial break\n1:41:38 NFL on CBS: Raiders at Chargers, fourth quarter\n2:19:49 The NFL Today\n2:24:57 Nick on CBS: Blue's Clues\n2:51:05 Nick Jr. Just for Me Story: Dave the Brave Meets a Big Orange Monster\n2:54:44 Teach Me to Trade (paid program, partial)\n3:00:11 KCRA 3, December 28, 2003: NBC Nightly News (joined in progress)\n3:13:22 Organic beef ranchers\n3:18:44 California mudslides\n3:25:14 Siblings reunited\n3:27:16 Blank tape\n3:27:38 WXYZ 7, October 19, 2000: joined during a commercial break\n3:29:04 WXYZ Action News at 5\n3:44:30 WXYZ Action News at 5:30\n3:52:49 Sports: Chris Chelios, Lions at Buccaneers preview\n4:14:22 WXYZ Action News at 6 (partial)\n4:21:35 End of recording\n\nCommercial breaks, January 31, 2004 (KCRA):\n0:13:24 Rolaids Multi-Symptom, Imitrex, American Cancer Society, Phillips' Soft Chews, Ambien\n0:18:24 Cheez-It, Wellbutrin XL, LensCrafters, Miracle-Ear, Alka-Seltzer Plus, KCRA 3 Olympics promo with Toyota, KCRA 3 Commitment 2004 promo\n0:23:49 CVS/pharmacy, Levitra, Quaker Oatmeal, Breathe Right, Campbell's Select, LensCrafters, Bayer, Dateline NBC promo, NBC Nightly News promo\n\nCommercial break, January 30, 2004 (KXTV):\n0:30:41 Prevacid, Sprint, Jimmy Kimmel Live promo, CareerBuilder and news10.net, Folsom Imports\n\nPBS underwriting breaks, January 2004:\n0:52:27 ADM, CIT, SBC Communications\n1:05:14 GMC, State Farm, The Home Depot, Kohler\n1:07:07 PBS promo, Studio City Kitchens, KVIE promos for The Living Edens, African American World and The Perilous Fight, KVIE station ID\n1:10:04 Andersen Windows, The Home Depot, Century 21, GMC\n1:26:17 Andersen Windows, The Home Depot, Century 21, GMC\n\nCommercial breaks, January 15, 2004 (NBC station):\n1:27:27 The Apprentice promo, Will & Grace promo, Golden Globe Awards promo\n1:30:25 HP, The Big Bounce, Hyundai Santa Fe, Cheaper by the Dozen, CoverGirl Multiplying Mascara, ER promo, The Tracy Morgan Show promo, Whoopi promo\n\nCommercial breaks, December 28, 2003 (KOVR):\n1:39:51 Viagra, S.W.A.T. DVD, Miller Genuine Draft, Mazda RX-8, Sun Bowl promo, Without a Trace promo\n1:45:09 Nextel, Wendy's, GM Goodwrench, MasterCard\n2:09:06 Mazda6, Viagra, Budweiser \"We I.D.\", 60 Minutes promo, CSI: Miami promo\n2:18:02 Wachovia Securities, Viagra, Late Show with David Letterman promo\n2:21:30 Southwest Airlines, Super Bowl XXXVIII promo, CBS holiday greeting, Carmichael Honda, Dodge Ram, Lexus, Chevy trucks, Maita's Toyota of Sacramento, Carmichael Honda, KOVR 13 News promo, KOVR 13 children's programming notice\n2:49:57 Nick on CBS, Dora the Explorer Live!, McDonald's Happy Meal\n2:54:14 Library of Congress americaslibrary.gov public service announcement\n\nCommercial breaks, December 28, 2003 (KCRA):\n3:10:55 Walt Disney World, Hidden Valley Ranch, Philips Sonicare, Metamucil, Oral-B ProfessionalCare 7000, Tamiflu, NBC Nightly News promo\n3:15:49 American College of Gastroenterology heartburn message, Philips Sonicare, Publishers Clearing House, Vicks NyQuil Cough, Fixodent, American Red Cross, Today promo, Extra Strength Tylenol, KCRA 3 promo\n3:22:23 Cadillac SRX, Oral-B ProfessionalCare 7000, Coricidin HBP, Viagra, Hidden Valley Ranch, Crest Whitestrips, Publishers Clearing House, Dateline NBC promo, MSNBC Lockup promo, NBC Nightly News promo\n\nCommercial breaks, October 19, 2000 (WXYZ):\n3:27:38 U.S. Chamber of Commerce ad on Debbie Stabenow, Gardner-White Furniture, Michigan Women Vote! ad opposing Mike Rogers, Detroit Lions Primetime promo\n3:37:15 WXYZ Action News at 6 promo, HAP, Michigan Republican State Committee ad opposing Debbie Stabenow, Gorman's, AFL-CIO ad on Spencer Abraham\n3:41:58 WXYZ Healthy Living promo, Oakwood Healthcare System, Belle Tire, Abraham Senate 2000 ad opposing Debbie Stabenow, BigNet and Covad DSL, Michigan Republican State Committee ad opposing Dianne Byrum, Yes on Proposal A, college football promo\n3:50:04 Forrest Gump promo, David Bonior for Congress, Al Gore for President, Business Roundtable ad on Congressman Levin, La-Z-Boy Furniture Galleries\n3:57:49 WXYZ Action News at 6 promo, No on Proposal 1, Gardner-White Furniture, Right to Life of Michigan Educational Fund, Debbie Stabenow for Senate, WXYZ Investigators promo\n4:05:23 The Oprah Winfrey Show promo, Bush-Cheney 2000, M-CARE, Michigan Republican State Committee ad opposing Debbie Stabenow, Entertainment Tonight promo, Live with Regis promo\n4:11:46 David Bonior for Congress, House of Blinds and Drapery, Clyde's, SelectCare, Yes on Proposal 1\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KCRA",
         "KXTV",
@@ -5493,7 +6008,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Detroit / Toledo Television — September 1999–September 2002 — WXYZ 7 (ABC) / WGTE 30 (PBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWXYZ 7 (ABC), Detroit, Michigan, and WGTE TV 30 (PBS), Toledo, Ohio. The main WXYZ recordings are from Thursday, September 9, 1999, the date shown on screen by Good Morning America and matched by that night's news coverage. The Frontline and BBC World News recording from WGTE is from September 8 or 9, 2002: this Frontline special first aired on September 8, and the BBC headlines look ahead to the Palestinian parliament session of September 9. The WGTE recording of a Nature episode is undated. That episode first aired on February 21, 1999. The Inside Edition segment at the end of the tape is from about September 1999, around the September 13 premiere of The Martin Short Show.\n\nThe picture is almost black from about 0:00:17 to 0:00:32, near the start of the tape. The sound continues.\n\nTape contents:\nWXYZ 7 (ABC), Detroit, morning of September 9, 1999: brief fragments, ABC promos and a WXYZ 7 Action News cut-in just before 8 a.m., with the first day of classes in Detroit after a teachers' strike, a pipe bomb found at the General Motors Pontiac Service Parts plant, weather with Mary Kay Kleist and SmarTraveler 7 traffic. It is followed by the first part of the 8 a.m. hour of Good Morning America with Charles Gibson and Diane Sawyer. Topics include 9/9/99 and worries about old computers, Bill Bradley's presidential campaign, the Waco investigation, East Timor, the Moscow apartment bombing, single-sex classrooms in Long Beach, homesickness among college freshmen, and TLC's video diary from rehearsals for the 1999 MTV Video Music Awards. A local WXYZ forecast is included.\n\nWXYZ 7 (ABC), Detroit, night of September 9, 1999: the late edition of WXYZ 7 Action News with Carolyn Clifford and Guy Gordon, joined at the top story, with weather by Jerry Hodak. Stories include student safety, the reopening of Detroit schools, the National Baptist Convention election, a rescue after the Athens earthquake, Y2K tests at Detroit Edison, Y2K and air travel, a federal gun buyback plan, Tropical Storm Floyd and new area code overlays for Metro Detroit. The recording then cuts to ABC News Nightline with Ted Koppel, \"The KGB Files,\" on defector Vasily Mitrokhin and the KGB records he copied. It has a report by John McWethy and interviews with former KGB general Oleg Kalugin and former CIA official Paul Redmond.\n\nWGTE TV 30 (PBS), Toledo, undated: the last part of the Nature episode \"Extraordinary Cats,\" with a cat behaviorist, a cat show, Tippi Hedren's Shambala big cat preserve, resident cats at a nursing home in Oswego, New York, and Scarlett, the Brooklyn cat who carried her kittens out of a fire.\n\nWGTE TV 30 (PBS), Toledo, September 8 or 9, 2002: Frontline, \"Campaign Against Terror,\" a two-hour special on the U.S. and world response to the September 11 attacks and the war in Afghanistan, joined at the opening title and complete through the end credits. It features Condoleezza Rice, Colin Powell, Paul Wolfowitz, Tony Blair, Pervez Musharraf, Hamid Karzai and U.S. Special Forces soldiers. It is followed by WGTE promos for overnight September 11 anniversary programs, a WGTE station ID and the opening of BBC World News, presented by WLIW New York, on the U.S. and Iraq.\n\nWXYZ 7 (ABC), Detroit, about September 1999: part of Inside Edition with Deborah Norville, with a report on a Columbine student starting at a new school and a backstage look at the first taping of The Martin Short Show with guest Billy Crystal. The recording stops during the Martin Short report.\n\nLocal and regional advertisers on WXYZ include Farmer Jack, D.O.C Optics, Metro Detroit Mercury dealers, the Fisher Theatre, La-Z-Boy Furniture Galleries and Michigan Opera Theatre.\n\nProgram start times:\n0:00:02 WXYZ 7, September 9, 1999: brief fragments and ABC promos\n0:00:57 WXYZ 7 Action News cut-in\n0:04:16 Good Morning America\n0:07:44 Good Morning America: news with Antonio Mora\n0:13:17 Good Morning America: weather with Tony Perkins, and local WXYZ forecast\n0:14:57 Good Morning America: college homesickness\n0:22:42 Good Morning America: TLC video diary\n0:28:43 WXYZ 7 Action News, late edition (joined in progress)\n0:36:28 Action News: Y2K tests and air travel\n0:38:55 Action News: weather\n0:41:58 Action News: new area codes\n0:42:57 ABC News Nightline: The KGB Files\n0:54:14 Nightline: Oleg Kalugin and Paul Redmond\n1:08:44 WGTE TV 30, undated: Nature, \"Extraordinary Cats\" (joined in progress)\n1:12:49 Nature: Tippi Hedren and Shambala\n1:18:34 Nature: nursing home cats\n1:24:05 Nature: Scarlett\n1:31:28 WGTE TV 30, September 8 or 9, 2002: Frontline, \"Campaign Against Terror\"\n3:29:16 BBC World News (opening only)\n3:31:30 Blank tape\n3:31:51 WXYZ 7, about September 1999: Inside Edition (joined in progress)\n3:37:31 Inside Edition: The Martin Short Show\n3:39:41 End of recording\n\nCommercial breaks, September 9, 1999 (WXYZ, morning):\n0:00:02 Franklin Group of Funds, WXYZ 7 Action News fragment, Good Morning America fragment, ABC World News Tonight promo, Wasteland promo\n0:02:58 Live promo (weekdays at 9 a.m.), Farmer Jack and Northwest Airlines WorldPerks, D.O.C Optics, Mumford\n0:20:02 Rice Chex, Maxwell House, Flonase, Fixodent, The Richter Center, WXYZ 7 Action News This Morning promo\n0:26:46 Walmart, Prilosec, Post Frosted Shredded Wheat, Dial\n\nCommercial breaks, September 9, 1999 (WXYZ, night):\n0:33:57 Citizens for Better Medicare, Stove Top Oven Classics, Walmart film developing, Delta Dental\n0:51:53 Mitsubishi Eclipse, AT&T One Rate, Good Morning America promo, OppenheimerFunds, Metro Detroit Mercury dealers, OppenheimerFunds\n1:00:20 MCI, Viagra, Toyota Camry, Microsoft, Politically Incorrect promo, Titanic at the Fisher Theatre\n\nPBS underwriting and promo breaks, September 8 or 9, 2002 (WGTE):\n3:23:09 Frontline website, promo for The Man Who Knew, PBS Home Video, end credits, John D. and Catherine T. MacArthur Foundation, Corporation for Public Broadcasting, Frontline 20th anniversary, PBS ID\n3:26:00 WGTE promos for Heroes of Ground Zero, Frontline: Faith and Doubt at Ground Zero and A Requiem for September 11, PBS membership message with Meryl Streep, WGTE station ID\n3:29:16 The Freeman Foundation, PricewaterhouseCoopers, Barclays Capital\n\nCommercial breaks, about September 1999 (WXYZ, Inside Edition):\n3:34:31 Band-Aid, Inside Edition promo, La-Z-Boy Furniture Galleries, Jell-O, Philadelphia Flavors, Neosporin, Michigan Opera Theatre, WXYZ 7 Action News This Morning promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWXYZ 7 (ABC), Detroit, Michigan, and WGTE TV 30 (PBS), Toledo, Ohio. The main WXYZ recordings are from Thursday, September 9, 1999, the date shown on screen by Good Morning America and matched by that night's news coverage. The Frontline and BBC World News recording from WGTE is from September 8 or 9, 2002: this Frontline special first aired on September 8, and the BBC headlines look ahead to the Palestinian parliament session of September 9. The WGTE recording of a Nature episode is undated. That episode first aired on February 21, 1999. The Inside Edition segment at the end of the tape is from about September 1999, around the September 13 premiere of The Martin Short Show.\n\nThe picture is almost black from about 0:00:17 to 0:00:32, near the start of the tape. The sound continues.\n\nTape contents:\nWXYZ 7 (ABC), Detroit, morning of September 9, 1999: brief fragments, ABC promos and a WXYZ 7 Action News cut-in just before 8 a.m., with the first day of classes in Detroit after a teachers' strike, a pipe bomb found at the General Motors Pontiac Service Parts plant, weather with Mary Kay Kleist and SmarTraveler 7 traffic. It is followed by the first part of the 8 a.m. hour of Good Morning America with Charles Gibson and Diane Sawyer. Topics include 9/9/99 and worries about old computers, Bill Bradley's presidential campaign, the Waco investigation, East Timor, the Moscow apartment bombing, single-sex classrooms in Long Beach, homesickness among college freshmen, and TLC's video diary from rehearsals for the 1999 MTV Video Music Awards. A local WXYZ forecast is included.\n\nWXYZ 7 (ABC), Detroit, night of September 9, 1999: the late edition of WXYZ 7 Action News with Carolyn Clifford and Guy Gordon, joined at the top story, with weather by Jerry Hodak. Stories include student safety, the reopening of Detroit schools, the National Baptist Convention election, a rescue after the Athens earthquake, Y2K tests at Detroit Edison, Y2K and air travel, a federal gun buyback plan, Tropical Storm Floyd and new area code overlays for Metro Detroit. The recording then cuts to ABC News Nightline with Ted Koppel, \"The KGB Files,\" on defector Vasily Mitrokhin and the KGB records he copied. It has a report by John McWethy and interviews with former KGB general Oleg Kalugin and former CIA official Paul Redmond.\n\nWGTE TV 30 (PBS), Toledo, undated: the last part of the Nature episode \"Extraordinary Cats,\" with a cat behaviorist, a cat show, Tippi Hedren's Shambala big cat preserve, resident cats at a nursing home in Oswego, New York, and Scarlett, the Brooklyn cat who carried her kittens out of a fire.\n\nWGTE TV 30 (PBS), Toledo, September 8 or 9, 2002: Frontline, \"Campaign Against Terror,\" a two-hour special on the U.S. and world response to the September 11 attacks and the war in Afghanistan, joined at the opening title and complete through the end credits. It features Condoleezza Rice, Colin Powell, Paul Wolfowitz, Tony Blair, Pervez Musharraf, Hamid Karzai and U.S. Special Forces soldiers. It is followed by WGTE promos for overnight September 11 anniversary programs, a WGTE station ID and the opening of BBC World News, presented by WLIW New York, on the U.S. and Iraq.\n\nWXYZ 7 (ABC), Detroit, about September 1999: part of Inside Edition with Deborah Norville, with a report on Columbine student Bree Pasquale starting at a new school and a backstage look at the first taping of The Martin Short Show with guest Billy Crystal. The recording stops during the Martin Short report.\n\nLocal and regional advertisers on WXYZ include Farmer Jack, D.O.C Optics, Metro Detroit Mercury dealers, the Fisher Theatre, La-Z-Boy Furniture Galleries and Michigan Opera Theatre.\n\nProgram start times:\n0:00:02 WXYZ 7, September 9, 1999: brief fragments and ABC promos\n0:00:57 WXYZ 7 Action News cut-in\n0:04:16 Good Morning America\n0:07:44 Good Morning America: news with Antonio Mora\n0:13:17 Good Morning America: weather with Tony Perkins, and local WXYZ forecast\n0:14:57 Good Morning America: college homesickness\n0:22:42 Good Morning America: TLC video diary\n0:28:43 WXYZ 7 Action News, late edition (joined in progress)\n0:36:28 Action News: Y2K tests and air travel\n0:38:55 Action News: weather\n0:41:58 Action News: new area codes\n0:42:57 ABC News Nightline: The KGB Files\n0:54:14 Nightline: Oleg Kalugin and Paul Redmond\n1:08:44 WGTE TV 30, undated: Nature, \"Extraordinary Cats\" (joined in progress)\n1:12:49 Nature: Tippi Hedren and Shambala\n1:18:34 Nature: nursing home cats\n1:24:05 Nature: Scarlett\n1:31:28 WGTE TV 30, September 8 or 9, 2002: Frontline, \"Campaign Against Terror\"\n3:29:16 BBC World News (opening only)\n3:31:30 Blank tape\n3:31:51 WXYZ 7, about September 1999: Inside Edition (joined in progress)\n3:37:31 Inside Edition: The Martin Short Show\n3:39:41 End of recording\n\nCommercial breaks, September 9, 1999 (WXYZ, morning):\n0:00:02 Franklin Group of Funds, WXYZ 7 Action News fragment, Good Morning America fragment, ABC World News Tonight promo, Wasteland promo\n0:02:58 Live promo (weekdays at 9 a.m.), Farmer Jack and Northwest Airlines WorldPerks, D.O.C Optics, Mumford\n0:20:02 Rice Chex, Maxwell House, Flonase, Fixodent, The Richter Center, WXYZ 7 Action News This Morning promo\n0:26:46 Walmart, Prilosec, Post Frosted Shredded Wheat, Dial\n\nCommercial breaks, September 9, 1999 (WXYZ, night):\n0:33:57 Citizens for Better Medicare, Stove Top Oven Classics, Walmart film developing, Delta Dental\n0:51:53 Mitsubishi Eclipse, AT&T One Rate, Good Morning America promo, OppenheimerFunds, Metro Detroit Mercury dealers, OppenheimerFunds\n1:00:20 MCI, Viagra, Toyota Camry, Microsoft, Politically Incorrect promo, Titanic at the Fisher Theatre\n\nPBS underwriting and promo breaks, September 8 or 9, 2002 (WGTE):\n3:23:09 Frontline website, promo for The Man Who Knew, PBS Home Video, end credits, John D. and Catherine T. MacArthur Foundation, Corporation for Public Broadcasting, Frontline 20th anniversary, PBS ID\n3:26:00 WGTE promos for Heroes of Ground Zero, Frontline: Faith and Doubt at Ground Zero and A Requiem for September 11, PBS membership message with Meryl Streep, WGTE station ID\n3:29:16 The Freeman Foundation, PricewaterhouseCoopers, Barclays Capital\n\nCommercial breaks, about September 1999 (WXYZ, Inside Edition):\n3:34:31 Band-Aid, Inside Edition promo, La-Z-Boy Furniture Galleries, Jell-O, Philadelphia Flavors, Neosporin, Michigan Opera Theatre, WXYZ 7 Action News This Morning promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "WXYZ",
         "WGTE"
@@ -5702,6 +6217,298 @@
           "file": "rewind-sacramento-multi-detroit-toledo-1998-2002-t0076.mp4",
           "seconds": 22349.85
         }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 4,
+          "kind": "show",
+          "text": "Dateline NBC – The Man Who Knew Too Much (Sharee Miller / Bruce Miller murder case, Hoda Kotb; joined in progress)"
+        },
+        {
+          "t": 409,
+          "end": 537,
+          "kind": "ads",
+          "text": "Stouffer's Lean Cuisine, Nivea Q10 Plus, Mail Boxes Etc., Panic Room (Columbia Pictures movie trailer), Hungry Howie's Pizza, Dateline NBC promo"
+        },
+        {
+          "t": 543,
+          "end": 703,
+          "kind": "ads",
+          "text": "The Hartford, Verizon Wireless, Kmart, Toyota Corolla, NBC promo (ER), Dateline NBC promo"
+        },
+        {
+          "t": 1493,
+          "end": 1649,
+          "kind": "ads",
+          "text": "Today promo, NBC Nightly News promo, WDIV Local 4 news promo, General Motors, MSN, Metro Detroit Ford Dealers (Explorer), The Great Indoors, WDIV Local 4 weather promo"
+        },
+        {
+          "t": 1662,
+          "end": 1813,
+          "kind": "ads",
+          "text": "RE/MAX, Garnier Nutrisse, Yoplait Whips, Microsoft .NET, NBC promo (Ed, The West Wing, Law & Order)"
+        },
+        {
+          "t": 2561,
+          "end": 2811,
+          "kind": "ads",
+          "text": "MetLife, JCPenney, Nexium, Tide, NBC promo (The Tonight Show), NBC promo (Law & Order: SVU), Today promo, Dateline NBC promo"
+        },
+        {
+          "t": 2829,
+          "end": 2857,
+          "kind": "ads",
+          "text": "WDIV Local 4 news promo"
+        },
+        {
+          "t": 3372,
+          "end": 3399,
+          "kind": "ads",
+          "text": "NBC promo (The Tonight Show with Jay Leno), WDIV Local 4 news promo"
+        },
+        {
+          "t": 3399,
+          "kind": "show",
+          "text": "When a Killer Calls: A Dateline Special – reporter Jim Greenhill, Kevin Foster and the Lords of Chaos (joined in progress)"
+        },
+        {
+          "t": 4168,
+          "end": 4339,
+          "kind": "ads",
+          "text": "Ford, Viagra, Pepperidge Farm Sausalito, E.T. The Extra-Terrestrial, McDonald's, Honey Nut Cheerios, NBC promo (E.T. 20th Anniversary Special)"
+        },
+        {
+          "t": 4349,
+          "end": 4446,
+          "kind": "ads",
+          "text": "NBC promo (Weakest Link), NBC promo (Law & Order: Criminal Intent), Henry Ford Health System, Value City"
+        },
+        {
+          "t": 5089,
+          "end": 5241,
+          "kind": "ads",
+          "text": "Sprint PCS, T.G.I. Friday's, Scott Tissue, GE Reveal, Prego, Mitsubishi Eclipse, NBC promo (Providence), TNBC promo"
+        },
+        {
+          "t": 5251,
+          "end": 5402,
+          "kind": "ads",
+          "text": "Cingular Wireless, Sensodyne, Pepperidge Farm Milano, Lotrimin Ultra, Butterball, Microsoft .NET, NBC promo (The Matthew Shepard Story), NBC promo (Crossing Jordan)"
+        },
+        {
+          "t": 6135,
+          "end": 6453,
+          "kind": "ads",
+          "text": "Nissan Altima, The Hunchback of Notre Dame II, Stouffer's, Walt Disney World, United States Postal Service, NBC promo (Weakest Link), NBC promo (Saturday Night Live), Dateline NBC promo, CNBC promo (Senior PGA Tour), MSNBC.com, CVS, Chi-Chi's, Big Lots, WDIV Local 4 promo"
+        },
+        {
+          "t": 7034,
+          "end": 7225,
+          "kind": "ads",
+          "text": "Imodium Advanced, Bausch & Lomb ReNu No Rub, Burlington Coat Factory, Mitsubishi Eclipse, Ethan Allen, AOL, MSNBC promo (Silicon Summit III)"
+        },
+        {
+          "t": 7818,
+          "end": 8106,
+          "kind": "ads",
+          "text": "Toyota, Olive Garden, Flonase, Pillsbury, Jimmy Dean, Sprint PCS, NBC promo (The Matthew Shepard Story), NBC promo (Frasier, Watching Ellie), NBC promo (Law & Order: Criminal Intent), NBC Nightly News promo, Kohl's, Fantastic Sams, Juicy Juice, Henry Ford Health System sponsorship"
+        },
+        {
+          "t": 8697,
+          "end": 8878,
+          "kind": "ads",
+          "text": "Microsoft .NET, Plavix, Glade Plug-Ins, Infusium 23, Clairol Herbal Essences Hair Color, Janus"
+        },
+        {
+          "t": 9315,
+          "end": 9520,
+          "kind": "ads",
+          "text": "NBC promo (Crossing Jordan), TNBC promo (City Guys), WDIV Local 4 news promo, Big Lots, Old Country Buffet, Cadillac DeVille, WDIV Local 4 promo (Confronting Colon Cancer), Today promo, Dateline NBC promo"
+        },
+        {
+          "t": 9538,
+          "end": 9700,
+          "kind": "ads",
+          "text": "Mitsubishi Eclipse, T.G.I. Friday's, Febreze, Scott Tissue, Yoplait Whips, NBC promo (Bay Hill Invitational), NBC The More You Know PSA (anti-violence)"
+        },
+        {
+          "t": 10407,
+          "kind": "show",
+          "text": "Dateline NBC – Waterspout hits the yacht Nicorette in the Sydney to Hobart race (Edie Magnus)"
+        },
+        {
+          "t": 11170,
+          "end": 11292,
+          "kind": "ads",
+          "text": "Capital One, KFC, Max Factor Lipfinity, Office Depot, SBC"
+        },
+        {
+          "t": 11345,
+          "end": 11507,
+          "kind": "ads",
+          "text": "GMC Envoy XL, Mail Boxes Etc., Brawny, Revlon High Dimension, Sharpie, Today promo, NBC promo (Boomtown)"
+        },
+        {
+          "t": 11507,
+          "kind": "show",
+          "text": "Dateline NBC – internet child modeling websites (Victoria Corderi)"
+        },
+        {
+          "t": 12382,
+          "end": 12509,
+          "kind": "ads",
+          "text": "NBC Nightly News promo, Arby's, Petco, Jennie-O Turkey Store, Greektown Casino, WDIV Local 4 promo (Decision 2002)"
+        },
+        {
+          "t": 12509,
+          "kind": "show",
+          "text": "WDIV Local 4 – Decision 2002 instant update (Michigan primary results)"
+        },
+        {
+          "t": 12842,
+          "kind": "show",
+          "text": "Dateline NBC – Separation of the conjoined Guatemalan twins Maria Teresa and Maria de Jesus"
+        },
+        {
+          "t": 13124,
+          "end": 13367,
+          "kind": "ads",
+          "text": "Sprint PCS, Hallmark, Degree, Suave, Clarinex, Target, NBC promo (The Tonight Show), NBC promo (Law & Order: Criminal Intent / Crime & Punishment), Dateline NBC promo"
+        },
+        {
+          "t": 13390,
+          "end": 13527,
+          "kind": "ads",
+          "text": "WDIV Local 4 news promo, Verizon Wireless, Advil Liqui-Gels, Physique, KFC, Parents. The Anti-Drug PSA"
+        },
+        {
+          "t": 13829,
+          "end": 13876,
+          "kind": "ads",
+          "text": "NBC promo (The Tonight Show), Cedar Point (Millennium Force)"
+        },
+        {
+          "t": 13876,
+          "kind": "show",
+          "text": "WDIV Local 4 – Local First News at 11, Decision 2002"
+        },
+        {
+          "t": 14010,
+          "kind": "show",
+          "text": "WXYZ Channel 7 Action News at 11 – Michigan primary election coverage"
+        },
+        {
+          "t": 14215,
+          "end": 14360,
+          "kind": "ads",
+          "text": "WXYZ promo (Oprah), Ford Super Duty, National City, Greektown Casino, Mitsubishi, WXYZ Action News promo"
+        },
+        {
+          "t": 14909,
+          "end": 15030,
+          "kind": "ads",
+          "text": "Meijer, Metro Detroit Ford Dealers, Mervyn's, Discount Tire Co."
+        },
+        {
+          "t": 15594,
+          "kind": "show",
+          "text": "ABC News Nightline – West Nile virus (Chris Bury)"
+        },
+        {
+          "t": 16152,
+          "end": 16289,
+          "kind": "ads",
+          "text": "Circuit City, Empire Carpet, ABC promo (ICU), WXYZ weather promo (Doppler 7), Woodward Dream Cruise"
+        },
+        {
+          "t": 16604,
+          "end": 16770,
+          "kind": "ads",
+          "text": "Staples, Imodium A-D, Farmers Insurance, Sprint PCS, ABC promo (World News Tonight), Lincoln Town Car (Bob Maxey Lincoln, Roseville), Cadillac CTS"
+        },
+        {
+          "t": 16810,
+          "kind": "show",
+          "text": "60 Minutes – Fat City, the weight-loss centers of Durham, North Carolina (Morley Safer; joined in progress)"
+        },
+        {
+          "t": 17524,
+          "end": 17722,
+          "kind": "ads",
+          "text": "Nissan Xterra, United States Postal Service, H&R Block, CBS promo (The Education of Max Bickford, Entrapment), CBS promo (The Guardian), HomeTown Buffet, Chrysler Concorde, WTOL talk show promo"
+        },
+        {
+          "t": 17722,
+          "kind": "show",
+          "text": "60 Minutes – College athletes and the Collegiate Athletes Coalition (Lesley Stahl)"
+        },
+        {
+          "t": 18023,
+          "kind": "show",
+          "text": "Time-Life Guitar Rock infomercial (joined in progress)"
+        },
+        {
+          "t": 18669,
+          "end": 18763,
+          "kind": "ads",
+          "text": "Leo Marks, Benway, Philips Diamond Center (Westgate area jewelers loans), Craftmatic, WTOL promo (Changing America: Families Coping), WTOL promo (AM Saturday)"
+        },
+        {
+          "t": 18763,
+          "kind": "show",
+          "text": "WTOL Toledo 11 sign-off and national anthem"
+        },
+        {
+          "t": 19660,
+          "end": 19700,
+          "kind": "ads",
+          "text": "The Church of Jesus Christ of Latter-day Saints (Book of Mormon)"
+        },
+        {
+          "t": 19700,
+          "kind": "show",
+          "text": "WCW Monday Nitro – Hollywood Hogan, Eric Bischoff and Randy Savage; Savage accepts a steel cage match at Uncensored"
+        },
+        {
+          "t": 20267,
+          "end": 20449,
+          "kind": "ads",
+          "text": "Slim Jim, America Online, Croissant Pockets, TNT promo (Uncommon Valor), Shake 'n Bake, Cool Whip, Mentos, TNT MonsterVision promo (Immortal Combat), The Church of Jesus Christ of Latter-day Saints (Family Answers)"
+        },
+        {
+          "t": 20609,
+          "kind": "show",
+          "text": "WCW Monday Nitro – Ultimo Dragon vs. Kaz Hayashi"
+        },
+        {
+          "t": 20923,
+          "end": 21104,
+          "kind": "ads",
+          "text": "Carnival Cruise Lines WCW cruise, TNT promo (Babylon 5), Wild Things, Visine, Slim Jim, Minwax, Twix"
+        },
+        {
+          "t": 21215,
+          "kind": "show",
+          "text": "WCW Monday Nitro – Raven vs. Chris Benoit (Raven's Rules)"
+        },
+        {
+          "t": 21588,
+          "end": 21733,
+          "kind": "ads",
+          "text": "The Big Lebowski, Extra gum, TNT promo (Friday Nitro), Reader's Digest Foods That Harm, Foods That Heal, Turner Classic Movies promo"
+        },
+        {
+          "t": 21733,
+          "kind": "show",
+          "text": "WCW Monday Nitro – second hour, Nitro Girls, Chris Jericho vs. Lenny Lane for the Cruiserweight title"
+        },
+        {
+          "t": 22209,
+          "end": 22349,
+          "kind": "ads",
+          "text": "WCW live events, Burger King Rugrats chicken tenders, Sports Illustrated, Alka-Seltzer Plus"
+        }
       ]
     },
     {
@@ -5709,7 +6516,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Detroit Television — August–September 2001 — WWJ 62 (CBS) / WXYZ 7 (ABC) — Off-Air VHS Recording",
-      "description": "Unedited VHS recording digitized from a home-recorded tape. About 16 minutes near the end of the tape are missing from this capture, as described below.\n\nWWJ 62 (CBS) and WXYZ 7 (ABC), Detroit, Michigan. In tape order, the recordings are from Friday, August 24, 2001; Friday, August 31, 2001; and Monday, September 24, 2001, continuing past midnight into September 25. The dates come from the programs themselves, their promos and news stories, on-screen dates, and published broadcast records.\n\nThe picture and sound are missing from 5:54:01 to 6:09:42, when the passthrough recorder in the capture chain shut off while the tape kept playing. They drop out again from about 6:10:32 to 6:10:52 and from about 6:11:06 to 6:11:23, and messages from the recorder cover part of the picture at times between 6:09:42 and 6:11:29. The picture has heavy static throughout, and color also drops in and out from 3:38:34 to the end.\n\nTape contents:\nWWJ 62 (CBS), Detroit, August 24, 2001: Breaking the News, a two-hour CBS special on the history of television news, joined in progress and running into the end credits. Journalists recall reporting from war zones, asking hard questions, Vietnam, Sarajevo, Iran-Contra, Tiananmen Square, interviews with world leaders, the Gulf War and the moon landing. Those featured include Christiane Amanpour, Jon Alpert, Ed Bradley, Dan Rather, Barbara Walters, Mike Wallace, Sam Donaldson, Ted Koppel, Morley Safer, Bob Simon, Bernard Shaw and Walter Cronkite.\n\nIt is followed by 48 Hours, \"Dad's Double Life,\" an updated repeat hosted by Dan Rather, and the opening of 62 CBS News at 11.\n\nWXYZ 7 (ABC), Detroit, August 31, 2001: 20/20 with Barbara Walters, joined during its first report. Reports cover allegations of student abuse at the Groton School in Massachusetts, radio host Larry Elder and his book The Ten Things You Can't Say in America (John Stossel), and a Men's Health contest on skin aging (Bill Ritter). It runs into the end credits.\n\nWXYZ 7 (ABC), Detroit, September 24, 2001: the fourth quarter of Monday Night Football, with the Green Bay Packers beating the Washington Redskins 37-0 at Lambeau Field, two weeks after the September 11 attacks. Al Michaels, Dan Fouts and Dennis Miller call the game.\n\nIt is followed by Channel 7 Action News at 11, under the title \"America Fights Back,\" with Guy Gordon and Diana Lewis. Stories include the freeze on suspected terrorist assets, a statement from Osama bin Laden, Michigan Air National Guard troops leaving Selfridge, stolen flags in southwest Detroit, discrimination against Arab American air travelers, and waits at the Detroit-Windsor border. Jerry Hodak has the weather. Don Shane has sports, with the Lions' quarterbacks, the Red Wings, the Tigers and Barry Bonds's 67th home run.\n\nABC News Nightline with Ted Koppel follows, on tracing the money behind terrorism, with Jonathan Winer and Michael Bromwich. The last full program is Politically Incorrect with Bill Maher, on racial profiling and free speech after September 11, with Michael Eric Dyson, Holland Taylor, Kerri Houston and Tom Smothers. The capture drops out during a commercial break late in the program. When it returns, there are local spots and the opening minutes of a Mad About You rerun, \"Yoko Said,\" cut off by the end of the tape.\n\nLocal and regional advertisers include Wallside Windows, Art Van, Value City, Gardner-White, Clyde's Carpet, Hanson's, Ram's Horn, The Jewelry Factory in Livonia, D.O.C, Marshall Field's, Metro Detroit Ford Dealers, UAW-Visteon, the City of Detroit Department of Elections, Focus: HOPE and MIChild.\n\nProgram start times:\n0:00:05 WWJ 62, August 24, 2001: Breaking the News (joined in progress), journalists in combat zones\n0:16:05 Breaking the News: asking hard questions\n0:30:48 Breaking the News: Vietnam\n0:46:09 Breaking the News: Sarajevo, Iran-Contra, Tiananmen Square\n0:59:57 Breaking the News: interviewing world leaders\n1:14:13 Breaking the News: the Gulf War\n1:25:27 Breaking the News: covering suffering\n1:37:19 Breaking the News: the space program\n1:43:03 48 Hours, \"Dad's Double Life\"\n2:43:00 62 CBS News at 11 (opening only)\n2:44:31 WXYZ 7, August 31, 2001: 20/20, Groton School (joined in progress)\n3:00:39 20/20: Larry Elder\n3:15:35 20/20: skin aging contest\n3:38:34 WXYZ 7, September 24, 2001: Monday Night Football, Redskins at Packers (joined in the fourth quarter)\n4:18:38 Channel 7 Action News at 11\n4:38:13 Action News: weather\n4:48:40 Action News: sports\n4:53:12 ABC News Nightline\n5:24:48 Politically Incorrect\n5:54:01 Picture and sound missing\n6:09:42 WXYZ 7, September 25, 2001: local spots\n6:10:28 Mad About You, \"Yoko Said\" (with further dropouts)\n6:12:36 End of recording\n\nCommercial breaks, August 24, 2001 (WWJ):\n0:11:49 Nexium, Sears, Glade PlugIns, I Can't Believe It's Not Butter! Sweet Cream & Calcium, ThermaSilk, Office Depot, The Education of Max Bickford promo, City of Detroit Department of Elections, Marshall Field's, 62 CBS News promo, Late Show promo\n0:27:21 Staples, Capital One, Scrubbing Bubbles, Dentyne Ice, Maytag Gemini, Sprint PCS, Burlington Coat Factory, NEC Invitational golf promo, Danny promo\n0:41:22 Sears, Rogaine for Women, Oral-B CrossAction, Duracell, Surpass, Arm & Hammer, The Curse of the Jade Scorpion, 48 Hours promo, The Guardian promo, Wallside Windows, Michigan Department of Career Development, Dodge Caravan, 62 CBS News promo, The Agency promo\n0:56:25 Celebrex, Verizon Wireless, Target, Georgia-Pacific, Vagisil Cleansing Foam, The Amazing Race promo\n1:09:56 Ziploc Easy Zipper, JCPenney, Jell-O, Honey Nut Chex, Bayer, Office Depot, 62 CBS News at 11 promo, D.O.C, Tombstone, 62 CBS News promo, The Guardian promo\n1:22:36 JCPenney, KFC, Advair, Lubriderm Skin Firming Lotion, JCPenney, NFL.com\n1:35:34 60 Minutes promo, The Last Don II promo, Burlington Coat Factory, Maxwell House, Clorox, RadioShack\n1:40:43 48 Hours promo, The Amazing Race promo, Wallside Windows, Art Van, Value City, 62 CBS News promo, Late Show promo\n1:52:09 JCPenney, Duracell, Rogaine, LensCrafters, Colgate Total, Brita, Applebee's, Body Smarts, Big Brother promo, Citizen Baines promo\n2:05:20 OfficeMax, Ragu Express, Minwax, Aleve, Verizon Wireless, Honda, Burlington Coat Factory\n2:14:16 Sears, Red Lobster, The Curse of the Jade Scorpion, Just For Men, 48 Hours promo, CBS Evening News promo, 60 Minutes II promo, Late Show promo, The Late Late Show promo, The Guardian promo, Chrysler and Jeep Superstores, 62 CBS News at 11 promo, Tim Hortons, Value City, SkyTel, 62 CBS News promo\n2:24:29 I Can't Believe It's Not Butter!, ThermaSilk, Flonase, Ensure, Hidden Valley, JCPenney, 60 Minutes promo, The Agency promo, The Education of Max Bickford promo, Metro Detroit Ford Dealers, Marshall Field's, Bob Evans Snackwiches, Crossing Over with John Edward promo\n2:32:38 62 CBS News at 11 promo, Burlington Coat Factory, Sprint PCS, LensCrafters, Listerine, RadioShack\n2:42:21 Late Show promo, 62 CBS News at 11 promo\n\nCommercial breaks, August 31, 2001 (WXYZ):\n2:57:14 JCPenney, Aquafresh, United States Postal Service, South Pacific DVD, Hoover WindTunnel, Sprint, 20/20 promo, Thieves promo\n3:10:43 American Express Travelers Cheques, RadioShack, Dove Nutrium, Burlington Coat Factory, Action News at 11 promo, The Big Ten Ticket promo, Orkin, Value City Furniture, EarthGrains, Doppler 7000 promo, World News Tonight promo, Alias promo\n3:23:43 Thieves promo, Kellogg's Frosted Mini-Wheats, IBM ThinkPad, Tylenol, Sears, Aflac, 20/20 promo, World News Tonight promo, Monday Night Football promo, Once and Again promo, Thomasville, Northwest Airlines\n3:34:27 Action News promo, Federal Citizen Information Center (Pueblo) PSA, Hoover WindTunnel, Abreva, Target\n\nCommercial breaks, September 24, 2001 (WXYZ):\n3:44:07 Dodge Ram, McDonald's, NFL and United Way PSA, Spin City promo\n3:55:55 Sega Sports, Ford Trucks, Philly promo, college football promo\n4:02:06 Ford F-Series Super Duty, Training Day, Olive Garden, Goodyear, Thieves promo\n4:07:49 Subway, The Last Castle, Capital One, Thieves promo\n4:12:58 RadioShack, Taco Bell\n4:16:37 ABC Tuesday premieres promo, Circuit City, Sears Craftsman, Wendy's\n4:29:53 Action News promo, Saab 9-5, T.J. Maxx, General Motors, Ram's Horn\n4:35:56 Iyanla promo, General Motors, UAW-Visteon, Nightline promo, Chrysler minivans\n4:42:15 Action News promo, Corian, Michigan Lottery results, Ford F-Series, Oprah promo\n4:46:05 American Red Cross, Hanson's, Saab 9-5, Arby's\n5:01:07 Chevrolet Silverado, Pfizer, World News Tonight promo, Clyde's Carpet, IHOP\n5:08:33 MasterCard, Mitsubishi Lancer, Prevacid, Politically Incorrect promo, Bally Total Fitness, Gardner-White\n5:17:21 Ford, Lincoln and Mercury Quality Care, ING, Wallside Windows, MSN, WXYZ promo, Focus: HOPE Walk 2001\n5:22:35 ABC News promo, Spin City promo, Corian, Wallside Windows, Clyde's Carpet, Iyanla promo\n5:32:59 One A Day Active, Trojan, Claritin, Don't Say a Word, Philly promo, Loan Giant, America's Best\n5:44:59 Classical Hits, Dharma & Greg promo, The Jewelry Factory, Gardner-White, MIChild\n5:51:26 The Last Castle, Nasonex, Spin City promo, Iyanla promo, WXYZ promo, The Church of Jesus Christ of Latter-day Saints, WXYZ website promo (cut off)\n6:09:42 ASPCA PSA (end only), Focus: HOPE Walk 2001, Action News promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → Panasonic DMR-ES15 (passthrough) → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Unedited VHS recording digitized from a home-recorded tape. About 16 minutes near the end of the tape are missing from this capture, as described below.\n\nWWJ 62 (CBS) and WXYZ 7 (ABC), Detroit, Michigan. In tape order, the recordings are from Friday, August 24, 2001; Friday, August 31, 2001; and Monday, September 24, 2001, continuing past midnight into September 25. The dates come from the programs themselves, their promos and news stories, on-screen dates, and published broadcast records.\n\nThe picture and sound are missing from 5:54:01 to 6:09:42, when the passthrough recorder in the capture chain shut off while the tape kept playing. They drop out again from about 6:10:32 to 6:10:52 and from about 6:11:06 to 6:11:23, and messages from the recorder cover part of the picture at times between 6:09:42 and 6:11:29. The picture has heavy static throughout, and color also drops in and out from 3:38:34 to the end.\n\nTape contents:\nWWJ 62 (CBS), Detroit, August 24, 2001: Breaking the News, a two-hour CBS special on the history of television news, joined in progress and running into the end credits. Journalists recall reporting from war zones, asking hard questions, Vietnam, Sarajevo, Iran-Contra, Tiananmen Square, interviews with world leaders, the Gulf War and the moon landing. Those featured include Christiane Amanpour, Jon Alpert, Ed Bradley, Dan Rather, Barbara Walters, Mike Wallace, Sam Donaldson, Ted Koppel, Morley Safer, Bob Simon, Bernard Shaw and Walter Cronkite.\n\nIt is followed by 48 Hours, \"Dad's Double Life,\" an updated repeat hosted by Dan Rather, on Patrick Welsh of Ohio, who faked his suicide in 1983 and was found years later living in Galveston, Texas, as Tim Kingsbury, and the opening of 62 CBS News at 11.\n\nWXYZ 7 (ABC), Detroit, August 31, 2001: 20/20 with Barbara Walters, joined during its first report. Reports cover the allegations of former student Zeke Hawkins that he was sexually abused by other students at the Groton School in Massachusetts, radio host Larry Elder and his book The Ten Things You Can't Say in America (John Stossel), and a Men's Health contest on skin aging (Bill Ritter). It runs into the end credits.\n\nWXYZ 7 (ABC), Detroit, September 24, 2001: the fourth quarter of Monday Night Football, with the Green Bay Packers beating the Washington Redskins 37-0 at Lambeau Field, two weeks after the September 11 attacks. Al Michaels, Dan Fouts and Dennis Miller call the game.\n\nIt is followed by Channel 7 Action News at 11, under the title \"America Fights Back,\" with Guy Gordon and Diana Lewis. Stories include the freeze on suspected terrorist assets, a statement from Osama bin Laden, Michigan Air National Guard troops leaving Selfridge, stolen flags in southwest Detroit, discrimination against Arab American air travelers, and waits at the Detroit-Windsor border. Jerry Hodak has the weather. Don Shane has sports, with the Lions' quarterbacks, the Red Wings, the Tigers and Barry Bonds's 67th home run.\n\nABC News Nightline with Ted Koppel follows, on tracing the money behind terrorism, with Jonathan Winer and Michael Bromwich. The last full program is Politically Incorrect with Bill Maher, on racial profiling and free speech after September 11, with Michael Eric Dyson, Holland Taylor, Kerri Houston and Tom Smothers. The capture drops out during a commercial break late in the program. When it returns, there are local spots and the opening minutes of a Mad About You rerun, \"Yoko Said,\" cut off by the end of the tape.\n\nLocal and regional advertisers include Wallside Windows, Art Van, Value City, Gardner-White, Clyde's Carpet, Hanson's, Ram's Horn, The Jewelry Factory in Livonia, D.O.C, Marshall Field's, Metro Detroit Ford Dealers, UAW-Visteon, the City of Detroit Department of Elections, Focus: HOPE and MIChild.\n\nProgram start times:\n0:00:05 WWJ 62, August 24, 2001: Breaking the News (joined in progress), journalists in combat zones\n0:16:05 Breaking the News: asking hard questions\n0:30:48 Breaking the News: Vietnam\n0:46:09 Breaking the News: Sarajevo, Iran-Contra, Tiananmen Square\n0:59:57 Breaking the News: interviewing world leaders\n1:14:13 Breaking the News: the Gulf War\n1:25:27 Breaking the News: covering suffering\n1:37:19 Breaking the News: the space program\n1:43:03 48 Hours, \"Dad's Double Life\"\n2:43:00 62 CBS News at 11 (opening only)\n2:44:31 WXYZ 7, August 31, 2001: 20/20, Groton School (joined in progress)\n3:00:39 20/20: Larry Elder\n3:15:35 20/20: skin aging contest\n3:38:34 WXYZ 7, September 24, 2001: Monday Night Football, Redskins at Packers (joined in the fourth quarter)\n4:18:38 Channel 7 Action News at 11\n4:38:13 Action News: weather\n4:48:40 Action News: sports\n4:53:12 ABC News Nightline\n5:24:48 Politically Incorrect\n5:54:01 Picture and sound missing\n6:09:42 WXYZ 7, September 25, 2001: local spots\n6:10:28 Mad About You, \"Yoko Said\" (with further dropouts)\n6:12:36 End of recording\n\nCommercial breaks, August 24, 2001 (WWJ):\n0:11:49 Nexium, Sears, Glade PlugIns, I Can't Believe It's Not Butter! Sweet Cream & Calcium, ThermaSilk, Office Depot, The Education of Max Bickford promo, City of Detroit Department of Elections, Marshall Field's, 62 CBS News promo, Late Show promo\n0:27:21 Staples, Capital One, Scrubbing Bubbles, Dentyne Ice, Maytag Gemini, Sprint PCS, Burlington Coat Factory, NEC Invitational golf promo, Danny promo\n0:41:22 Sears, Rogaine for Women, Oral-B CrossAction, Duracell, Surpass, Arm & Hammer, The Curse of the Jade Scorpion, 48 Hours promo, The Guardian promo, Wallside Windows, Michigan Department of Career Development, Dodge Caravan, 62 CBS News promo, The Agency promo\n0:56:25 Celebrex, Verizon Wireless, Target, Georgia-Pacific, Vagisil Cleansing Foam, The Amazing Race promo\n1:09:56 Ziploc Easy Zipper, JCPenney, Jell-O, Honey Nut Chex, Bayer, Office Depot, 62 CBS News at 11 promo, D.O.C, Tombstone, 62 CBS News promo, The Guardian promo\n1:22:36 JCPenney, KFC, Advair, Lubriderm Skin Firming Lotion, JCPenney, NFL.com\n1:35:34 60 Minutes promo, The Last Don II promo, Burlington Coat Factory, Maxwell House, Clorox, RadioShack\n1:40:43 48 Hours promo, The Amazing Race promo, Wallside Windows, Art Van, Value City, 62 CBS News promo, Late Show promo\n1:52:09 JCPenney, Duracell, Rogaine, LensCrafters, Colgate Total, Brita, Applebee's, Body Smarts, Big Brother promo, Citizen Baines promo\n2:05:20 OfficeMax, Ragu Express, Minwax, Aleve, Verizon Wireless, Honda, Burlington Coat Factory\n2:14:16 Sears, Red Lobster, The Curse of the Jade Scorpion, Just For Men, 48 Hours promo, CBS Evening News promo, 60 Minutes II promo, Late Show promo, The Late Late Show promo, The Guardian promo, Chrysler and Jeep Superstores, 62 CBS News at 11 promo, Tim Hortons, Value City, SkyTel, 62 CBS News promo\n2:24:29 I Can't Believe It's Not Butter!, ThermaSilk, Flonase, Ensure, Hidden Valley, JCPenney, 60 Minutes promo, The Agency promo, The Education of Max Bickford promo, Metro Detroit Ford Dealers, Marshall Field's, Bob Evans Snackwiches, Crossing Over with John Edward promo\n2:32:38 62 CBS News at 11 promo, Burlington Coat Factory, Sprint PCS, LensCrafters, Listerine, RadioShack\n2:42:21 Late Show promo, 62 CBS News at 11 promo\n\nCommercial breaks, August 31, 2001 (WXYZ):\n2:57:14 JCPenney, Aquafresh, United States Postal Service, South Pacific DVD, Hoover WindTunnel, Sprint, 20/20 promo, Thieves promo\n3:10:43 American Express Travelers Cheques, RadioShack, Dove Nutrium, Burlington Coat Factory, Action News at 11 promo, The Big Ten Ticket promo, Orkin, Value City Furniture, EarthGrains, Doppler 7000 promo, World News Tonight promo, Alias promo\n3:23:43 Thieves promo, Kellogg's Frosted Mini-Wheats, IBM ThinkPad, Tylenol, Sears, Aflac, 20/20 promo, World News Tonight promo, Monday Night Football promo, Once and Again promo, Thomasville, Northwest Airlines\n3:34:27 Action News promo, Federal Citizen Information Center (Pueblo) PSA, Hoover WindTunnel, Abreva, Target\n\nCommercial breaks, September 24, 2001 (WXYZ):\n3:44:07 Dodge Ram, McDonald's, NFL and United Way PSA, Spin City promo\n3:55:55 Sega Sports, Ford Trucks, Philly promo, college football promo\n4:02:06 Ford F-Series Super Duty, Training Day, Olive Garden, Goodyear, Thieves promo\n4:07:49 Subway, The Last Castle, Capital One, Thieves promo\n4:12:58 RadioShack, Taco Bell\n4:16:37 ABC Tuesday premieres promo, Circuit City, Sears Craftsman, Wendy's\n4:29:53 Action News promo, Saab 9-5, T.J. Maxx, General Motors, Ram's Horn\n4:35:56 Iyanla promo, General Motors, UAW-Visteon, Nightline promo, Chrysler minivans\n4:42:15 Action News promo, Corian, Michigan Lottery results, Ford F-Series, Oprah promo\n4:46:05 American Red Cross, Hanson's, Saab 9-5, Arby's\n5:01:07 Chevrolet Silverado, Pfizer, World News Tonight promo, Clyde's Carpet, IHOP\n5:08:33 MasterCard, Mitsubishi Lancer, Prevacid, Politically Incorrect promo, Bally Total Fitness, Gardner-White\n5:17:21 Ford, Lincoln and Mercury Quality Care, ING, Wallside Windows, MSN, WXYZ promo, Focus: HOPE Walk 2001\n5:22:35 ABC News promo, Spin City promo, Corian, Wallside Windows, Clyde's Carpet, Iyanla promo\n5:32:59 One A Day Active, Trojan, Claritin, Don't Say a Word, Philly promo, Loan Giant, America's Best\n5:44:59 Classical Hits, Dharma & Greg promo, The Jewelry Factory, Gardner-White, MIChild\n5:51:26 The Last Castle, Nasonex, Spin City promo, Iyanla promo, WXYZ promo, The Church of Jesus Christ of Latter-day Saints, WXYZ website promo (cut off)\n6:09:42 ASPCA PSA (end only), Focus: HOPE Walk 2001, Action News promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → Panasonic DMR-ES15 (passthrough) → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "WWJ",
         "WXYZ"
