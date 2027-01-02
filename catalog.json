@@ -9,7 +9,7 @@
       },
       "VHS": {
         "all": 455,
-        "published": 131
+        "published": 134
       },
       "VHS-C": {
         "all": 1,
@@ -17,10 +17,10 @@
       }
     },
     "by_stage": {
-      "Captured": 5,
-      "Internet Archive Uploaded": 68,
-      "Labeled": 346,
-      "Metadata Identified": 4,
+      "Captured": 7,
+      "Internet Archive Uploaded": 71,
+      "Labeled": 342,
+      "Metadata Identified": 3,
       "Workflow Completed": 60,
       "YouTube Commercial Segments Edit": 1
     },
@@ -35,10 +35,10 @@
       },
       "off-air": {
         "all": 389,
-        "published": 73
+        "published": 76
       }
     },
-    "published": 131
+    "published": 134
   },
   "tapes": [
     {
@@ -3522,7 +3522,7 @@
       "type": "off-air",
       "format": "VHS",
       "title": "Sacramento Television — October 2009 — KVIE (PBS) / KCRA (NBC) / KXTV (ABC) / KOVR (CBS) — Off-Air VHS Recording",
-      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nMulti-station off-air recording from the Sacramento, California television market, captured in October 2009. The tape documents channel-hopping across four Sacramento broadcast stations during mid-October 2009, preserving a cross-section of prime-time and daytime programming from the era.\n\nThe recording opens with a broadcast of the NOVA/National Geographic dramatic special \"Darwin's Darkest Hour\" on KVIE Channel 6, Sacramento's PBS member station. The two-part program, starring Henry Ian Cusick as Charles Darwin and Frances O'Connor as Emma Darwin, is presented with PBS underwriting credits from ExxonMobil, Pacific Life (©2009), David H. Koch, the Howard Hughes Medical Institute, the Alfred P. Sloan Foundation, the Arthur Vining Davis Foundations, and the Corporation for Public Broadcasting. Local KVIE breaks include a community profile segment honoring Angelo Montalvo as part of the station's 4th Annual Latino Culture Celebration, an underwriting spot for Wells Fargo Bank, a promo for the musical special \"Jim Brickman: Beautiful World,\" and a station identification break featuring imagery from La Raza Galería Posada with the voiceover \"You're watching member-supported KVIE.\"\n\nThe tape transitions to NBC affiliate KCRA 3 with a segment of Law & Order: Special Victims Unit, accompanied by commercial breaks and network promos for The Jay Leno Show and Law & Order. A KCRA 3 News Night Team at 11:00 PM teaser and a Sleep Train Mattress Centers sponsorship tag are among the local inserts.\n\nThe recording then shifts to ABC affiliate KXTV Channel 10 (branded as News10 abc) with a broadcast of the prime-time drama Eastwick. National commercial breaks include spots for Macy's Columbus Day sales, Latisse featuring Brooke Shields (©2009 Allergan), Samsung DualView camera, Applebee's \"2 for $20,\" the Walt Disney Home Entertainment Diamond Edition release of Snow White and the Seven Dwarfs, and the 2010 Ford Fusion Hybrid. Local Sacramento content includes a News10 Now news brief anchored by Cristina Mendonsa covering the California budget's welfare impact and the resignation of the Roseville City Manager, a promotional spot for Thunder Valley Casino's $800,000 Pirate's Treasure Giveaway in Lincoln, CA, a retail tag for Dreyer's Dibs featuring local supermarket chains Raley's, Bel Air, and Nob Hill Foods, a USDA \"Hungry Pests\" PSA featuring a silhouette of California, and a promo for the daytime talk show Sacramento & Co. ABC network promos advertise the series premiere of V on Tuesday, November 3, and Thursday night programming including FlashForward and Grey's Anatomy.\n\nThe tape also captures programming from CBS owned-and-operated affiliate KOVR Channel 13, including PBS programming (This Old House and Ask This Old House, both ©2009 This Old House Ventures, Inc., distributed by WGBH Boston) picked up on a separate recording pass via KVIE, and prime-time episodes of The Mentalist on CBS. The KOVR segments include local \"Call Kurtis\" consumer advocacy bumpers, CBS 13 News at 10 teasers, and a notable CVS Pharmacy commercial documenting the regional conversion of Northern California's Longs Drugs stores to CVS branding. Commercial breaks feature spots for the 2010 Cadillac SRX, Apple iPhone 3GS, the 2010 Subaru Outback, and a theatrical trailer for Couples Retreat. A digital cable tuner overlay captured on screen shows the channel designation \"13-1 KOVR-DT\" with a 9:00 PM timestamp.\n\nDate estimated as October 2009 based on converging evidence: Pacific Life copyright date of ©2009, Target ad pricing valid through 10/12/09, Macy's Columbus Day sale promotions, ABC promos for the premiere of Ugly Betty on Friday October 16, the ABC series premiere of V announced for November 3, the Snow White Diamond Edition home video release (October 2009), and the theatrical release window for Couples Retreat and Law Abiding Citizen (both October 2009). Gemini's dating analysis suggests October 15, 2009 for portions of the recording based on Thursday night scheduling patterns, though the multi-session nature of the tape means content was likely recorded across several evenings in mid-October 2009.\n\nAn accompanying handwritten index card found with the tape reads: \"NEW TDK HS 4 / Darwin's Dilemma (~1:50); L&O; Eastwick; TOH(30); Mental\" — the recorder's shorthand inventory of the tape's contents, corroborating the programs identified in the digital capture.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nMulti-station off-air recording from the Sacramento, California television market, captured in October 2009. The tape documents channel-hopping across four Sacramento broadcast stations during mid-October 2009, preserving a cross-section of prime-time and daytime programming from the era.\n\nThe recording opens with a broadcast of the NOVA/National Geographic dramatic special \"Darwin's Darkest Hour\" on KVIE Channel 6, Sacramento's PBS member station. The two-part program, starring Henry Ian Cusick as Charles Darwin and Frances O'Connor as Emma Darwin, is presented with PBS underwriting credits from ExxonMobil, Pacific Life (©2009), David H. Koch, the Howard Hughes Medical Institute, the Alfred P. Sloan Foundation, the Arthur Vining Davis Foundations, and the Corporation for Public Broadcasting. Local KVIE breaks include a community profile segment honoring Angelo Montalvo as part of the station's 4th Annual Latino Culture Celebration, an underwriting spot for Wells Fargo Bank, a promo for the musical special \"Jim Brickman: Beautiful World,\" and a station identification break featuring imagery from La Raza Galería Posada with the voiceover \"You're watching member-supported KVIE.\"\n\nThe tape transitions to NBC affiliate KCRA 3 with a segment of Law & Order: Special Victims Unit, accompanied by commercial breaks and network promos for The Jay Leno Show and Law & Order. A KCRA 3 News Night Team at 11:00 PM teaser and a Sleep Train Mattress Centers sponsorship tag are among the local inserts.\n\nThe recording then shifts to ABC affiliate KXTV Channel 10 (branded as News10 abc) with a broadcast of the prime-time drama Eastwick. National commercial breaks include spots for Macy's Columbus Day sales, Latisse featuring Brooke Shields (©2009 Allergan), Samsung DualView camera, Applebee's \"2 for $20,\" the Walt Disney Home Entertainment Diamond Edition release of Snow White and the Seven Dwarfs, and the 2010 Ford Fusion Hybrid. Local Sacramento content includes a News10 Now news brief anchored by Cristina Mendonsa covering the California budget's welfare impact and the resignation of the Roseville City Manager, a promotional spot for Thunder Valley Casino's $800,000 Pirate's Treasure Giveaway in Lincoln, CA, a retail tag for Dreyer's Dibs featuring local supermarket chains Raley's, Bel Air, and Nob Hill Foods, a USDA \"Hungry Pests\" PSA featuring a silhouette of California, and a promo for the daytime talk show Sacramento & Co. ABC network promos advertise the series premiere of V on Tuesday, November 3, and Thursday night programming including FlashForward and Grey's Anatomy.\n\nThe tape also captures programming from CBS owned-and-operated affiliate KOVR Channel 13, including PBS programming (This Old House and Ask This Old House, both ©2009 This Old House Ventures, Inc., distributed by WGBH Boston) picked up on a separate recording pass via KVIE, and prime-time episodes of The Mentalist on CBS. The KOVR segments include local \"Call Kurtis\" consumer advocacy bumpers, CBS 13 News at 10 teasers, and a notable CVS Pharmacy commercial documenting the regional conversion of Northern California's Longs Drugs stores to CVS branding. Commercial breaks feature spots for the 2010 Cadillac SRX, Apple iPhone 3GS, the 2010 Subaru Outback, and a theatrical trailer for Couples Retreat. A digital cable tuner overlay captured on screen shows the channel designation \"13-1 KOVR-DT\" with a 9:00 PM timestamp.\n\nDate estimated as October 2009 based on converging evidence: Pacific Life copyright date of ©2009, Target ad pricing valid through 10/12/09, Macy's Columbus Day sale promotions, ABC promos for the premiere of Ugly Betty on Friday October 16, the ABC series premiere of V announced for November 3, the Snow White Diamond Edition home video release (October 2009), and the theatrical release window for Couples Retreat and Law Abiding Citizen (both October 2009). Portions of the recording may date from Thursday, October 15, 2009, based on Thursday night scheduling patterns, though the multi-session nature of the tape means content was likely recorded across several evenings in mid-October 2009.\n\nAn accompanying handwritten index card found with the tape reads: \"NEW TDK HS 4 / Darwin's Dilemma (~1:50); L&O; Eastwick; TOH(30); Mental\" — the recorder's shorthand inventory of the tape's contents, corroborating the programs identified in the digital capture.\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\n\nCapture equipment: Sony SLV-779HF VCR → ClearClick Video2USB (Lite) → OBS Studio on Mac\n\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\n\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
       "stations": [
         "KVIE",
         "KCRA",
@@ -6187,6 +6187,266 @@
       ]
     },
     {
+      "id": "t0075",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Sacramento Television — July 11 and 13, 2003, and September 15, 1999 — KCRA 3 (NBC) / Unidentified Station (ABC) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKCRA 3 (NBC), Sacramento, California, recorded Friday, July 11, 2003, and Sunday, July 13, 2003, followed by the last six minutes of an older ABC recording from about September 15, 1999. The 2003 dates come from the programs' own sign-offs, station news promos, and ads and promos for dated events, including the opening of The League of Extraordinary Gentlemen (July 11), a NASCAR race that Sunday, and Tropical Storm Claudette. The 1999 recording is dated by matching its scenes to a published episode recap. The station that carried it is not identified on the tape.\n\nTape contents:\nJuly 11, 2003: Dateline NBC, \"Secrets & Lies,\" a two-hour Friday special with Stone Phillips and Maria Shriver, joined in progress. The reports are on scientist David Franklin's whistleblower case over the marketing of the drug Neurontin (John Hockenberry); FBI agent John Connolly and his dealings with Boston mob boss James \"Whitey\" Bulger (Dennis Murphy); a Midwest teenage prostitution ring (Rob Stafford); and Traci Lords on her autobiography, Underneath It All (Josh Mankiewicz). It is followed by a repeat of Law & Order: Special Victims Unit, \"Angels\" (first aired November 1, 2002).\n\nJuly 13, 2003: Dateline NBC's Sunday edition, with Stone Phillips. Rob Stafford reports on a boat rescue above St. Anthony Falls on the Mississippi River in Minneapolis and on how to survive when a boat capsizes. Follow-ups cover the Alaska Airlines Flight 261 crash and the nightclub fire in Rhode Island. Another Stafford report follows the rescue of plumbing contractor Will Major, buried alive in a trench cave-in near Des Moines, Iowa. The second hour is \"Speak No Evil,\" a Dateline and Court TV report by Lisa Rudolph on the trial and acquittal of truck driver Barry McDuffie in Osceola County, Florida, introduced by Maria Shriver. It is followed by a repeat of Law & Order: Criminal Intent, \"Monster\" (first aired March 2, 2003), which is cut off where the older recording begins.\n\nSeptember 15, 1999: part of All My Children (ABC), with scenes of Edmund and Alexandra, and of Jake and Joe Martin, around a full commercial break.\n\nLocal and regional advertisers include Roseville Toyota, John L. Sullivan, Thunder Valley Casino, Sleep Train, Albertsons and PG&E.\n\nThe picture is noisy for the first 15 seconds, and there is a stretch of static at about 0:52:30 to 0:53:30.\n\nProgram start times:\n0:00:00 July 11, 2003: Dateline NBC, \"Secrets & Lies\": David Franklin and Neurontin (joined in progress)\n0:39:16 Dateline NBC: FBI agent John Connolly and Whitey Bulger\n1:09:55 Dateline NBC: Midwest teenage sex ring\n1:38:01 Dateline NBC: Traci Lords\n1:51:02 Law & Order: Special Victims Unit, \"Angels\"\n2:51:28 July 13, 2003: Dateline NBC, Mississippi River rescue at St. Anthony Falls\n3:13:28 Dateline NBC: surviving a capsized boat\n3:29:03 Dateline NBC: Alaska Airlines and Rhode Island club fire follow-ups\n3:33:44 Dateline NBC: trench cave-in rescue of Will Major\n3:47:29 Dateline NBC/Court TV: \"Speak No Evil,\" the Barry McDuffie trial\n4:42:58 Law & Order: Criminal Intent, \"Monster\" (cut off)\n4:52:45 September 15, 1999: All My Children (ABC, partial)\n4:58:35 End of recording\n\nCommercial breaks, July 11, 2003 (KCRA):\n0:08:39 Sprint PCS, Ford Explorer, Yoplait, Revlon High Dimension, The League of Extraordinary Gentlemen movie trailer, The Home Depot, McDonald's Big Mac, Crime & Punishment promo\n0:36:29 Discovery Kids on NBC promo, The Restaurant promo, NASCAR on NBC promo, Last Comic Standing promo, KCRA 3 News promo, Extra promo, Albertsons, Chrysler PT Cruiser, KCRA 3 News promo\n0:50:53 Kellogg's Fruit Harvest, Polident, unidentified ad (cut off)\n1:00:03 Crest Whitening Plus Scope, Diet Dr Pepper, Bounty, Ford, Olive Garden, Cingular, Who Wants to Marry My Dad? promo, Whoopi promo\n1:06:03 Total, Quilted Northern Ultra, Nissan Xterra, Tampax Pearl, McDonald's, Coupling promo, Las Vegas promo\n1:20:13 Dog Eat Dog and Last Comic Standing promo, KCRA 3 News promo, McDonald's McGriddles, John L. Sullivan, GMC Envoy, Chrysler, Roseville Toyota, Dateline promo, Toyota Corolla, Sure Unscented, Tums Ultra\n1:50:44 Crime & Punishment promo, The Restaurant promo\n1:53:46 Allstate, Listerine PocketPaks, Smirnoff Ice Triple Black, Benadryl Allergy, Saturn Ion, KCRA 3 Reports promo\n2:06:09 Sprint PCS, Lexus ES, L'Oréal Couleur Experte, Walmart, Febreze Allergen Reducer, Slim-Fast, For Love or Money 2 and Who Wants to Marry My Dad? promo\n2:19:57 Toyota Tundra (Terminator 3 Special Edition), L'Oréal Vive Smooth Intense, The Restaurant promo, KCRA 3 News promo, Sleep Train Mattress Centers, Albertsons, Carl's Jr. Western Bacon Six Dollar Burger, SBC Long Distance, California Milk Processor Board, San Manuel Band of Mission Indians (Indian Gaming is Working for California)\n2:31:32 Downy Advanced, Verizon Wireless, Carrier, Smirnoff Ice Triple Black, Target, Hyundai Santa Fe, The Tonight Show with Jay Leno promo, Late Night with Conan O'Brien promo\n2:47:46 KCRA 3 News promo, Pontiac Grand Prix, Gateway, Walmart, Sprint PCS, Crime & Punishment promo, Kohl's, McDonald's Big Mac, For Love or Money 2 and Who Wants to Marry My Dad? promo\n\nCommercial breaks, July 13, 2003 (KCRA):\n2:59:03 KFC Honey BBQ Boneless Wings, Saturn ION, American Express Travelers Cheques, Benadryl, V8 Splash Smoothies, Febreze Allergen Reducer, Honey Nut Cheerios, Whoopi promo\n3:11:46 Queer Eye for the Straight Guy promo (Bravo), SBC Business Unlimited, PG&E appliance rebates, KCRA 3 HealthWatch 3 promo\n3:31:36 Dog Eat Dog and Last Comic Standing promo, Albertsons, SBC Business Unlimited, Thunder Valley Casino, KCRA 3 LiveCopter 3 promo\n3:43:26 Clarinex, Kodak Perfect Touch, Viagra, Pizza Hut, Nissan Xterra, Who Wants to Marry My Dad? promo, The More You Know PSA (designated driver)\n3:48:40 Sears, Seabiscuit movie trailer, Lexus luxury utility vehicles, American Express Travelers Cheques, Allstate, The Lyon's Den promo\n3:59:12 The Restaurant promo, Crime & Punishment promo, NBC Superstar Thursday promo, Albertsons, Washington Mutual, Albertsons, Dr. Phil promo (KCRA 3)\n4:20:53 Las Vegas promo, KCRA 3 Reports promo, Sleep Train Mattress Centers, Häagen-Dazs Desserts Extraordinaire, Albertsons, Ford Authorized Clearance, KCRA 3 promo, Dateline promo, Seabiscuit movie trailer, Juicy Juice, Last Comic Standing promo\n4:31:34 KFC Boneless Wings, Freaky Friday movie trailer, Honda Accord, Kohl's, Sure Unscented, Clarinex, Listerine, Allstate, Dateline promo, The More You Know PSA (designated driver)\n4:42:33 Crime & Punishment promo, The Restaurant promo\n4:48:12 S.W.A.T. movie trailer, L'Oréal Couleur Experte, Target, Oral-B CrossAction Power, Sprint PCS, Nissan Xterra\n\nCommercial break, September 15, 1999 (ABC):\n4:53:41 Carnation Good Start, AllerCare, Degree, Quaker Oatmeal, Kleenex Cold Care, Clorox Rain Clean Blue, Port Charles promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → Panasonic DMR-ES15 (passthrough) → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "KCRA"
+      ],
+      "network": "NBC, ABC",
+      "market": "Sacramento, CA",
+      "market_city": "Sacramento",
+      "market_state": "CA",
+      "national": false,
+      "content_date": "September 15, 1999; July 11 and 13, 2003",
+      "content_year": 1999,
+      "content_month": 9,
+      "date_confidence": "probable",
+      "duration_minutes": 299,
+      "recording_speed": "EP",
+      "digitized": "2026-12-31",
+      "ia_identifier": "rewind-sacramento-multi-sacramento-1999-2003-t0075",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-sacramento-1999-2003-t0075.mp4",
+          "seconds": 17916.02
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 0,
+          "kind": "show",
+          "text": "July 11, 2003: Dateline NBC, \"Secrets & Lies\": David Franklin and Neurontin (joined in progress)"
+        },
+        {
+          "t": 519,
+          "end": 740,
+          "kind": "ads",
+          "text": "Sprint PCS, Ford Explorer, Yoplait, Revlon High Dimension, The League of Extraordinary Gentlemen movie trailer, The Home Depot, McDonald's Big Mac, Crime & Punishment promo"
+        },
+        {
+          "t": 1301,
+          "end": 1539,
+          "kind": "ads",
+          "text": "Days of Our Lives promo, NBC Superstar Thursday promo, John L. Sullivan, CHP DUI enforcement PSA, Roseville Toyota, KCRA 3 News promo, Dateline promo, KFC, Nissan Xterra, RadioShack, Miss Match promo"
+        },
+        {
+          "t": 2189,
+          "end": 2356,
+          "kind": "ads",
+          "text": "Discovery Kids on NBC promo, The Restaurant promo, NASCAR on NBC promo, Last Comic Standing promo, KCRA 3 News promo, Extra promo, Albertsons, Chrysler PT Cruiser"
+        },
+        {
+          "t": 2356,
+          "kind": "show",
+          "text": "Dateline NBC: FBI agent John Connolly and Whitey Bulger"
+        },
+        {
+          "t": 3053,
+          "end": 3104,
+          "kind": "ads",
+          "text": "Kellogg's Fruit Harvest, Polident"
+        },
+        {
+          "t": 3603,
+          "end": 3836,
+          "kind": "ads",
+          "text": "Crest Whitening Plus Scope, Diet Dr Pepper, Bounty, Ford, Olive Garden, Cingular, Who Wants to Marry My Dad? promo, Whoopi promo"
+        },
+        {
+          "t": 3963,
+          "end": 4195,
+          "kind": "ads",
+          "text": "Total, Quilted Northern Ultra, Nissan Xterra, Tampax Pearl, McDonald's, Coupling promo, Las Vegas promo"
+        },
+        {
+          "t": 4195,
+          "kind": "show",
+          "text": "Dateline NBC: Midwest teenage sex ring"
+        },
+        {
+          "t": 4813,
+          "end": 5055,
+          "kind": "ads",
+          "text": "Dog Eat Dog and Last Comic Standing promo, KCRA 3 News promo, McDonald's McGriddles, John L. Sullivan, GMC Envoy, Chrysler, Roseville Toyota, Dateline promo, Toyota Corolla, Sure Unscented, Tums Ultra"
+        },
+        {
+          "t": 5658,
+          "end": 5881,
+          "kind": "ads",
+          "text": "KFC Honey BBQ Wings, Sprint PCS, Clarinex, Hyundai Santa Fe, Bank of America, For Love or Money 2 promo, Who Wants to Marry My Dad? promo, Miss Match promo, The More You Know PSA (youth violence)"
+        },
+        {
+          "t": 5881,
+          "kind": "show",
+          "text": "Dateline NBC: Traci Lords"
+        },
+        {
+          "t": 6644,
+          "end": 6662,
+          "kind": "ads",
+          "text": "Crime & Punishment promo, The Restaurant promo"
+        },
+        {
+          "t": 6662,
+          "kind": "show",
+          "text": "Law & Order: Special Victims Unit, \"Angels\""
+        },
+        {
+          "t": 6826,
+          "end": 6994,
+          "kind": "ads",
+          "text": "Allstate, Listerine PocketPaks, Smirnoff Ice Triple Black, Benadryl Allergy, Saturn Ion, KCRA 3 Reports promo"
+        },
+        {
+          "t": 7569,
+          "end": 7781,
+          "kind": "ads",
+          "text": "Sprint PCS, Lexus ES, L'Oréal Couleur Experte, Walmart, Febreze Allergen Reducer, Slim-Fast, For Love or Money 2 and Who Wants to Marry My Dad? promo"
+        },
+        {
+          "t": 8397,
+          "end": 8644,
+          "kind": "ads",
+          "text": "Toyota Tundra (Terminator 3 Special Edition), L'Oréal Vive Smooth Intense, The Restaurant promo, KCRA 3 News promo, Sleep Train Mattress Centers, Albertsons, Carl's Jr. Western Bacon Six Dollar Burger, SBC Long Distance, California Milk Processor Board, San Manuel Band of Mission Indians (Indian Gaming is Working for California)"
+        },
+        {
+          "t": 9092,
+          "end": 9262,
+          "kind": "ads",
+          "text": "Downy Advanced, Verizon Wireless, Carrier, Smirnoff Ice Triple Black, Target, Hyundai Santa Fe, The Tonight Show with Jay Leno promo, Late Night with Conan O'Brien promo"
+        },
+        {
+          "t": 10066,
+          "end": 10288,
+          "kind": "ads",
+          "text": "KCRA 3 News promo, Pontiac Grand Prix, Gateway, Walmart, Sprint PCS, Crime & Punishment promo, Kohl's, McDonald's Big Mac, For Love or Money 2 and Who Wants to Marry My Dad? promo"
+        },
+        {
+          "t": 10288,
+          "kind": "show",
+          "text": "July 13, 2003: Dateline NBC, Mississippi River rescue at St. Anthony Falls"
+        },
+        {
+          "t": 10743,
+          "end": 10936,
+          "kind": "ads",
+          "text": "KFC Honey BBQ Boneless Wings, Saturn ION, American Express Travelers Cheques, Benadryl, V8 Splash Smoothies, Febreze Allergen Reducer, Honey Nut Cheerios, Whoopi promo"
+        },
+        {
+          "t": 11506,
+          "end": 11608,
+          "kind": "ads",
+          "text": "Queer Eye for the Straight Guy promo (Bravo), SBC Business Unlimited, PG&E appliance rebates, KCRA 3 HealthWatch 3 promo"
+        },
+        {
+          "t": 11608,
+          "kind": "show",
+          "text": "Dateline NBC: surviving a capsized boat"
+        },
+        {
+          "t": 12349,
+          "end": 12543,
+          "kind": "ads",
+          "text": "Sprint PCS, Hyundai Santa Fe, Nexium, Gillette Sensor3, Imitrex, Miss Match promo, Dateline promo (Jennifer Lopez & Ben Affleck interview)"
+        },
+        {
+          "t": 12543,
+          "kind": "show",
+          "text": "Dateline NBC: Alaska Airlines and Rhode Island club fire follow-ups"
+        },
+        {
+          "t": 12696,
+          "end": 12824,
+          "kind": "ads",
+          "text": "Dog Eat Dog and Last Comic Standing promo, Albertsons, SBC Business Unlimited, Thunder Valley Casino, KCRA 3 LiveCopter 3 promo"
+        },
+        {
+          "t": 12824,
+          "kind": "show",
+          "text": "Dateline NBC: trench cave-in rescue of Will Major"
+        },
+        {
+          "t": 13406,
+          "end": 13580,
+          "kind": "ads",
+          "text": "Clarinex, Kodak Perfect Touch, Viagra, Pizza Hut, Nissan Xterra, Who Wants to Marry My Dad? promo, The More You Know PSA (designated driver)"
+        },
+        {
+          "t": 13649,
+          "kind": "show",
+          "text": "Dateline NBC/Court TV: \"Speak No Evil,\" the Barry McDuffie trial"
+        },
+        {
+          "t": 13720,
+          "end": 13872,
+          "kind": "ads",
+          "text": "Sears, Seabiscuit movie trailer, Lexus luxury utility vehicles, American Express Travelers Cheques, Allstate, The Lyon's Den promo"
+        },
+        {
+          "t": 14352,
+          "end": 14509,
+          "kind": "ads",
+          "text": "The Restaurant promo, Crime & Punishment promo, NBC Superstar Thursday promo, Albertsons, Washington Mutual, Dr. Phil promo (KCRA 3)"
+        },
+        {
+          "t": 15110,
+          "end": 15339,
+          "kind": "ads",
+          "text": "GM Summer Drive 2, Olive Garden, Sherwin-Williams, Gigli movie trailer, Serta Perfect Sleeper, Aleve, Bank of America, For Love or Money 2 promo"
+        },
+        {
+          "t": 15653,
+          "end": 15899,
+          "kind": "ads",
+          "text": "Las Vegas promo, KCRA 3 Reports promo, Sleep Train Mattress Centers, Häagen-Dazs Desserts Extraordinaire, Albertsons, Ford Authorized Clearance, KCRA 3 promo, Dateline promo, Seabiscuit movie trailer, Juicy Juice, Last Comic Standing promo"
+        },
+        {
+          "t": 16294,
+          "end": 16525,
+          "kind": "ads",
+          "text": "KFC Boneless Wings, Freaky Friday movie trailer, Honda Accord, Kohl's, Sure Unscented, Clarinex, Listerine, Allstate, Dateline promo, The More You Know PSA (designated driver)"
+        },
+        {
+          "t": 16953,
+          "end": 16978,
+          "kind": "ads",
+          "text": "Crime & Punishment promo, The Restaurant promo"
+        },
+        {
+          "t": 16978,
+          "kind": "show",
+          "text": "Law & Order: Criminal Intent, \"Monster\" (cut off)"
+        },
+        {
+          "t": 17292,
+          "end": 17473,
+          "kind": "ads",
+          "text": "S.W.A.T. movie trailer, L'Oréal Couleur Experte, Target, Oral-B CrossAction Power, Sprint PCS, Nissan Xterra"
+        },
+        {
+          "t": 17565,
+          "kind": "show",
+          "text": "September 15, 1999: All My Children (ABC, partial)"
+        },
+        {
+          "t": 17621,
+          "end": 17827,
+          "kind": "ads",
+          "text": "Carnation Good Start, AllerCare, Degree, Quaker Oatmeal, Kleenex Cold Care, Clorox Rain Clean Blue, Port Charles promo"
+        },
+        {
+          "t": 17915,
+          "kind": "show",
+          "text": "End of recording"
+        }
+      ]
+    },
+    {
       "id": "t0076",
       "type": "off-air",
       "format": "VHS",
@@ -6853,6 +7113,376 @@
           "end": 22233,
           "kind": "ads",
           "text": "Focus: HOPE Walk 2001, Channel 7 Action News promo"
+        }
+      ]
+    },
+    {
+      "id": "t0078",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Detroit / Toledo Television — 2001–October 2002 — WTVS 56 (PBS) / WGTE 30 (PBS) / WTOL 11 (CBS) / WDIV 4 (NBC) / WXYZ 7 (ABC) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nWTVS 56 (PBS), WDIV 4 (NBC) and WXYZ 7 (ABC), Detroit, Michigan; and WGTE 30 (PBS) and WTOL 11 (CBS), Toledo, Ohio. In tape order, the recordings are from 2001, before May 29; about the first week of September 2002; about mid-September 2002; Friday, October 11, 2002; and Sunday, October 13, 2002. The 2001 recording is dated by a station sweepstakes with a May 29 entry deadline. The September recordings are dated by promos for PBS programs scheduled for September 9, 10 and 17, 2002. The October dates come from an on-screen date, the programs themselves, and published broadcast and sports records.\n\nThe picture is heavily static through the WTVS, WGTE and CBS recordings and much clearer in the WDIV and WXYZ recordings. The CBS station in the October 13 recordings is not identified on the tape.\n\nTape contents:\nWTVS 56 (PBS), Detroit, 2001: Legends of Airpower, on General Chuck Horner, who commanded U.S. and allied air operations in the Gulf War, joined in progress. Hosted by Gene Pell. It is followed by The American Woodshop with Scott Phillips, featuring Hawaii wood turner Mike Lee and a large carved salad bowl.\n\nWGTE 30 (PBS), Toledo, about the first week of September 2002: The Woodwright's Shop with Roy Underhill, \"Welsh Chair Bodger Don Weber,\" joined in progress, followed by The American Woodshop with Scott Phillips, making a six-board slant-top bin and visiting Shorty Campbell's figured-maple business near Mapleton, Oregon. The station break carries promos for programs marking the first anniversary of the September 11 attacks.\n\nWGTE 30 (PBS), Toledo, about mid-September 2002: The Woodwright's Shop, \"Toolbox from the 1940s,\" followed by The American Woodshop, making a red oak tool chest, with Gary Rogowski demonstrating box joints at the Arrowmont School of Arts and Crafts in Gatlinburg, Tennessee.\n\nWTOL 11 (CBS), Toledo, October 11, 2002: 48 Hours Investigates, \"The Alibi,\" hosted by Lesley Stahl and reported by Richard Schlesinger, on the murder trial and conviction of former Indiana state trooper David Camm. His convictions were later overturned, and he was acquitted at a third trial in 2013.\n\nWDIV 4 (NBC), Detroit, October 11, 2002: Dateline NBC with Stone Phillips and Jane Pauley. Reports cover the Irish Travelers and Madelyne Toogood (Lea Thompson), an interview with attorney Johnnie Cochran (Katie Couric), and that day's sniper shooting near Fredericksburg, Virginia. The breaks include a WDIV Local 4 news promo with Carmen Harlan.\n\nWXYZ 7 (ABC), Detroit, October 11, 2002: the last part of 20/20, with Barbara Walters interviewing Fidel Castro.\n\nWDIV 4 (NBC), Detroit, October 13, 2002: the closing laps of the NASCAR Winston Cup UAW-GM Quality 500 at Lowe's Motor Speedway, with Jamie McMurray winning in his second Cup start, and interviews after the race.\n\nCBS, October 13, 2002: the last minutes of the St. Louis Rams' 28-13 win over the Oakland Raiders, called by Greg Gumbel and Phil Simms, in quarterback Marc Bulger's first NFL start.\n\nWDIV 4 (NBC), Detroit, October 13, 2002: part of a Dateline NBC report, \"Benefit of the Doubt,\" on disability insurer UnumProvident.\n\nCBS, October 13, 2002: 60 Minutes, \"Armed and Dangerous,\" on access to guns by people with severe mental illness, and the opening of a report on working conditions at the software company SAS.\n\nWDIV 4 (NBC), Detroit, October 13, 2002: the end of Dateline NBC, on the Washington-area sniper investigation; American Dreams, \"New Frontier\"; and the opening minutes of Law & Order: Criminal Intent, \"Anti-Thesis,\" cut off by the end of the tape.\n\nLocal and regional advertisers include Findlay Ford Lincoln Mercury, ABC Warehouse, Art Van, Meijer, Tim Hortons, Metro Detroit Ford Dealers and Metro Detroit Lincoln Mercury dealers. Campaign ads from the 2002 elections are for Ohio governor Bob Taft and from Friends of David Fink, against U.S. Representative Joe Knollenberg of Michigan.\n\nProgram start times:\n0:00:00 WTVS 56, 2001: Legends of Airpower, General Chuck Horner (joined in progress)\n0:25:38 The American Woodshop: turner Mike Lee and a carved salad bowl\n0:49:57 WGTE 30, September 2002: The Woodwright's Shop, \"Welsh Chair Bodger Don Weber\" (joined in progress)\n1:07:50 The American Woodshop: six-board slant-top bin\n1:33:24 WGTE 30, September 2002: The Woodwright's Shop, \"Toolbox from the 1940s\"\n2:03:16 The American Woodshop: tool chest\n2:28:59 WTOL 11, October 11, 2002: 48 Hours Investigates, \"The Alibi\"\n3:31:25 WDIV 4, October 11, 2002: Dateline NBC, Irish Travelers\n3:53:08 Dateline NBC: Johnnie Cochran\n4:08:45 Dateline NBC: Virginia sniper shooting\n4:13:23 WXYZ 7, October 11, 2002: 20/20, Barbara Walters and Fidel Castro (joined in progress)\n4:22:04 WDIV 4, October 13, 2002: NASCAR, UAW-GM Quality 500 (closing laps)\n4:37:55 CBS, October 13, 2002: NFL, Raiders at Rams (joined near the end)\n4:42:37 WDIV 4, October 13, 2002: Dateline NBC, UnumProvident (partial)\n4:47:39 CBS, October 13, 2002: 60 Minutes, \"Armed and Dangerous\"\n5:03:37 60 Minutes: SAS (partial)\n5:04:50 WDIV 4, October 13, 2002: Dateline NBC, sniper investigation (joined in progress)\n5:09:43 American Dreams, \"New Frontier\"\n6:09:44 Law & Order: Criminal Intent, \"Anti-Thesis\" (opening only)\n6:13:23 End of recording\n\nStation breaks, 2001 (WTVS):\n0:21:52 Mystery! \"Second Sight\" promo, Nature promo, unidentified promo, Detroit Public TV 2001 Sweepstakes, Treasures in Your Attic promo, Detroit Public TV station ID\n\nStation breaks, September 2002 (WGTE):\n1:04:36 Heroes of Ground Zero promo, NOVA \"Why the Towers Fell\" promo, Stranded Yanks promo, PBS promo with Andrew Carroll, WGTE station ID\n2:00:02 NOVA promo, Darkness at High Noon promo, PBS digital television promo, WGTE station ID\n\nCommercial breaks, October 11, 2002 (WTOL):\n2:28:47 CBS promo\n2:37:03 Celebrex, JCPenney, HoMedics PowerDent, Slim-Fast Chewy Granola Meal Bars, CSI: Miami promo\n2:46:16 CBS HealthWatch Update, Imitrex, cbsnews.com promo, Burlington Coat Factory, Taster's Choice, Vioxx, Becker and Bram and Alice promo, CBS Cares\n2:57:16 Merck (osteoarthritis), Caress Shimmering Body Wash, 48 Hours viewer poll, The Early Show promo, CBS Evening News promo, Gleason and Robbery Homicide Division promo, Bob Taft for Governor, Findlay Ford Lincoln Mercury, WTOL promo\n3:07:45 Pledge with Orange Oil, TD Waterhouse, Arm & Hammer Advance White, Vioxx, Hack promo, 60 Minutes promo\n3:15:11 Honey Nut Cheerios, Bayer Back & Body, Clorox Disinfecting Wipes, JCPenney, Hot Pockets, Touched by an Angel promo, United Way\n3:26:28 The District and The Agency promo, CBS News promo, Gleason promo, ABC Warehouse, unidentified hospital commercial (cut off)\n\nCommercial breaks, October 11, 2002 (WDIV):\n3:28:00 Reach Max, Kmart Martha Stewart Everyday, Saturday Night Live promo, Notre Dame football promo, CNBC promo, Dateline NBC promo, Discovery Kids on NBC promo, In-Laws and Just Shoot Me promo, Mercury Grand Marquis, Juicy Juice, Kellogg's Cracklin' Oat Bran, Local 4 weather promo\n3:39:02 Sprint PCS Vision, KFC, The Home Depot At-Home Services, Flonase, Neutrogena Visibly Firm, General Motors, NBC Sunday promo\n3:49:35 HARRISdirect, Stanley Steemer, Fisher-Price Kasey the Kinderbot, Celebrex, Hillshire Farm Lit'l Smokies, Grab-it mop, NBC Nightly News promo, The West Wing promo\n4:03:19 Law & Order: Special Victims Unit promo, Local 4 news promo, Dirt Devil Platinum Vision (at Kmart), Art Van, Metro Detroit Ford Dealers, Dateline NBC promo\n4:06:22 Olay Daily Facials, Children's Advil Cold, The Home Depot, Zales, Birds Eye Hearty Spoonfuls, NBC Monday promo\n\nCommercial breaks, October 11, 2002 (WXYZ):\n4:12:58 Meijer\n4:18:52 Action News promo, Saturn VUE, Glade PlugIns Scented Oil, Sprint PCS Vision\n\nCommercial breaks, October 13, 2002 (CBS):\n4:37:41 CBS Sunday promo\n4:40:57 Subway, American Heart Association Heart Walk, Miller Lite, Gateway, unidentified airfare commercial (cut off)\n5:01:08 ING, Advil, Alamo, RadioShack and Sprint PCS, Gleason promo, CSI: Miami promo\n\nCommercial breaks, October 13, 2002 (WDIV):\n5:09:29 NBC News promo, American Dreams promo\n5:15:52 Staples Business Delivery, Honey Nut Cheerios, Toyota Camry, McDonald's, In-Laws promo, Ed promo\n5:28:05 Applebee's, Sears, Formula 409, Fisher-Price Guess What Elmo, Law & Order: Criminal Intent promo, Boomtown promo, Wisk Sport, E.T. the Extra-Terrestrial DVD, Cottonelle Fresh Rollwipes, Local 4 news promo\n5:39:01 Old Navy Painter's Pants, Dodge Caravan, Kodak EasyShare, Toys \"R\" Us, Quaker Oatmeal, Luvs, Third Watch promo, Crossing Jordan promo\n5:51:16 Pillsbury Halloween cookies, Saturn L-Series, McDonald's, Fear Factor promo, Law & Order: Criminal Intent promo, Friends of David Fink, TIAA-CREF, Tim Hortons, Local 4 news promo\n6:05:26 Crest Rejuvenating Effects, Ford Explorer, FedEx, Playtex 18 Hour, Visa Check Card, Good Morning, Miami promo, The More You Know, American Dreams promo, Will & Grace promo, Law & Order: Criminal Intent promo\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → Panasonic DMR-ES15 (passthrough) → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "WTVS",
+        "WGTE",
+        "WTOL",
+        "WDIV",
+        "WXYZ"
+      ],
+      "network": "PBS, CBS, NBC, ABC",
+      "market": "Detroit, MI",
+      "market_city": "Detroit",
+      "market_state": "MI",
+      "national": false,
+      "content_date": "2001 (before May 29); September 2002; October 11 and 13, 2002",
+      "content_year": 2001,
+      "content_month": null,
+      "date_confidence": "confirmed",
+      "duration_minutes": 373,
+      "recording_speed": "EP",
+      "digitized": "2026-12-31",
+      "ia_identifier": "rewind-sacramento-multi-detroit-toledo-2001-2002-t0078",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-multi-detroit-toledo-2001-2002-t0078.mp4",
+          "seconds": 22403.14
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 0,
+          "kind": "show",
+          "text": "Legends of Airpower – General Chuck Horner"
+        },
+        {
+          "t": 1312,
+          "end": 1538,
+          "kind": "ads",
+          "text": "Mystery promo: Second Sight, Nature promo, Detroit Public TV promo, Detroit Public TV 2001 Sweepstakes promo, Treasures in Your Attic promo"
+        },
+        {
+          "t": 1538,
+          "kind": "show",
+          "text": "The American Woodshop – turner Mike Lee / carved salad bowl"
+        },
+        {
+          "t": 2997,
+          "kind": "show",
+          "text": "The Woodwright's Shop – Welsh Chair Bodger Don Weber (joined in progress)"
+        },
+        {
+          "t": 3876,
+          "end": 4070,
+          "kind": "ads",
+          "text": "Heroes of Ground Zero promo, NOVA promo: Why the Towers Fell, Stranded Yanks promo, PBS promo, WGTE promo"
+        },
+        {
+          "t": 4070,
+          "kind": "show",
+          "text": "The American Woodshop – six-board slant-top bin / quilted maple in Oregon"
+        },
+        {
+          "t": 5604,
+          "kind": "show",
+          "text": "The Woodwright's Shop – Toolbox from the 1940s"
+        },
+        {
+          "t": 7202,
+          "end": 7396,
+          "kind": "ads",
+          "text": "NOVA promo, Darkness at High Noon: The Carl Foreman Documents promo, PBS promo, WGTE promo"
+        },
+        {
+          "t": 7396,
+          "kind": "show",
+          "text": "The American Woodshop – tool chest / Gary Rogowski joinery"
+        },
+        {
+          "t": 8927,
+          "end": 8939,
+          "kind": "ads",
+          "text": "CBS promo"
+        },
+        {
+          "t": 8939,
+          "kind": "show",
+          "text": "48 Hours Investigates – The Alibi (David Camm case)"
+        },
+        {
+          "t": 9423,
+          "end": 9589,
+          "kind": "ads",
+          "text": "Celebrex, JCPenney, HoMedics PowerDent, Slim-Fast Chewy Granola Meal Bars, CBS promo: CSI: Miami"
+        },
+        {
+          "t": 9976,
+          "end": 10162,
+          "kind": "ads",
+          "text": "CBS HealthWatch update, Imitrex, cbsnews.com promo, Burlington Coat Factory, Taster's Choice, Vioxx, CBS promo (Becker / Bram and Alice), CBS Cares (American Cancer Society, breast cancer awareness)"
+        },
+        {
+          "t": 10636,
+          "end": 10830,
+          "kind": "ads",
+          "text": "Merck (osteoarthritis, Dorothy Hamill), Caress Shimmering Body Wash, 48 Hours promo (cbsnews.com/48hours poll), The Early Show promo, CBS Evening News promo, CBS promo (Gleason / Robbery Homicide Division), Bob Taft for Governor, Findlay Ford Lincoln Mercury, WTOL promo"
+        },
+        {
+          "t": 11265,
+          "end": 11389,
+          "kind": "ads",
+          "text": "Pledge with Orange Oil, TD Waterhouse, Arm & Hammer Advance White, Vioxx, CBS promo (Hack), 60 Minutes promo"
+        },
+        {
+          "t": 11711,
+          "end": 11861,
+          "kind": "ads",
+          "text": "Honey Nut Cheerios, Bayer Extra Strength Back & Body, Clorox Disinfecting Wipes, JCPenney, Hot Pockets, CBS promo (Touched by an Angel), United Way"
+        },
+        {
+          "t": 12388,
+          "end": 12480,
+          "kind": "ads",
+          "text": "CBS promo (The District / The Agency), CBS News promo, CBS promo (Gleason), ABC Warehouse"
+        },
+        {
+          "t": 12480,
+          "end": 12685,
+          "kind": "ads",
+          "text": "Reach Max, Kmart (Martha Stewart Everyday), NBC promo (Saturday Night Live), NBC promo (Notre Dame vs Pittsburgh), CNBC promo, Dateline NBC promo, NBC promo (Discovery Kids on NBC), NBC promo (In-Laws / Just Shoot Me), Mercury Grand Marquis (Metro Detroit Lincoln Mercury dealers), Juicy Juice, Kellogg's Cracklin' Oat Bran, Local 4 promo"
+        },
+        {
+          "t": 12685,
+          "kind": "show",
+          "text": "Dateline NBC – The Irish Travelers (Madelyne Toogood)"
+        },
+        {
+          "t": 13142,
+          "end": 13316,
+          "kind": "ads",
+          "text": "Sprint PCS Vision, KFC, The Home Depot At-Home Services, Flonase, Neutrogena Visibly Firm, GM 0% financing (Chevy, Cadillac, GMC, Olds), NBC promo"
+        },
+        {
+          "t": 13775,
+          "end": 13988,
+          "kind": "ads",
+          "text": "HARRISdirect, Stanley Steemer, Fisher-Price Kasey the Kinderbot, Celebrex, Hillshire Farm Lit'l Smokies, Grab-it, NBC Nightly News promo, The West Wing promo"
+        },
+        {
+          "t": 13988,
+          "kind": "show",
+          "text": "Dateline NBC – Johnnie Cochran"
+        },
+        {
+          "t": 14599,
+          "end": 14769,
+          "kind": "ads",
+          "text": "Law & Order: SVU promo, Local 4 promo, Dirt Devil Platinum Vision, Kmart, Art Van, Ford (Metro Detroit Ford Dealers), Dateline promo"
+        },
+        {
+          "t": 14782,
+          "end": 14925,
+          "kind": "ads",
+          "text": "Olay Daily Facials, Children's Advil Cold, The Home Depot, Zales, Birds Eye Hearty Spoonfuls, NBC promo"
+        },
+        {
+          "t": 14925,
+          "kind": "show",
+          "text": "Dateline NBC – Virginia sniper shooting"
+        },
+        {
+          "t": 15178,
+          "end": 15203,
+          "kind": "ads",
+          "text": "Meijer"
+        },
+        {
+          "t": 15203,
+          "kind": "show",
+          "text": "20/20 – Barbara Walters interviews Fidel Castro"
+        },
+        {
+          "t": 15532,
+          "end": 15644,
+          "kind": "ads",
+          "text": "WXYZ Action News promo, Saturn VUE, Glade Plug-Ins Scented Oil, Sprint PCS Vision"
+        },
+        {
+          "t": 15724,
+          "kind": "show",
+          "text": "NASCAR on NBC – UAW-GM Quality 500 at Lowe's Motor Speedway, final laps (Jamie McMurray wins)"
+        },
+        {
+          "t": 16661,
+          "end": 16675,
+          "kind": "ads",
+          "text": "CBS promo"
+        },
+        {
+          "t": 16675,
+          "kind": "show",
+          "text": "NFL on CBS – Oakland Raiders at St. Louis Rams (end of game)"
+        },
+        {
+          "t": 16857,
+          "end": 16954,
+          "kind": "ads",
+          "text": "Subway, American Heart Association Heart Walk, Miller Lite, Gateway"
+        },
+        {
+          "t": 16957,
+          "kind": "show",
+          "text": "Dateline NBC – disability insurance / UnumProvident"
+        },
+        {
+          "t": 17259,
+          "kind": "show",
+          "text": "60 Minutes – Armed and Dangerous (guns and people with severe mental illness)"
+        },
+        {
+          "t": 18068,
+          "end": 18217,
+          "kind": "ads",
+          "text": "ING, Advil, Alamo, RadioShack and Sprint PCS, CBS Gleason promo, CBS CSI: Miami promo"
+        },
+        {
+          "t": 18217,
+          "kind": "show",
+          "text": "60 Minutes – SAS workplace"
+        },
+        {
+          "t": 18290,
+          "kind": "show",
+          "text": "Dateline NBC – sniper investigation"
+        },
+        {
+          "t": 18569,
+          "end": 18583,
+          "kind": "ads",
+          "text": "NBC News promo, NBC American Dreams promo"
+        },
+        {
+          "t": 18583,
+          "kind": "show",
+          "text": "American Dreams – New Frontier"
+        },
+        {
+          "t": 18952,
+          "end": 19113,
+          "kind": "ads",
+          "text": "Staples Business Delivery, Honey Nut Cheerios, Toyota Camry, McDonald's, In-Laws promo, Ed promo"
+        },
+        {
+          "t": 19685,
+          "end": 19899,
+          "kind": "ads",
+          "text": "Applebee's, Sears, Formula 409, Fisher-Price Guess What Elmo, Law & Order: Criminal Intent promo, Boomtown promo, Wisk Sport, E.T. DVD, Cottonelle Fresh Rollwipes, Local 4 News promo"
+        },
+        {
+          "t": 20341,
+          "end": 20557,
+          "kind": "ads",
+          "text": "Old Navy Painter's Pants, Dodge Caravan, Kodak EasyShare, Toys\"R\"Us, Quaker Oatmeal, Luvs, Third Watch promo, Crossing Jordan promo"
+        },
+        {
+          "t": 21076,
+          "end": 21286,
+          "kind": "ads",
+          "text": "Pillsbury Halloween cookies, Saturn L-Series, McDonald's, Fear Factor promo, Law & Order: Criminal Intent promo, Friends of David Fink political ad (against Joe Knollenberg), TIAA-CREF, Tim Hortons, Local 4 News promo"
+        },
+        {
+          "t": 21926,
+          "end": 22184,
+          "kind": "ads",
+          "text": "American Dreams promo, Crest Rejuvenating Effects, Ford Explorer, FedEx, Playtex 18 Hour, Visa Check Card, Good Morning Miami promo, The More You Know PSA, Will & Grace promo, Law & Order: Criminal Intent promo"
+        },
+        {
+          "t": 22184,
+          "kind": "show",
+          "text": "Law & Order: Criminal Intent – Anti-Thesis (opening only)"
+        }
+      ]
+    },
+    {
+      "id": "t0079",
+      "type": "off-air",
+      "format": "VHS",
+      "title": "Sacramento Television — February 12 and 19, 2003 — KVIE 6 (PBS) — Off-Air VHS Recording",
+      "description": "Complete unedited VHS recording digitized from a home-recorded tape.\n\nKVIE 6 (PBS), Sacramento, California. Recorded Wednesday, February 12, 2003, and Wednesday, February 19, 2003. The dates come from the published PBS premiere dates of the four episodes and from station promos for Frontline programs that first aired the following Thursdays, February 13 and February 20, 2003.\n\nTape contents:\nAll four one-hour episodes of The Perilous Fight: America's World War II in Color, a PBS documentary series that tells the story of the war through original color film and the letters, diaries and broadcasts of the people who lived it. Narrated by Martin Sheen. Co-produced by TWI, Carlton and KCTS/Seattle.\n\nFebruary 12, 2003: \"Infamy, 1919-1942,\" written and produced by Martin Smith, covers the rise of Nazi Germany, the Depression, the German-American Bund, the 1939 New York World's Fair, the fall of France, the Atlantic convoys, Lend-Lease, Pearl Harbor, the Doolittle Raid and Midway. \"Battlefronts, 1942-1944,\" written and produced by Scott Pearson, covers mobilization, segregation in the armed forces, the internment of Japanese Americans, Operation Torch and North Africa, women in war work and in uniform, the Tuskegee Airmen, Sicily, Jan Karski's report on the murder of Poland's Jews, the partisans of Yugoslavia, and the buildup to the invasion of France.\n\nFebruary 19, 2003: \"Wrath, D-Day to VE-Day,\" written and produced by Greg Palmer, covers the capture of U-505, the Normandy landings, the Port Chicago explosion in California, the liberation of Paris, the Italian campaign, the Battle of the Bulge, the bombing of German cities, Buchenwald and Dachau, and the German surrender. \"Triumph, The Pacific, 1943-1945,\" written and produced by Martin Smith, covers the Pacific war, including Tarawa, Saipan, the Philippines, Iwo Jima, the bombing of the USS Franklin, Okinawa, Hiroshima and Nagasaki, and the surrender of Japan.\n\nPeople quoted or heard include William L. Shirer, Charles Lindbergh, Franklin and Eleanor Roosevelt, Winston Churchill, Edward R. Murrow, Ernie Pyle, Martha Gellhorn, Ollie Stewart of the Afro-American, Dwight Eisenhower and George Patton, along with many soldiers, sailors, nurses, war workers and their families.\n\nThe PBS station breaks are included. They have promos for Frontline (\"China in the Red\" and \"The War Behind Closed Doors\"), American Experience (\"Marcus Garvey: Look for Me in the Whirlwind\"), Nature (\"The Reptiles: Turtles and Tortoises\"), The New This Old House Hour with Steve Thomas, and KVIE's own Central Valley Chronicles, with Sacramento Kings announcer Gary Gerould and a look at Chris Webber's collection. A KVIE Salutes spot honors Barbara Stanton of RiderShip for the Masses, a local public transit advocacy group, with footage of Sacramento light rail and buses.\n\nAbout one second of an earlier recording is visible at 0:00:05, before the first episode begins.\n\nProgram start times:\n0:00:12 February 12, 2003: The Perilous Fight, \"Infamy, 1919-1942\"\n0:56:26 The Perilous Fight, \"Battlefronts, 1942-1944\"\n1:51:36 February 19, 2003: The Perilous Fight, \"Wrath, D-Day to VE-Day\"\n2:48:12 The Perilous Fight, \"Triumph, The Pacific, 1943-1945\"\n3:43:42 End of recording\n\nPBS station breaks, February 12, 2003:\n0:53:44 PBS Online promo, The Perilous Fight home video offer, PBS station ID, Frontline \"China in the Red\" promo, American Experience \"Marcus Garvey\" promo, Nature \"The Reptiles\" promo, Central Valley Chronicles promo, The New This Old House Hour promo, KVIE station ID\n1:49:45 PBS Online promo, next week's The Perilous Fight promo, home video offer\n\nPBS station breaks, February 19, 2003:\n2:45:36 PBS Online promo, The Perilous Fight home video offer, PBS station ID, Frontline \"The War Behind Closed Doors\" promo, The New This Old House Hour promo, KVIE Salutes: Barbara Stanton, KVIE station ID\n3:41:56 PBS Online promo, home video offer, KVIE announcement for Secrets of the Pharaohs over the end credits\n\nThis tape comes from a lot of approximately 150 VHS tapes acquired by Rewind Sacramento in Sacramento, California, in March 2026. The tapes were originally institutional stock from a community college library, later taken home by a staff member and recorded over with off-air television. Because the original library labels were generally left in place, the writing on a tape frequently bears no relation to its recorded contents.\n\nSource format: VHS (EP)\nCapture equipment: Sony SLV-779HF VCR → Panasonic DMR-ES15 (passthrough) → ClearClick Video2USB (Lite) → OBS Studio on Mac\nOBS settings: 720x480, 29.97 fps, Indistinguishable Quality, Fragmented MOV (.mov), 48 kHz stereo audio, no video filters\nDigitized and uploaded by Rewind Sacramento.\n\nAll content belongs to its respective copyright holders. Uploaded for archival and preservation purposes.",
+      "stations": [
+        "KVIE"
+      ],
+      "network": "PBS",
+      "market": "Sacramento, CA",
+      "market_city": "Sacramento",
+      "market_state": "CA",
+      "national": false,
+      "content_date": "February 12 and 19, 2003",
+      "content_year": 2003,
+      "content_month": 2,
+      "date_confidence": "confirmed",
+      "duration_minutes": 224,
+      "recording_speed": "EP",
+      "digitized": "2026-12-31",
+      "ia_identifier": "rewind-sacramento-kvie-sacramento-2003-02-t0079",
+      "youtube": [],
+      "video": [
+        {
+          "file": "rewind-sacramento-kvie-sacramento-2003-02-t0079.mp4",
+          "seconds": 13429.53
+        }
+      ],
+      "has_transcript": true,
+      "contents": [
+        {
+          "t": 12,
+          "kind": "show",
+          "text": "The Perilous Fight: America's World War II in Color – Infamy, 1919-1942"
+        },
+        {
+          "t": 3224,
+          "end": 3386,
+          "kind": "ads",
+          "text": "PBS Online promo, PBS Home Video, PBS station ID, Frontline promo: China in the Red, American Experience promo: Marcus Garvey, Nature promo: The Reptiles, Central Valley Chronicles promo, The New This Old House Hour promo, KVIE station ID"
+        },
+        {
+          "t": 3386,
+          "kind": "show",
+          "text": "The Perilous Fight: America's World War II in Color – Battlefronts, 1942-1944"
+        },
+        {
+          "t": 6585,
+          "end": 6629,
+          "kind": "ads",
+          "text": "PBS Online promo, The Perilous Fight promo, PBS Home Video"
+        },
+        {
+          "t": 6696,
+          "kind": "show",
+          "text": "The Perilous Fight: America's World War II in Color – Wrath, D-Day to VE-Day"
+        },
+        {
+          "t": 9936,
+          "end": 10092,
+          "kind": "ads",
+          "text": "PBS Online promo, PBS Home Video, PBS station ID, Frontline promo: The War Behind Closed Doors, The New This Old House Hour promo, KVIE Salutes: Barbara Stanton, KVIE station ID"
+        },
+        {
+          "t": 10092,
+          "kind": "show",
+          "text": "The Perilous Fight: America's World War II in Color – Triumph, The Pacific, 1943-1945"
+        },
+        {
+          "t": 13316,
+          "end": 13342,
+          "kind": "ads",
+          "text": "PBS Online promo, PBS Home Video"
+        },
+        {
+          "t": 13422,
+          "kind": "show",
+          "text": "End of recording"
         }
       ]
     },
